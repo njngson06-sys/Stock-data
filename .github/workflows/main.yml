@@ -1,0 +1,65 @@
+name: Daily Stock Scraper
+
+on:
+  schedule:
+    - cron: '15 10 * * 1-5'   # 17:15 giờ VN, từ Thứ 2 đến Thứ 6
+  workflow_dispatch:          # Hiện nút "Run workflow" để chạy thủ công
+
+concurrency:
+  group: daily-run
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Tai code tu repo
+        uses: actions/checkout@v4
+
+      - name: Cai dat Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Cai thu vien tu requirements.txt
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Tram 1 - Lay gia va nap vao Neon
+        run: python scraper.py
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      - name: Tram 2 - Tinh chi bao ky thuat
+        run: python indicators.py
+        if: ${{ !cancelled() }}
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      - name: Tram 3 - Ve bieu do HTML
+        id: charts
+        run: python charts.py
+        if: ${{ !cancelled() }}
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      - name: Dong goi thu muc site
+        uses: actions/upload-pages-artifact@v4
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+        with:
+          path: site
+
+      - name: Dang len GitHub Pages
+        uses: actions/deploy-pages@v4
+        id: deployment
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
