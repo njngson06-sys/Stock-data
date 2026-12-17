@@ -47,6 +47,7 @@ jobs:
 
     env:
       NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
       MARKET_SCOPE: ${{ github.event.inputs.market_scope || 'ALL' }}
       FORCE_FULL_SYNC: ${{ github.event.inputs.force_full_sync || '0' }}
       INDICATORS_KEEP_SESSIONS: '180'
@@ -63,13 +64,34 @@ jobs:
           python-version: '3.10'
           cache: 'pip'
 
+      - name: Kiem tra nhanh Secret DB (an gia tri)
+        shell: bash
+        run: |
+          if [ -n "$NEON_DATABASE_URL" ]; then
+            echo "NEON_DATABASE_URL: YES (len=${#NEON_DATABASE_URL})"
+          else
+            echo "NEON_DATABASE_URL: NO"
+          fi
+          if [ -n "$DATABASE_URL" ]; then
+            echo "DATABASE_URL: YES (len=${#DATABASE_URL})"
+          else
+            echo "DATABASE_URL: NO"
+          fi
+          CHECK_URL="${NEON_DATABASE_URL:-$DATABASE_URL}"
+          if [[ "$CHECK_URL" == postgresql://* || "$CHECK_URL" == postgres://* ]]; then
+            echo "FORMAT: OK"
+          elif [ -n "$CHECK_URL" ]; then
+            echo "FORMAT: SAI (can bat dau bang postgresql:// hoac postgres://)"
+          fi
+          echo "EVENT=${{ github.event_name }} | REF=${{ github.ref }}"
+
       - name: Cai thu vien tu requirements.txt
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Kiem thu nhanh pipeline [V4.0]
-        run: python -m unittest test_pipeline.py -v
+        run: PYTHONPATH=. python -m unittest test_pipeline.py -v
 
       - name: Tram 1 [V4.0] - Lay gia toan thi truong, BCTC, dong tien & tin tuc vao Neon
         run: python scraper.py
@@ -101,7 +123,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add obsidian_vault/
-            git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push)
+            git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push) || echo "::warning::Khong push duoc obsidian_vault (kiem tra quyen Workflow permissions)."
           fi
 
       - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
