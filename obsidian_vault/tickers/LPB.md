@@ -16,23 +16,23 @@ mfi_14: 64.3
 cmf_20: -0.075
 adx_14: 26.9
 rs_20d: 0.34
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 8.42
+pb: 2.19
+eps: 4047.8
+roe: 26.32
+roa: 1.99
+market_cap: 101866.3
+dividend_yield: 8.8
 foreign_net_bn: -25.71
 foreign_net_5d_bn: -9.12
 foreign_net_20d_bn: -1.25
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 40
-fundamental_score: null
+fundamental_score: 86.6
 inst_flow_score: 46.9
-composite_score: 42
-composite_badge: "Thận trọng"
+composite_score: 55
+composite_badge: "Trung tính"
 patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, lpb]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, lpb]
 
 ## Nhận định tự động
 
-LPB (HOSE · Ngân hàng) — Thận trọng (Tổng hợp 42.0/100 | KT 40.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 45.9 (trung tính), ADX 26.9 (xu hướng giảm), CMF -0.075. Tổ chức: Ngoại phiên -25.7 tỷ, 5P -9.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 32.00 | KC 35.35 | SL 31.75. Mẫu hình: Nén BB.
+LPB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 55.0/100 | KT 40.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 45.9 (trung tính), ADX 26.9 (xu hướng giảm), CMF -0.075. Định giá: P/E 8.4x, P/B 2.19x, ROE 26.3% (điểm CB 87). Tổ chức: Ngoại phiên -25.7 tỷ, 5P -9.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 32.00 | KC 35.35 | SL 31.75. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 34.0 (-0.29% 1P · -2.86% 20P) | **GTGD TB 20P:** 54.97 tỷ
-- **Điểm số:** Composite **42** (Thận trọng) — KT 40 · CB None · Tổ chức 46.9
+- **Điểm số:** Composite **55** (Trung tính) — KT 40 · CB 86.6 · Tổ chức 46.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 32.0 · Kháng cự 20P 35.35 · Cắt lỗ 31.75 · Mục tiêu 37.37 (R:R 0.6)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 8.42 · P/B 2.19 · ROE 26.32% · EPS 4047.8 · Vốn hóa 101866.3 tỷ
 - **Tổ chức:** Ngoại 1P -25.71 tỷ · 5P -9.12 tỷ · 20P -1.25 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 

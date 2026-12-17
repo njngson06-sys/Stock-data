@@ -16,23 +16,23 @@ mfi_14: 63.0
 cmf_20: 0.016
 adx_14: 18.4
 rs_20d: 12.42
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 6.08
+pb: 1.18
+eps: 2961.3
+roe: 21.07
+roa: 12.83
+market_cap: 4792.6
+dividend_yield: 6.39
 foreign_net_bn: 2.09
 foreign_net_5d_bn: 5.24
 foreign_net_20d_bn: 7.45
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 68
-fundamental_score: null
+fundamental_score: 100.0
 inst_flow_score: 57.6
-composite_score: 65
-composite_badge: "Tích cực"
+composite_score: 76
+composite_badge: "Tích cực mạnh"
 patterns: ""
 tags: [chung-khoan, quantpulse, anv]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, anv]
 
 ## Nhận định tự động
 
-ANV (HOSE · Thủy sản & Dệt may) — Tích cực (Tổng hợp 65.0/100 | KT 68.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 62.1 (trung tính), ADX 18.4 (đi ngang), CMF +0.016. Tổ chức: Ngoại phiên +2.1 tỷ, 5P +5.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.90 | KC 18.40 | SL 16.47.
+ANV (HOSE · Thủy sản & Dệt may) — Tích cực mạnh (Tổng hợp 76.0/100 | KT 68.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 62.1 (trung tính), ADX 18.4 (đi ngang), CMF +0.016. Định giá: P/E 6.1x, P/B 1.18x, ROE 21.1% (điểm CB 100). Tổ chức: Ngoại phiên +2.1 tỷ, 5P +5.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.90 | KC 18.40 | SL 16.47.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 17.75 (-1.39% 1P · 9.23% 20P) | **GTGD TB 20P:** 15.33 tỷ
-- **Điểm số:** Composite **65** (Tích cực) — KT 68 · CB None · Tổ chức 57.6
+- **Điểm số:** Composite **76** (Tích cực mạnh) — KT 68 · CB 100.0 · Tổ chức 57.6
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.9 · Kháng cự 20P 18.4 · Cắt lỗ 16.47 · Mục tiêu 19.66 (R:R 0.51)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 6.08 · P/B 1.18 · ROE 21.07% · EPS 2961.3 · Vốn hóa 4792.6 tỷ
 - **Tổ chức:** Ngoại 1P 2.09 tỷ · 5P 5.24 tỷ · 20P 7.45 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

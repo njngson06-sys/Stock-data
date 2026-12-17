@@ -16,23 +16,23 @@ mfi_14: 9.7
 cmf_20: 0.65
 adx_14: 20.5
 rs_20d: 3.56
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 5.23
+pb: 1.09
+eps: 2607.5
+roe: 21.11
+roa: 12.0
+market_cap: 17300.0
+dividend_yield: 0.0
 foreign_net_bn: -0.88
 foreign_net_5d_bn: -4.93
 foreign_net_20d_bn: -15.39
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 50
-fundamental_score: null
+fundamental_score: 91.0
 inst_flow_score: 46.1
-composite_score: 49
-composite_badge: "Trung tính"
+composite_score: 62
+composite_badge: "Tích cực"
 patterns: ""
 tags: [chung-khoan, quantpulse, hag]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, hag]
 
 ## Nhận định tự động
 
-HAG (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 49.0/100 | KT 50.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 43.1 (trung tính), ADX 20.5 (xu hướng yếu), CMF +0.650. Tổ chức: Ngoại phiên -0.9 tỷ, 5P -4.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.25 | KC 14.00 | SL 13.18.
+HAG (HOSE · Thực phẩm & Nông nghiệp) — Tích cực (Tổng hợp 62.0/100 | KT 50.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 43.1 (trung tính), ADX 20.5 (xu hướng yếu), CMF +0.650. Định giá: P/E 5.2x, P/B 1.09x, ROE 21.1% (điểm CB 91). Tổ chức: Ngoại phiên -0.9 tỷ, 5P -4.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.25 | KC 14.00 | SL 13.18.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 13.65 (0.0% 1P · 0.37% 20P) | **GTGD TB 20P:** 34.86 tỷ
-- **Điểm số:** Composite **49** (Trung tính) — KT 50 · CB None · Tổ chức 46.1
+- **Điểm số:** Composite **62** (Tích cực) — KT 50 · CB 91.0 · Tổ chức 46.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 13.25 · Kháng cự 20P 14.0 · Cắt lỗ 13.18 · Mục tiêu 14.36 (R:R 0.74)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 5.23 · P/B 1.09 · ROE 21.11% · EPS 2607.5 · Vốn hóa 17300.0 tỷ
 - **Tổ chức:** Ngoại 1P -0.88 tỷ · 5P -4.93 tỷ · 20P -15.39 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

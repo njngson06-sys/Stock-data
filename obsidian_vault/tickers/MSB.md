@@ -16,22 +16,22 @@ mfi_14: 44.0
 cmf_20: 0.637
 adx_14: 25.5
 rs_20d: 6.3
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 11.69
+pb: 1.56
+eps: 1673.4
+roe: 14.3
+roa: 1.52
+market_cap: 73242.0
+dividend_yield: 0.0
 foreign_net_bn: -3.75
 foreign_net_5d_bn: -155.46
 foreign_net_20d_bn: -369.04
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 87
-fundamental_score: null
+fundamental_score: 53.7
 inst_flow_score: 16.9
-composite_score: 69
+composite_score: 63
 composite_badge: "Tích cực"
 patterns: "Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, msb]
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, msb]
 
 ## Nhận định tự động
 
-MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 69.0/100 | KT 87.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 65.1 (trung tính), ADX 25.5 (xu hướng tăng), CMF +0.637. Tổ chức: Ngoại phiên -3.7 tỷ, 5P -155.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 15.85 | SL 15.10. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
+MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 63.0/100 | KT 87.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 65.1 (trung tính), ADX 25.5 (xu hướng tăng), CMF +0.637. Định giá: P/E 11.7x, P/B 1.56x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên -3.7 tỷ, 5P -155.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 15.85 | SL 15.10. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 15.75 (0.64% 1P · 3.1% 20P) | **GTGD TB 20P:** 118.11 tỷ
-- **Điểm số:** Composite **69** (Tích cực) — KT 87 · CB None · Tổ chức 16.9
+- **Điểm số:** Composite **63** (Tích cực) — KT 87 · CB 53.7 · Tổ chức 16.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 15.85 · Cắt lỗ 15.1 · Mục tiêu 16.72 (R:R 1.5)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 11.69 · P/B 1.56 · ROE 14.3% · EPS 1673.4 · Vốn hóa 73242.0 tỷ
 - **Tổ chức:** Ngoại 1P -3.75 tỷ · 5P -155.46 tỷ · 20P -369.04 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh
 

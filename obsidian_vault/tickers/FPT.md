@@ -16,23 +16,23 @@ mfi_14: 61.4
 cmf_20: -0.154
 adx_14: 24.8
 rs_20d: 7.24
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 8.75
+pb: 2.1
+eps: 5455.5
+roe: 24.29
+roa: 13.24
+market_cap: 90043.5
+dividend_yield: 3.78
 foreign_net_bn: 103.18
 foreign_net_5d_bn: 347.11
 foreign_net_20d_bn: 837.37
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 39
-fundamental_score: null
+fundamental_score: 92.5
 inst_flow_score: 64.8
-composite_score: 45
-composite_badge: "Trung tính"
+composite_score: 60
+composite_badge: "Tích cực"
 patterns: "Ngoại gom mạnh"
 tags: [chung-khoan, quantpulse, fpt]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, fpt]
 
 ## Nhận định tự động
 
-FPT (HOSE · Công nghệ & VT) — Trung tính (Tổng hợp 45.0/100 | KT 39.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 48.5 (trung tính), ADX 24.8 (xu hướng yếu), CMF -0.154. Tổ chức: Ngoại phiên +103.2 tỷ, 5P +347.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.06 | KC 49.30 | SL 44.52. Mẫu hình: Ngoại gom mạnh.
+FPT (HOSE · Công nghệ & VT) — Tích cực (Tổng hợp 60.0/100 | KT 39.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 48.5 (trung tính), ADX 24.8 (xu hướng yếu), CMF -0.154. Định giá: P/E 8.8x, P/B 2.10x, ROE 24.3% (điểm CB 92). Tổ chức: Ngoại phiên +103.2 tỷ, 5P +347.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.06 | KC 49.30 | SL 44.52. Mẫu hình: Ngoại gom mạnh.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 47.75 (0.0% 1P · 4.04% 20P) | **GTGD TB 20P:** 590.07 tỷ
-- **Điểm số:** Composite **45** (Trung tính) — KT 39 · CB None · Tổ chức 64.8
+- **Điểm số:** Composite **60** (Tích cực) — KT 39 · CB 92.5 · Tổ chức 64.8
 - **Kế hoạch ATR:** Hỗ trợ 20P 43.06 · Kháng cự 20P 49.3 · Cắt lỗ 44.52 · Mục tiêu 52.59 (R:R 0.48)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 8.75 · P/B 2.1 · ROE 24.29% · EPS 5455.5 · Vốn hóa 90043.5 tỷ
 - **Tổ chức:** Ngoại 1P 103.18 tỷ · 5P 347.11 tỷ · 20P 837.37 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Ngoại gom mạnh
 

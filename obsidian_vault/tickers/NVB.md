@@ -16,23 +16,23 @@ mfi_14: 68.7
 cmf_20: 0.144
 adx_14: 25.9
 rs_20d: 29.04
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 53.93
+pb: 1.98
+eps: 315.2
+roe: 6.26
+roa: 0.5
+market_cap: 49718.8
+dividend_yield: 0.0
 foreign_net_bn: 13.11
 foreign_net_5d_bn: 9.43
 foreign_net_20d_bn: 15.05
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 90
-fundamental_score: null
+fundamental_score: 25.4
 inst_flow_score: 56.4
-composite_score: 82
-composite_badge: "Tích cực mạnh"
+composite_score: 64
+composite_badge: "Tích cực"
 patterns: "Breakout KL, Gần đỉnh 52T"
 tags: [chung-khoan, quantpulse, nvb]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, nvb]
 
 ## Nhận định tự động
 
-NVB (HNX · Khác) — Tích cực mạnh (Tổng hợp 82.0/100 | KT 90.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 70.9 (quá mua), ADX 25.9 (xu hướng tăng), CMF +0.144. Tổ chức: Ngoại phiên +13.1 tỷ, 5P +9.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.20 | KC 18.70 | SL 16.55. Mẫu hình: Breakout KL, Gần đỉnh 52T.
+NVB (HNX · Khác) — Tích cực (Tổng hợp 64.0/100 | KT 90.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 70.9 (quá mua), ADX 25.9 (xu hướng tăng), CMF +0.144. Định giá: P/E 53.9x, P/B 1.98x, ROE 6.3% (điểm CB 25). Tổ chức: Ngoại phiên +13.1 tỷ, 5P +9.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.20 | KC 18.70 | SL 16.55. Mẫu hình: Breakout KL, Gần đỉnh 52T.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 18.5 (8.82% 1P · 25.85% 20P) | **GTGD TB 20P:** 33.32 tỷ
-- **Điểm số:** Composite **82** (Tích cực mạnh) — KT 90 · CB None · Tổ chức 56.4
+- **Điểm số:** Composite **64** (Tích cực) — KT 90 · CB 25.4 · Tổ chức 56.4
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.2 · Kháng cự 20P 18.7 · Cắt lỗ 16.55 · Mục tiêu 21.42 (R:R 0.1)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 53.93 · P/B 1.98 · ROE 6.26% · EPS 315.2 · Vốn hóa 49718.8 tỷ
 - **Tổ chức:** Ngoại 1P 13.11 tỷ · 5P 9.43 tỷ · 20P 15.05 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Breakout KL, Gần đỉnh 52T
 

@@ -16,23 +16,23 @@ mfi_14: 79.5
 cmf_20: 0.046
 adx_14: 50.5
 rs_20d: 11.22
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 4.41
+pb: 0.56
+eps: 3302.1
+roe: 12.74
+roa: 8.57
+market_cap: 7445.6
+dividend_yield: 10.9
 foreign_net_bn: -33.58
 foreign_net_5d_bn: -110.53
 foreign_net_20d_bn: -142.82
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 58
-fundamental_score: null
+fundamental_score: 83.6
 inst_flow_score: 28.9
-composite_score: 51
-composite_badge: "Trung tính"
+composite_score: 60
+composite_badge: "Tích cực"
 patterns: "Breakout KL, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, pnj]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, pnj]
 
 ## Nhận định tự động
 
-PNJ (HOSE · Bán lẻ) — Trung tính (Tổng hợp 51.0/100 | KT 58.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 59.1 (trung tính), ADX 50.5 (xu hướng tăng), CMF +0.046. Tổ chức: Ngoại phiên -33.6 tỷ, 5P -110.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.70 | KC 15.40 | SL 13.28. Mẫu hình: Breakout KL, Ngoại xả mạnh.
+PNJ (HOSE · Bán lẻ) — Tích cực (Tổng hợp 60.0/100 | KT 58.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 59.1 (trung tính), ADX 50.5 (xu hướng tăng), CMF +0.046. Định giá: P/E 4.4x, P/B 0.56x, ROE 12.7% (điểm CB 84). Tổ chức: Ngoại phiên -33.6 tỷ, 5P -110.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.70 | KC 15.40 | SL 13.28. Mẫu hình: Breakout KL, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 14.8 (1.72% 1P · 8.03% 20P) | **GTGD TB 20P:** 114.37 tỷ
-- **Điểm số:** Composite **51** (Trung tính) — KT 58 · CB None · Tổ chức 28.9
+- **Điểm số:** Composite **60** (Tích cực) — KT 58 · CB 83.6 · Tổ chức 28.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 10.7 · Kháng cự 20P 15.4 · Cắt lỗ 13.28 · Mục tiêu 17.08 (R:R 0.4)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 4.41 · P/B 0.56 · ROE 12.74% · EPS 3302.1 · Vốn hóa 7445.6 tỷ
 - **Tổ chức:** Ngoại 1P -33.58 tỷ · 5P -110.53 tỷ · 20P -142.82 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Breakout KL, Ngoại xả mạnh
 

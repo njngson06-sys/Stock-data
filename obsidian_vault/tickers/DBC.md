@@ -16,23 +16,23 @@ mfi_14: 36.7
 cmf_20: -0.059
 adx_14: 18.0
 rs_20d: -4.04
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 6.62
+pb: 0.77
+eps: 2347.6
+roe: 12.14
+roa: 6.06
+market_cap: 6702.8
+dividend_yield: 1.12
 foreign_net_bn: -0.72
 foreign_net_5d_bn: -0.39
 foreign_net_20d_bn: -11.62
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 30
-fundamental_score: null
+fundamental_score: 73.1
 inst_flow_score: 48.4
-composite_score: 35
-composite_badge: "Thận trọng"
+composite_score: 47
+composite_badge: "Trung tính"
 patterns: "Death Cross"
 tags: [chung-khoan, quantpulse, dbc]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, dbc]
 
 ## Nhận định tự động
 
-DBC (HOSE · Thực phẩm & Nông nghiệp) — Thận trọng (Tổng hợp 35.0/100 | KT 30.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.9 (trung tính), ADX 18.0 (đi ngang), CMF -0.059. Tổ chức: Ngoại phiên -0.7 tỷ, 5P -0.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 15.15 | KC 16.85 | SL 14.63. Mẫu hình: Death Cross.
+DBC (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 47.0/100 | KT 30.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.9 (trung tính), ADX 18.0 (đi ngang), CMF -0.059. Định giá: P/E 6.6x, P/B 0.77x, ROE 12.1% (điểm CB 73). Tổ chức: Ngoại phiên -0.7 tỷ, 5P -0.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 15.15 | KC 16.85 | SL 14.63. Mẫu hình: Death Cross.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 15.4 (-0.96% 1P · -7.23% 20P) | **GTGD TB 20P:** 25.87 tỷ
-- **Điểm số:** Composite **35** (Thận trọng) — KT 30 · CB None · Tổ chức 48.4
+- **Điểm số:** Composite **47** (Trung tính) — KT 30 · CB 73.1 · Tổ chức 48.4
 - **Kế hoạch ATR:** Hỗ trợ 20P 15.15 · Kháng cự 20P 16.85 · Cắt lỗ 14.63 · Mục tiêu 16.55 (R:R 1.89)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 6.62 · P/B 0.77 · ROE 12.14% · EPS 2347.6 · Vốn hóa 6702.8 tỷ
 - **Tổ chức:** Ngoại 1P -0.72 tỷ · 5P -0.39 tỷ · 20P -11.62 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Death Cross
 

@@ -16,23 +16,23 @@ mfi_14: 64.5
 cmf_20: 0.196
 adx_14: 18.2
 rs_20d: 10.42
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 21.73
+pb: 0.82
+eps: 397.0
+roe: 3.69
+roa: 2.04
+market_cap: 383.1
+dividend_yield: 0.01
 foreign_net_bn: 0.0
 foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: 0.0
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 85
-fundamental_score: null
+fundamental_score: 32.8
 inst_flow_score: 50.0
-composite_score: 76
-composite_badge: "Tích cực mạnh"
+composite_score: 62
+composite_badge: "Tích cực"
 patterns: "MACD cắt xuống, Phân kỳ âm RSI"
 tags: [chung-khoan, quantpulse, hnm]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, hnm]
 
 ## Nhận định tự động
 
-HNM (UPCOM · Khác) — Tích cực mạnh (Tổng hợp 76.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 62.7 (trung tính), ADX 18.2 (đi ngang), CMF +0.196. Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 7.80 | KC 9.30 | SL 8.30. Mẫu hình: MACD cắt xuống, Phân kỳ âm RSI.
+HNM (UPCOM · Khác) — Tích cực (Tổng hợp 62.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 62.7 (trung tính), ADX 18.2 (đi ngang), CMF +0.196. Định giá: P/E 21.7x, P/B 0.82x, ROE 3.7% (điểm CB 33). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 7.80 | KC 9.30 | SL 8.30. Mẫu hình: MACD cắt xuống, Phân kỳ âm RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 8.9 (2.3% 1P · 7.23% 20P) | **GTGD TB 20P:** 3.25 tỷ
-- **Điểm số:** Composite **76** (Tích cực mạnh) — KT 85 · CB None · Tổ chức 50.0
+- **Điểm số:** Composite **62** (Tích cực) — KT 85 · CB 32.8 · Tổ chức 50.0
 - **Kế hoạch ATR:** Hỗ trợ 20P 7.8 · Kháng cự 20P 9.3 · Cắt lỗ 8.3 · Mục tiêu 9.79 (R:R 0.67)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 21.73 · P/B 0.82 · ROE 3.69% · EPS 397.0 · Vốn hóa 383.1 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống, Phân kỳ âm RSI
 

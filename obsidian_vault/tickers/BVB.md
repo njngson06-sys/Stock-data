@@ -16,23 +16,23 @@ mfi_14: 74.8
 cmf_20: 0.685
 adx_14: 13.1
 rs_20d: 13.54
-pe: null
-pb: null
-eps: null
-roe: null
-roa: null
-market_cap: null
-dividend_yield: null
+pe: 14.04
+pb: 0.9
+eps: 756.4
+roe: 9.43
+roa: 0.53
+market_cap: 10204.9
+dividend_yield: 0.0
 foreign_net_bn: 2.98
 foreign_net_5d_bn: 0.86
 foreign_net_20d_bn: 3.45
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 82
-fundamental_score: null
+fundamental_score: 47.8
 inst_flow_score: 52.3
-composite_score: 75
-composite_badge: "Tích cực mạnh"
+composite_score: 66
+composite_badge: "Tích cực"
 patterns: "Breakout KL, Golden Cross, MACD cắt lên"
 tags: [chung-khoan, quantpulse, bvb]
 ---
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, bvb]
 
 ## Nhận định tự động
 
-BVB (HOSE · Khác) — Tích cực mạnh (Tổng hợp 75.0/100 | KT 82.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 71.7 (quá mua), ADX 13.1 (đi ngang), CMF +0.685. Tổ chức: Ngoại phiên +3.0 tỷ, 5P +0.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.85 | KC 11.20 | SL 10.71. Mẫu hình: Breakout KL, Golden Cross, MACD cắt lên.
+BVB (HOSE · Khác) — Tích cực (Tổng hợp 66.0/100 | KT 82.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 71.7 (quá mua), ADX 13.1 (đi ngang), CMF +0.685. Định giá: P/E 14.0x, P/B 0.90x, ROE 9.4% (điểm CB 48). Tổ chức: Ngoại phiên +3.0 tỷ, 5P +0.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.85 | KC 11.20 | SL 10.71. Mẫu hình: Breakout KL, Golden Cross, MACD cắt lên.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 11.2 (6.67% 1P · 10.34% 20P) | **GTGD TB 20P:** 11.31 tỷ
-- **Điểm số:** Composite **75** (Tích cực mạnh) — KT 82 · CB None · Tổ chức 52.3
+- **Điểm số:** Composite **66** (Tích cực) — KT 82 · CB 47.8 · Tổ chức 52.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 9.85 · Kháng cự 20P 11.2 · Cắt lỗ 10.71 · Mục tiêu 11.94 (R:R 1.5)
-- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Cơ bản:** P/E 14.04 · P/B 0.9 · ROE 9.43% · EPS 756.4 · Vốn hóa 10204.9 tỷ
 - **Tổ chức:** Ngoại 1P 2.98 tỷ · 5P 0.86 tỷ · 20P 3.45 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Breakout KL, Golden Cross, MACD cắt lên
 
