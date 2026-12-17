@@ -1,4 +1,5 @@
 import gc
+import re
 import time
 import numpy as np
 import pandas as pd
@@ -1191,7 +1192,6 @@ def save_results(
         win_rate_20d DOUBLE PRECISION
     )
     """
-import re
 
     def _parse_schema(create_sql: str) -> dict:
         schema = {}
