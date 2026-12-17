@@ -4,6 +4,8 @@ import numpy as np
 import pandas as pd
 from sqlalchemy import create_engine, text
 
+VERSION = "V2.1"
+
 # --- NGƯỠNG CHỈ BÁO (DÙNG CHUNG VỚI charts.py) ---
 RSI_PERIOD = 14
 RSI_OVERBOUGHT = 70.0
@@ -21,7 +23,6 @@ ADX_PERIOD = 14
 ADX_STRONG = 25.0
 ADX_WEAK = 20.0
 
-# Lấy 90 phiên thuộc snapshot_date mới nhất của từng mã
 PRICE_QUERY = """
 SELECT p.ticker, p.trading_date, p.open, p.high, p.low, p.close, p.volume
 FROM daily_prices p
@@ -48,7 +49,6 @@ def make_engine():
 
 
 def wilder_average(series: pd.Series, period: int) -> pd.Series:
-    """Trung bình làm mượt kiểu Wilder."""
     arr = series.to_numpy(dtype=float)
     out = np.full(len(arr), np.nan, dtype=float)
     valid_idx = np.flatnonzero(~np.isnan(arr))
@@ -199,6 +199,125 @@ def label_adx(row) -> str:
     return "đi ngang"
 
 
+def build_quant_insight(row) -> tuple:
+    """Chấm điểm Quant (0-100), gắn nhãn hành động và viết nhận định chi tiết."""
+    score = 50
+    notes = []
+
+    close = row["close"]
+    ma20 = row["ma20"]
+    ma50 = row["ma50"]
+    rsi = row["rsi_14"]
+    mfi = row["mfi_14"]
+    cmf = row["cmf_20"]
+    adx = row["adx_14"]
+    p_di = row["plus_di_14"]
+    m_di = row["minus_di_14"]
+    vol_ratio = row["vol_ratio"]
+    pct_1d = row["pct_1d"]
+
+    # 1. Cấu trúc xu hướng giá (MA20, MA50, ADX)
+    if pd.notna(close) and pd.notna(ma20) and pd.notna(ma50):
+        if close > ma20 and ma20 > ma50:
+            score += 15
+            notes.append(
+                f"Giá ({close:.2f}) duy trì trên cả MA20 ({ma20:.2f}) và MA50 ({ma50:.2f}), xác nhận cấu trúc tăng giá."
+            )
+        elif close > ma20:
+            score += 8
+            notes.append(
+                f"Giá ({close:.2f}) vượt lên trên MA20 ({ma20:.2f}), bắt đầu nhịp hồi phục ngắn hạn."
+            )
+        elif close < ma20 and close < ma50:
+            score -= 15
+            notes.append(
+                f"Giá ({close:.2f}) nằm dưới cả MA20 ({ma20:.2f}) và MA50 ({ma50:.2f}), xu hướng ngắn-trung hạn còn yếu."
+            )
+        else:
+            score -= 6
+            notes.append(
+                f"Giá ({close:.2f}) điều chỉnh dưới MA20 ({ma20:.2f}), đang kiểm định lại vùng hỗ trợ."
+            )
+
+    if pd.notna(adx) and pd.notna(p_di) and pd.notna(m_di):
+        if adx >= ADX_STRONG:
+            if p_di > m_di:
+                score += 12
+                notes.append(
+                    f"Động lực xu hướng tăng mạnh (ADX {adx:.1f}, +DI vượt -DI)."
+                )
+            else:
+                score -= 12
+                notes.append(
+                    f"Áp lực giảm giá chiếm ưu thế rõ rệt (ADX {adx:.1f}, -DI > +DI)."
+                )
+        else:
+            notes.append(f"Xu hướng chưa rõ nét / đi ngang (ADX {adx:.1f} < 25).")
+
+    # 2. Dòng tiền & Khối lượng (CMF, MFI, Vol Ratio)
+    if pd.notna(cmf):
+        if cmf > CMF_INFLOW:
+            score += 12
+            notes.append(f"Dòng tiền lớn mua chủ động tích cực (CMF {cmf:+.3f}).")
+        elif cmf < CMF_OUTFLOW:
+            score -= 12
+            notes.append(f"Dòng tiền có dấu hiệu rút ròng (CMF {cmf:+.3f}).")
+
+    if pd.notna(mfi):
+        if mfi >= MFI_OVERBOUGHT:
+            notes.append(f"MFI ({mfi:.1f}) ở vùng quá mua dòng tiền.")
+        elif mfi <= MFI_OVERSOLD:
+            notes.append(f"MFI ({mfi:.1f}) rơi về vùng quá bán dòng tiền.")
+
+    if pd.notna(vol_ratio) and vol_ratio >= 1.3:
+        if pd.notna(pct_1d) and pct_1d > 0:
+            score += 8
+            notes.append(
+                f"Thanh khoản bùng nổ gấp {vol_ratio:.1f}x bình quân 20 phiên ủng hộ đà tăng."
+            )
+        elif pd.notna(pct_1d) and pct_1d < 0:
+            score -= 8
+            notes.append(
+                f"Áp lực bán gia tăng với khối lượng gấp {vol_ratio:.1f}x trung bình 20 phiên."
+            )
+
+    # 3. Quá mua / Quá bán (RSI)
+    if pd.notna(rsi):
+        if rsi >= RSI_OVERBOUGHT:
+            score -= 5
+            notes.append(
+                f"RSI ({rsi:.1f}) đã vào vùng quá mua, cần thận trọng rung lắc chốt lời."
+            )
+        elif rsi <= RSI_OVERSOLD:
+            score += 7
+            notes.append(
+                f"RSI ({rsi:.1f}) rơi sâu về vùng quá bán, mở ra cơ hội hồi phục kỹ thuật."
+            )
+        elif 52 <= rsi < 70:
+            score += 6
+            notes.append(f"Xung lực RSI ({rsi:.1f}) duy trì vùng khỏe mạnh.")
+
+    score = int(max(5, min(98, round(score))))
+
+    if score >= 75:
+        signal = "Tín hiệu Mua mạnh"
+    elif score >= 60:
+        signal = "Tích lũy tích cực"
+    elif score >= 45:
+        signal = "Trung tính / Quan sát"
+    elif score >= 30:
+        signal = "Áp lực điều chỉnh"
+    else:
+        signal = "Rủi ro giảm giá"
+
+    insight_text = (
+        " ".join(notes)
+        if notes
+        else "Chưa đủ dữ liệu lịch sử để tổng hợp nhận định."
+    )
+    return score, signal, insight_text
+
+
 def compute(prices_df: pd.DataFrame) -> pd.DataFrame:
     results = []
     for ticker, group in prices_df.groupby("ticker", sort=True):
@@ -210,6 +329,25 @@ def compute(prices_df: pd.DataFrame) -> pd.DataFrame:
         )
         if df.empty:
             continue
+
+        df["volume"] = pd.to_numeric(df["volume"], errors="coerce")
+        df = df.dropna(subset=["volume"]).reset_index(drop=True)
+        if df.empty:
+            continue
+        df["volume"] = df["volume"].round().astype("int64")
+
+        df["ma20"] = df["close"].rolling(20).mean()
+        df["ma50"] = df["close"].rolling(50).mean()
+        df["pct_1d"] = (df["close"].pct_change(1) * 100.0).replace(
+            [np.inf, -np.inf], np.nan
+        )
+        df["pct_5d"] = (df["close"].pct_change(5) * 100.0).replace(
+            [np.inf, -np.inf], np.nan
+        )
+        vol_ma20 = df["volume"].rolling(20).mean().replace(0, np.nan)
+        df["vol_ratio"] = (df["volume"] / vol_ma20).replace(
+            [np.inf, -np.inf], np.nan
+        )
 
         df["rsi_14"] = calc_rsi(df["close"], RSI_PERIOD)
         df["mfi_14"] = calc_mfi(
@@ -227,7 +365,24 @@ def compute(prices_df: pd.DataFrame) -> pd.DataFrame:
         df["cmf_label"] = df["cmf_20"].map(label_cmf)
         df["adx_label"] = df.apply(label_adx, axis=1)
 
-        for col in ["close", "rsi_14", "mfi_14", "adx_14", "plus_di_14", "minus_di_14"]:
+        insights = df.apply(build_quant_insight, axis=1)
+        df["quant_score"] = [x[0] for x in insights]
+        df["signal_badge"] = [x[1] for x in insights]
+        df["insight_text"] = [x[2] for x in insights]
+
+        for col in [
+            "close",
+            "ma20",
+            "ma50",
+            "pct_1d",
+            "pct_5d",
+            "vol_ratio",
+            "rsi_14",
+            "mfi_14",
+            "adx_14",
+            "plus_di_14",
+            "minus_di_14",
+        ]:
             df[col] = df[col].round(2)
         df["cmf_20"] = df["cmf_20"].round(3)
 
@@ -237,6 +392,12 @@ def compute(prices_df: pd.DataFrame) -> pd.DataFrame:
                     "ticker",
                     "trading_date",
                     "close",
+                    "volume",
+                    "ma20",
+                    "ma50",
+                    "pct_1d",
+                    "pct_5d",
+                    "vol_ratio",
                     "rsi_14",
                     "rsi_label",
                     "mfi_14",
@@ -247,6 +408,9 @@ def compute(prices_df: pd.DataFrame) -> pd.DataFrame:
                     "plus_di_14",
                     "minus_di_14",
                     "adx_label",
+                    "quant_score",
+                    "signal_badge",
+                    "insight_text",
                 ]
             ]
         )
@@ -257,6 +421,7 @@ def compute(prices_df: pd.DataFrame) -> pd.DataFrame:
 
 
 def run():
+    print(f"=== [{VERSION}] BẮT ĐẦU TÍNH CHỈ BÁO & SINH INSIGHT ===")
     engine = make_engine()
     with engine.connect() as conn:
         prices_df = pd.read_sql(text(PRICE_QUERY), conn)
@@ -272,27 +437,45 @@ def run():
 
     create_sql = """
     CREATE TABLE IF NOT EXISTS indicators (
-        ticker       TEXT NOT NULL,
-        trading_date DATE NOT NULL,
-        close        DOUBLE PRECISION,
-        rsi_14       DOUBLE PRECISION,
-        rsi_label    TEXT,
-        mfi_14       DOUBLE PRECISION,
-        mfi_label    TEXT,
-        cmf_20       DOUBLE PRECISION,
-        cmf_label    TEXT,
-        adx_14       DOUBLE PRECISION,
-        plus_di_14   DOUBLE PRECISION,
-        minus_di_14  DOUBLE PRECISION,
-        adx_label    TEXT,
+        ticker        TEXT NOT NULL,
+        trading_date  DATE NOT NULL,
+        close         DOUBLE PRECISION,
+        volume        BIGINT,
+        ma20          DOUBLE PRECISION,
+        ma50          DOUBLE PRECISION,
+        pct_1d        DOUBLE PRECISION,
+        pct_5d        DOUBLE PRECISION,
+        vol_ratio     DOUBLE PRECISION,
+        rsi_14        DOUBLE PRECISION,
+        rsi_label     TEXT,
+        mfi_14        DOUBLE PRECISION,
+        mfi_label     TEXT,
+        cmf_20        DOUBLE PRECISION,
+        cmf_label     TEXT,
+        adx_14        DOUBLE PRECISION,
+        plus_di_14    DOUBLE PRECISION,
+        minus_di_14   DOUBLE PRECISION,
+        adx_label     TEXT,
+        quant_score   INTEGER,
+        signal_badge  TEXT,
+        insight_text  TEXT,
         PRIMARY KEY (ticker, trading_date)
     )
     """
     migrations = [
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS volume BIGINT",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS ma20 DOUBLE PRECISION",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS ma50 DOUBLE PRECISION",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS pct_1d DOUBLE PRECISION",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS pct_5d DOUBLE PRECISION",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS vol_ratio DOUBLE PRECISION",
         "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS adx_14 DOUBLE PRECISION",
         "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS plus_di_14 DOUBLE PRECISION",
         "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS minus_di_14 DOUBLE PRECISION",
         "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS adx_label TEXT",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS quant_score INTEGER",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS signal_badge TEXT",
+        "ALTER TABLE indicators ADD COLUMN IF NOT EXISTS insight_text TEXT",
     ]
 
     with engine.begin() as conn:
@@ -309,15 +492,16 @@ def run():
             chunksize=500,
         )
 
-    latest = ind_df.groupby("ticker").tail(1)
-    print(f"Đã tính xong chỉ báo cho {len(latest)} mã ({len(ind_df)} dòng).")
+    latest = ind_df.groupby("ticker").tail(1).sort_values("quant_score", ascending=False)
     print(
-        latest[
-            ["ticker", "trading_date", "close", "rsi_14", "mfi_14", "cmf_20", "adx_14", "adx_label"]
-        ]
-        .head(10)
-        .to_string(index=False)
+        f"=== [{VERSION}] Đã tính chỉ báo & sinh Insight cho "
+        f"{len(latest)} mã ({len(ind_df)} dòng). ==="
     )
+    preview = latest[
+        ["ticker", "close", "pct_1d", "quant_score", "signal_badge", "insight_text"]
+    ].head(8).copy()
+    preview["insight_text"] = preview["insight_text"].str.slice(0, 65) + "..."
+    print(preview.to_string(index=False))
 
 
 if __name__ == "__main__":
