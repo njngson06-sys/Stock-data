@@ -914,10 +914,65 @@ def _normalize_batch_pct_units(records: list, min_samples: int = 10):
 
 
 def _vndirect_ratio_strategies(codes_csv: str, ratio_codes: str) -> list:
+    from datetime import timedelta
+    cutoff_540d = (datetime.now(VN_TZ) - timedelta(days=540)).strftime("%Y-%m-%d")
+    core_codes = (
+        "PRICE_TO_EARNINGS,PRICE_TO_BOOK,MARKETCAP,DIVIDEND_YIELD,"
+        "EPS,BASIC_EPS,EPS_TR,ROE,ROAE_TR_AVG5Q,ROA,ROAA_TR_AVG5Q,"
+        "DEBT_TO_EQUITY,NET_SALES_GROWTH_YOY,NET_PROFIT_GROWTH_YOY"
+    )
     return [
-        ("q_ratio", {"q": f"code:{codes_csv}~ratioCode:{ratio_codes}", "size": 4000}, 40),
-        ("filter_where", {"filter": f"ratioCode:{ratio_codes}", "where": f"code:{codes_csv}", "size": 4000}, 40),
-        ("q_code", {"q": f"code:{codes_csv}", "size": 5000}, 20),
+        (
+            "latest_ord_date",
+            {
+                "filter": f"ratioCode:{ratio_codes}",
+                "where": f"code:{codes_csv}",
+                "order": "reportDate",
+                "size": 4000,
+            },
+            40,
+        ),
+        (
+            "latest_ord_desc",
+            {
+                "filter": f"ratioCode:{ratio_codes}",
+                "where": f"code:{codes_csv}",
+                "order": "reportDate:desc",
+                "size": 4000,
+            },
+            40,
+        ),
+        (
+            "latest_win_ord_date",
+            {
+                "filter": f"ratioCode:{ratio_codes}",
+                "where": f"code:{codes_csv}~reportDate:gt:{cutoff_540d}",
+                "order": "reportDate",
+                "size": 4000,
+            },
+            40,
+        ),
+        (
+            "latest_core_win",
+            {
+                "filter": f"ratioCode:{core_codes}",
+                "where": f"code:{codes_csv}~reportDate:gt:{cutoff_540d}",
+                "order": "reportDate",
+                "size": 4000,
+            },
+            40,
+        ),
+        (
+            "latest_filter_code",
+            {
+                "filter": f"code:{codes_csv}",
+                "where": f"reportDate:gt:{cutoff_540d}",
+                "order": "reportDate",
+                "size": 5000,
+            },
+            20,
+        ),
+    ]
     ]
 
 
