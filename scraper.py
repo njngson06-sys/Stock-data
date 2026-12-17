@@ -687,27 +687,84 @@ def fetch_universe_parallel(
 
 
 # --- 4. CƠ BẢN / BCTC (BULK-FIRST: VNDIRECT RATIOS -> TCBS FALLBACK) ---
-_VNDIRECT_RATIO_MAP = {
-    "PRICE_TO_EARNINGS": "pe",
-    "PE": "pe",
-    "PRICE_TO_BOOK": "pb",
-    "PB": "pb",
-    "EPS": "eps",
-    "BASIC_EPS": "eps",
-    "ROE": "roe",
-    "ROA": "roa",
-    "MARKETCAP": "market_cap",
-    "MARKET_CAP": "market_cap",
-    "DEBT_TO_EQUITY": "debt_to_equity",
-    "DE_RATIO": "debt_to_equity",
-    "DIVIDEND_YIELD": "dividend_yield",
-    "NET_SALES_GROWTH_YOY": "rev_growth_yoy",
-    "REVENUE_GROWTH_YOY": "rev_growth_yoy",
-    "NET_PROFIT_GROWTH_YOY": "profit_growth_yoy",
-    "EARNING_GROWTH_YOY": "profit_growth_yoy",
-    "NP_GROWTH_YOY": "profit_growth_yoy",
+_VNDIRECT_RATIO_PRIORITY = {
+    # Định giá
+    "PRICE_TO_EARNINGS": ("pe", 3),
+    "PRICE_TO_EARNING": ("pe", 3),
+    "PE": ("pe", 3),
+    "P_E": ("pe", 2),
+    "PE_TTM": ("pe", 2),
+    "PRICE_TO_BOOK": ("pb", 3),
+    "PB": ("pb", 3),
+    "P_B": ("pb", 2),
+    # Thu nhập / sinh lời
+    "EPS": ("eps", 3),
+    "BASIC_EPS": ("eps", 3),
+    "EPS_TR": ("eps", 2),
+    "EPS_TTM": ("eps", 2),
+    "EPS_BASIC": ("eps", 2),
+    "EARNING_PER_SHARE": ("eps", 2),
+    "ROE": ("roe", 3),
+    "ROAE": ("roe", 2),
+    "ROAE_TR_AVG5Q": ("roe", 2),
+    "ROE_AVG": ("roe", 1),
+    "ROA": ("roa", 3),
+    "ROAA": ("roa", 2),
+    "ROAA_TR_AVG5Q": ("roa", 2),
+    "ROA_AVG": ("roa", 1),
+    # Vốn hóa & Đòn bẩy & Cổ tức
+    "MARKETCAP": ("market_cap", 3),
+    "MARKET_CAP": ("market_cap", 3),
+    "MARKET_CAPITALIZATION": ("market_cap", 2),
+    "DEBT_TO_EQUITY": ("debt_to_equity", 3),
+    "DE_RATIO": ("debt_to_equity", 2),
+    "TOTAL_DEBT_TO_EQUITY": ("debt_to_equity", 2),
+    "DEBT_EQUITY": ("debt_to_equity", 2),
+    "DIVIDEND_YIELD": ("dividend_yield", 3),
+    "DIV_YIELD": ("dividend_yield", 2),
+    # Tăng trưởng YoY
+    "NET_SALES_GROWTH_YOY": ("rev_growth_yoy", 3),
+    "REVENUE_GROWTH_YOY": ("rev_growth_yoy", 3),
+    "REV_GROWTH_YOY": ("rev_growth_yoy", 2),
+    "NET_REVENUE_GROWTH_YOY": ("rev_growth_yoy", 2),
+    "REVENUE_GROWTH": ("rev_growth_yoy", 1),
+    "NET_PROFIT_GROWTH_YOY": ("profit_growth_yoy", 3),
+    "EARNING_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "NP_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "NET_INCOME_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "PROFIT_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "NET_PROFIT_GROWTH": ("profit_growth_yoy", 1),
 }
+_VNDIRECT_RATIO_MAP = {k: v[0] for k, v in _VNDIRECT_RATIO_PRIORITY.items()}
 _FUND_PCT_COLS = ("roe", "roa", "rev_growth_yoy", "profit_growth_yoy", "dividend_yield")
+_FUND_CORE_COLS = ("pe", "pb", "roe")
+_VND_FUND_HEADERS = {
+    **HEADERS,
+    "Origin": "https://dstock.vndirect.com.vn",
+    "Referer": "https://dstock.vndirect.com.vn/",
+}
+_TCBS_FUND_HEADERS = {
+    **HEADERS,
+    "Origin": "https://tcinvest.tcbs.com.vn",
+    "Referer": "https://tcinvest.tcbs.com.vn/",
+}
+
+
+def _short_body(resp, limit: int = 120) -> str:
+    try:
+        txt = re.sub(r"\s+", " ", (resp.text or "")).strip()
+        return txt[:limit]
+    except Exception:
+        return ""
+
+
+def _first_float(mapping: dict, *keys):
+    for k in keys:
+        if k in mapping:
+            val = _to_float(mapping.get(k))
+            if val is not None:
+                return val
+    return None
 
 
 def _clean_fundamental_row(row: dict) -> dict:
@@ -761,152 +818,312 @@ def _clean_fundamental_row(row: dict) -> dict:
     }
 
 
-def parse_vndirect_ratios(payload: dict) -> dict:
-    """Chuyển đổi payload /v4/ratios/latest thành dict {ticker: metrics}."""
+def parse_vndirect_ratios(payload: dict, unmatched_codes: set = None) -> dict:
+    """Chuyển đổi payload /v4/ratios/latest thành dict {ticker: metrics}, giữ ngày mới nhất riêng theo từng chỉ số."""
+    if not isinstance(payload, dict):
+        return {}
     items = payload.get("data") or []
+    if not isinstance(items, list):
+        return {}
+
     grouped = {}
+    col_meta = {}  # {ticker: {col: (report_date, priority)}}
     for it in items:
-        sym = str(it.get("code") or "").strip().upper()
+        if not isinstance(it, dict):
+            continue
+        sym = str(it.get("code") or it.get("symbol") or "").strip().upper()
         if not sym:
             continue
-        code = str(it.get("ratioCode") or "").strip().upper()
-        col = _VNDIRECT_RATIO_MAP.get(code)
-        if not col:
+        code = str(it.get("ratioCode") or it.get("ratio_code") or "").strip().upper()
+        mapped = _VNDIRECT_RATIO_PRIORITY.get(code)
+        if not mapped:
+            if unmatched_codes is not None and code:
+                unmatched_codes.add(code)
             continue
-        val = _to_float(it.get("value"))
+        col, prio = mapped
+        raw_val = it.get("value")
+        if raw_val is None:
+            raw_val = it.get("ratioValue")
+        val = _to_float(raw_val)
         if val is None:
             continue
-        rep_date = str(it.get("reportDate") or "")[:10]
-        rec = grouped.setdefault(sym, {"ticker": sym, "report_date": rep_date})
-        if rep_date and rep_date >= rec.get("report_date", ""):
+        rep_date = str(it.get("reportDate") or it.get("report_date") or "")[:10]
+        rec = grouped.setdefault(sym, {"ticker": sym, "report_date": ""})
+        meta = col_meta.setdefault(sym, {})
+        prev = meta.get(col)
+        if prev is None or (rep_date, prio) >= prev:
             rec[col] = val
-            rec["report_date"] = rep_date
-        elif col not in rec:
-            rec[col] = val
+            meta[col] = (rep_date, prio)
+            if rep_date and rep_date > rec["report_date"]:
+                rec["report_date"] = rep_date
     return grouped
 
 
-def parse_tcbs_overview(ticker: str, payload: dict) -> dict:
+def _merge_fundamental_dicts(dst: dict, src: dict):
+    """Gộp bản ghi mới vào dst theo từng cột (chỉ ghi đè khi src có giá trị không rỗng)."""
+    for k, v in src.items():
+        if v is None or v == "":
+            continue
+        if k not in dst or dst[k] is None or dst[k] == "":
+            dst[k] = v
+
+
+def parse_tcbs_overview(ticker: str, payload: dict, scale_pct: bool = True) -> dict:
     if not isinstance(payload, dict) or not payload:
         return {}
+    if isinstance(payload.get("data"), dict):
+        payload = payload["data"]
     rec = {
         "ticker": ticker,
-        "pe": _to_float(payload.get("pe") or payload.get("priceToEarning")),
-        "pb": _to_float(payload.get("pb") or payload.get("priceToBook")),
-        "eps": _to_float(payload.get("eps") or payload.get("earningPerShare")),
-        "roe": _to_float(payload.get("roe")),
-        "roa": _to_float(payload.get("roa")),
-        "market_cap": _to_float(payload.get("marketCap")),
-        "rev_growth_yoy": _to_float(payload.get("yearRevenueGrowth")),
-        "profit_growth_yoy": _to_float(payload.get("yearShareHolderIncomeGrowth")),
-        "debt_to_equity": _to_float(payload.get("debtOnEquity")),
-        "dividend_yield": _to_float(payload.get("dividend")),
+        "pe": _first_float(payload, "pe", "priceToEarning"),
+        "pb": _first_float(payload, "pb", "priceToBook"),
+        "eps": _first_float(payload, "eps", "earningPerShare"),
+        "roe": _first_float(payload, "roe"),
+        "roa": _first_float(payload, "roa"),
+        "market_cap": _first_float(payload, "marketCap"),
+        "rev_growth_yoy": _first_float(payload, "yearRevenueGrowth"),
+        "profit_growth_yoy": _first_float(payload, "yearShareHolderIncomeGrowth"),
+        "debt_to_equity": _first_float(payload, "debtOnEquity"),
+        "dividend_yield": _first_float(payload, "dividend", "dividendYield"),
         "report_date": str(payload.get("lastUpdateDate") or "")[:10],
     }
-    # TCBS overview trả tỷ lệ dưới dạng số thập phân (0.18 = 18%)
-    for col in _FUND_PCT_COLS:
-        if rec.get(col) is not None:
-            rec[col] = rec[col] * 100.0
+    if scale_pct:
+        # Chế độ gọi trực tiếp: TCBS overview thường trả tỷ lệ dạng thập phân (0.18 = 18%)
+        for col in _FUND_PCT_COLS:
+            if rec.get(col) is not None:
+                rec[col] = rec[col] * 100.0
     if not any(rec.get(k) is not None for k in ("pe", "pb", "roe", "market_cap", "eps")):
         return {}
     return rec
 
 
-def _normalize_batch_pct_units(records: list):
-    """Phát hiện theo trung vị lô nếu nguồn VNDirect trả % dưới dạng thập phân (0.15 thay vì 15)."""
+def _normalize_batch_pct_units(records: list, min_samples: int = 10):
+    """Phát hiện theo trung vị lô nếu nguồn trả % dưới dạng thập phân (0.15 thay vì 15)."""
     for col in ("roe", "roa", "dividend_yield"):
         vals = [abs(r[col]) for r in records if r.get(col) is not None and r[col] != 0]
-        if len(vals) >= 10 and float(np.median(vals)) < 0.8:
+        if len(vals) >= min_samples and float(np.median(vals)) < 0.8:
             for r in records:
                 if r.get(col) is not None:
                     r[col] = r[col] * 100.0
     for col in ("rev_growth_yoy", "profit_growth_yoy"):
         vals = [abs(r[col]) for r in records if r.get(col) is not None and r[col] != 0]
-        if len(vals) >= 10 and float(np.median(vals)) < 1.2:
+        if len(vals) >= min_samples and float(np.median(vals)) < 1.2:
             for r in records:
                 if r.get(col) is not None:
                     r[col] = r[col] * 100.0
 
 
+def _vndirect_ratio_strategies(codes_csv: str, ratio_codes: str) -> list:
+    return [
+        ("q_ratio", {"q": f"code:{codes_csv}~ratioCode:{ratio_codes}", "size": 4000}, 40),
+        ("filter_where", {"filter": f"ratioCode:{ratio_codes}", "where": f"code:{codes_csv}", "size": 4000}, 40),
+        ("q_code", {"q": f"code:{codes_csv}", "size": 5000}, 20),
+    ]
+
+
+def _fetch_vndirect_ratio_page(url: str, params: dict) -> tuple:
+    """Trả về (status_code, payload_dict, error_text)."""
+    try:
+        resp = get_session().get(url, params=params, headers=_VND_FUND_HEADERS, timeout=20)
+        if resp.status_code != 200:
+            return resp.status_code, {}, _short_body(resp)
+        try:
+            payload = resp.json()
+        except Exception as exc:
+            return 200, {}, f"JSON parse error: {exc} | {_short_body(resp)}"
+        return 200, payload if isinstance(payload, dict) else {}, ""
+    except Exception as exc:
+        return 0, {}, str(exc)[:140]
+
+
 def fetch_fundamentals(tickers: list) -> pd.DataFrame:
-    """Thu thập BCTC/chỉ số cơ bản theo lô (VNDirect bulk -> TCBS fallback)."""
+    """Thu thập BCTC/chỉ số cơ bản theo lô (VNDirect auto-probe -> TCBS fallback), kèm log chẩn đoán rõ."""
     now_str = datetime.now(VN_TZ).strftime("%Y-%m-%d %H:%M")
     results = {}
-    ratio_codes = ",".join(sorted(set(_VNDIRECT_RATIO_MAP.keys())))
+    if not tickers:
+        return pd.DataFrame()
 
-    # 1. VNDirect ratios/latest theo lô 60 mã
-    batch_size = 60
-    vnd_batches = [tickers[i : i + batch_size] for i in range(0, len(tickers), batch_size)]
-    vnd_raw_rows = []
-    fail_streak = 0
-    print(f"  -> Đang lấy BCTC / Định giá (VNDirect bulk: {len(vnd_batches)} lô)...")
-    for idx, batch in enumerate(vnd_batches, 1):
-        if fail_streak >= DEAD_LIMIT:
-            print("  [Fund VNDirect] Tự ngắt nguồn do lỗi liên tiếp.")
+    ratio_codes = ",".join(sorted(set(_VNDIRECT_RATIO_MAP.keys())))
+    vnd_url = "https://api-finfo.vndirect.com.vn/v4/ratios/latest"
+
+    # 1. Tự động dò cú pháp VNDirect trên lô mẫu (ưu tiên mã thuộc WATCH_LIST để chắc chắn có BCTC)
+    probe_tickers = [t for t in tickers if t in WATCH_SET][:10] or tickers[:10]
+    probe_csv = ",".join(probe_tickers)
+    chosen_strat = None
+    chosen_batch_size = 40
+    vnd_merged = {}
+    probe_unmatched = set()
+    probe_saw_raw_data = False
+
+    print(f"  -> Đang lấy BCTC / Định giá (VNDirect dò cú pháp trên {len(probe_tickers)} mã mẫu)...")
+    for strat_name, params, bsize in _vndirect_ratio_strategies(probe_csv, ratio_codes):
+        status, payload, err = _fetch_vndirect_ratio_page(vnd_url, params)
+        raw_items = payload.get("data") if isinstance(payload.get("data"), list) else []
+        unmatched = set()
+        parsed = parse_vndirect_ratios(payload, unmatched_codes=unmatched) if status == 200 else {}
+        if status != 200:
+            print(f"  [Fund VNDirect probe:{strat_name}] HTTP {status}: {err or 'lỗi kết nối'}")
+            continue
+        if raw_items:
+            probe_saw_raw_data = True
+        probe_unmatched.update(unmatched)
+        print(
+            f"  [Fund VNDirect probe:{strat_name}] HTTP 200 | raw={len(raw_items)} dòng | khớp={len(parsed)} mã"
+        )
+        if parsed:
+            chosen_strat = strat_name
+            chosen_batch_size = bsize
+            for tk, rec in parsed.items():
+                vnd_merged[tk] = rec
+            if unmatched:
+                print(
+                    f"  [Fund VNDirect] ratioCode chưa ánh xạ mẫu: {sorted(unmatched)[:12]}"
+                )
             break
-        url = "https://api-finfo.vndirect.com.vn/v4/ratios/latest"
-        params = {
-            "filter": f"ratioCode:{ratio_codes}",
-            "where": f"code:{','.join(batch)}",
-            "size": 2500,
-        }
-        try:
-            resp = get_session().get(url, params=params, headers=HEADERS, timeout=20)
-            if resp.status_code != 200:
-                # Thử cú pháp q= nếu endpoint không chấp nhận where=
-                params_alt = {
-                    "q": f"code:{','.join(batch)}",
-                    "size": 2500,
-                }
-                resp = get_session().get(url, params=params_alt, headers=HEADERS, timeout=20)
-            if resp.status_code == 200:
+        elif raw_items:
+            sample = raw_items[0] if isinstance(raw_items[0], dict) else {}
+            print(
+                f"  [Fund VNDirect probe:{strat_name}] Có dữ liệu nhưng chưa khớp ratioCode. "
+                f"Keys={sorted(sample.keys())[:10]} | Chưa ánh xạ={sorted(unmatched)[:15]}"
+            )
+
+    if chosen_strat:
+        remaining = [t for t in tickers if t not in vnd_merged]
+        vnd_batches = [
+            remaining[i : i + chosen_batch_size]
+            for i in range(0, len(remaining), chosen_batch_size)
+        ]
+        print(
+            f"  -> VNDirect dùng chiến lược '{chosen_strat}' "
+            f"(lô {chosen_batch_size} mã, {len(vnd_batches)} lô còn lại)..."
+        )
+        fail_streak = 0
+        logged_err = 0
+        for batch in vnd_batches:
+            if fail_streak >= DEAD_LIMIT:
+                print(f"  [Fund VNDirect] Tự ngắt nguồn do lỗi liên tiếp ({DEAD_LIMIT} lần).")
+                break
+            codes_csv = ",".join(batch)
+            params = dict(_vndirect_ratio_strategies(codes_csv, ratio_codes)[
+                ["q_ratio", "filter_where", "q_code"].index(chosen_strat)
+            ][1])
+            status, payload, err = _fetch_vndirect_ratio_page(vnd_url, params)
+            if status != 200:
+                fail_streak += 1
+                if logged_err < 3:
+                    print(f"  [Fund VNDirect] HTTP {status}: {err or 'lỗi kết nối'}")
+                    logged_err += 1
+                continue
+            parsed = parse_vndirect_ratios(payload)
+            # Đọc thêm trang nếu vượt size giới hạn (tối đa 5 trang/lô)
+            total_pages = int(_to_float(payload.get("totalPages")) or 1)
+            if total_pages > 1:
+                for pg in range(2, min(total_pages, 5) + 1):
+                    p_next = {**params, "page": pg}
+                    st2, pl2, _ = _fetch_vndirect_ratio_page(vnd_url, p_next)
+                    if st2 != 200:
+                        break
+                    for tk2, rec2 in parse_vndirect_ratios(pl2).items():
+                        _merge_fundamental_dicts(parsed.setdefault(tk2, {"ticker": tk2}), rec2)
+            if parsed:
                 fail_streak = 0
-                parsed = parse_vndirect_ratios(resp.json())
-                vnd_raw_rows.extend(parsed.values())
+                for tk, rec in parsed.items():
+                    _merge_fundamental_dicts(vnd_merged.setdefault(tk, {"ticker": tk}), rec)
             else:
                 fail_streak += 1
-        except Exception:
-            fail_streak += 1
-        time.sleep(0.08)
+                if logged_err < 2:
+                    raw_cnt = len(payload.get("data") or [])
+                    print(f"  [Fund VNDirect] Lô trả HTTP 200 nhưng khớp=0 mã (raw={raw_cnt}).")
+                    logged_err += 1
+            time.sleep(0.06)
+    elif probe_saw_raw_data:
+        print(
+            "  [Fund VNDirect] Endpoint trả dữ liệu nhưng 0 ratioCode khớp bản đồ V4.0. "
+            f"Mẫu mã chưa ánh xạ: {sorted(probe_unmatched)[:20]}"
+        )
+    else:
+        print("  [Fund VNDirect] Không thu được dữ liệu từ cả 3 cú pháp -> chuyển TCBS fallback.")
 
-    if vnd_raw_rows:
-        _normalize_batch_pct_units(vnd_raw_rows)
+    if vnd_merged:
+        vnd_raw_rows = list(vnd_merged.values())
+        _normalize_batch_pct_units(vnd_raw_rows, min_samples=10)
         for rec in vnd_raw_rows:
             rec["source"] = "vndirect"
             rec["updated_at"] = now_str
             results[rec["ticker"]] = _clean_fundamental_row(rec)
         print(f"  [Fund VNDirect] Thu được {len(results)} mã.")
 
-    # 2. TCBS fallback cho các mã còn thiếu (ưu tiên WATCH_LIST, giới hạn tối đa 200 lượt gọi)
-    missing = [t for t in tickers if t not in results]
-    missing_prioritized = [t for t in missing if t in WATCH_SET] + [
-        t for t in missing if t not in WATCH_SET
-    ]
-    to_fetch = missing_prioritized[:200]
-    tcbs_cnt = 0
+    # 2. TCBS fallback cho mã còn thiếu hoàn toàn hoặc thiếu cả 3 chỉ số lõi (P/E, P/B, ROE)
+    def _needs_core(tk: str) -> bool:
+        r = results.get(tk)
+        if not r:
+            return True
+        return not any(r.get(k) is not None for k in _FUND_CORE_COLS)
+
+    missing_full = [t for t in tickers if t not in results]
+    partial_core = [t for t in tickers if t in results and _needs_core(t)]
+    prioritized = (
+        [t for t in missing_full if t in WATCH_SET]
+        + [t for t in partial_core if t in WATCH_SET]
+        + [t for t in missing_full if t not in WATCH_SET]
+        + [t for t in partial_core if t not in WATCH_SET]
+    )
+    to_fetch = prioritized[:200]
+    tcbs_raw_rows = []
     if to_fetch:
+        print(f"  -> Thử bổ sung BCTC từ TCBS fallback ({len(to_fetch)} mã ưu tiên)...")
         tcbs_streak = 0
+        tcbs_logged = 0
+        last_err = ""
         for tk in to_fetch:
             if tcbs_streak >= DEAD_LIMIT:
+                print(
+                    f"  [Fund TCBS fallback] Tự ngắt sau {DEAD_LIMIT} lỗi liên tiếp "
+                    f"(lỗi cuối: {last_err})."
+                )
                 break
             try:
                 url = f"https://apipubaws.tcbs.com.vn/tcanalysis/v1/ticker/{tk}/overview"
-                resp = get_session().get(url, headers=HEADERS, timeout=12)
+                resp = get_session().get(url, headers=_TCBS_FUND_HEADERS, timeout=12)
                 if resp.status_code != 200:
                     tcbs_streak += 1
+                    last_err = f"HTTP {resp.status_code} ({_short_body(resp)})"
+                    if tcbs_logged < 3:
+                        print(f"  [Fund TCBS {tk}] {last_err}")
+                        tcbs_logged += 1
                     continue
-                tcbs_streak = 0
-                rec = parse_tcbs_overview(tk, resp.json())
+                payload = resp.json()
+                rec = parse_tcbs_overview(tk, payload, scale_pct=False)
                 if rec:
-                    rec["source"] = "tcbs"
-                    rec["updated_at"] = now_str
-                    results[tk] = _clean_fundamental_row(rec)
-                    tcbs_cnt += 1
-            except Exception:
+                    tcbs_streak = 0
+                    tcbs_raw_rows.append(rec)
+                else:
+                    tcbs_streak += 1
+                    keys = sorted(payload.keys())[:10] if isinstance(payload, dict) else type(payload).__name__
+                    last_err = f"HTTP 200 nhưng không khớp trường (keys={keys})"
+                    if tcbs_logged < 3:
+                        print(f"  [Fund TCBS {tk}] {last_err}")
+                        tcbs_logged += 1
+            except Exception as exc:
                 tcbs_streak += 1
-            time.sleep(0.05)
-        if tcbs_cnt:
-            print(f"  [Fund TCBS fallback] Bổ sung thêm {tcbs_cnt} mã.")
+                last_err = str(exc)[:140]
+                if tcbs_logged < 3:
+                    print(f"  [Fund TCBS {tk}] Lỗi: {last_err}")
+                    tcbs_logged += 1
+            time.sleep(0.08)
+
+        if tcbs_raw_rows:
+            _normalize_batch_pct_units(tcbs_raw_rows, min_samples=3)
+            tcbs_cnt = 0
+            for rec in tcbs_raw_rows:
+                tk = rec["ticker"]
+                cleaned = _clean_fundamental_row({**rec, "source": "tcbs", "updated_at": now_str})
+                if tk in results:
+                    _merge_fundamental_dicts(results[tk], cleaned)
+                else:
+                    results[tk] = cleaned
+                tcbs_cnt += 1
+            print(f"  [Fund TCBS fallback] Bổ sung thành công {tcbs_cnt} mã.")
 
     if not results:
         print("  [Fund] Không lấy được BCTC mới (sẽ giữ nguyên dữ liệu cũ trong DB nếu có).")
@@ -921,6 +1138,8 @@ def fetch_fundamentals(tickers: list) -> pd.DataFrame:
     for c in cols:
         if c not in df.columns:
             df[c] = None
+    core_ok = int(df[["pe", "pb", "roe"]].notna().any(axis=1).sum())
+    print(f"  [Fund tổng hợp] {len(df)} mã (có ít nhất 1 trong P/E, P/B, ROE: {core_ok} mã).")
     return df[cols].sort_values("ticker").reset_index(drop=True)
 
 
@@ -1577,6 +1796,7 @@ def load_to_database(
             text("DELETE FROM market_news WHERE LEFT(published_at, 10) < :cutoff"),
             {"cutoff": cutoff_news},
         )
+        total_fund = conn.execute(text("SELECT COUNT(*) FROM stock_fundamentals")).scalar()
         total_news = conn.execute(text("SELECT COUNT(*) FROM market_news")).scalar()
 
     dt = time.time() - t0
@@ -1584,7 +1804,7 @@ def load_to_database(
         f"Đã UPSERT Neon trong {dt:.1f}s: "
         f"universe={len(universe_df)} mã | "
         f"giá mới={len(prices_df):,} dòng | "
-        f"BCTC={len(fund_df)} mã | "
+        f"BCTC={len(fund_df)} mã (DB={total_fund}) | "
         f"ngoại/tự doanh={len(flow_df):,} dòng | "
         f"kho tin={total_news} bài ({NEWS_RETENTION_DAYS} ngày)."
     )
