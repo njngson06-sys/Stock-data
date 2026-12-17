@@ -2,8 +2,14 @@ name: Daily Stock Scraper
 
 on:
   schedule:
-    - cron: '15 10 * * 1-5'   # 17:15 giờ VN, từ Thứ 2 đến Thứ 6
-  workflow_dispatch:          # Hiện nút "Run workflow" để chạy thủ công
+    - cron: '15 10 * * 1-5'
+  push:
+    branches: [main, master]
+    paths:
+      - '*.py'
+      - 'requirements.txt'
+      - '.github/workflows/daily_run.yml'
+  workflow_dispatch:
 
 concurrency:
   group: daily-run
