@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam"
+company_name: ""
 close: 46.85
 pct_1d: -0.85
 pct_5d: -3.7
@@ -37,7 +37,7 @@ patterns: "MACD cắt xuống, Quá bán RSI, Phân kỳ dương RSI, Ngoại x�
 tags: [chung-khoan, quantpulse, vcb]
 ---
 
-# VCB — Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam
+# VCB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

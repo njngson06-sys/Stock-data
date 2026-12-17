@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Quân đội"
+company_name: ""
 close: 18.05
 pct_1d: -1.1
 pct_5d: -1.63
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, mbb]
 ---
 
-# MBB — Ngân hàng Thương mại Cổ phần Quân đội
+# MBB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

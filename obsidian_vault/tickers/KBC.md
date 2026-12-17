@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP"
+company_name: ""
 close: 26.45
 pct_1d: -0.38
 pct_5d: 0.57
@@ -37,7 +37,7 @@ patterns: "Death Cross, Nén BB"
 tags: [chung-khoan, quantpulse, kbc]
 ---
 
-# KBC — Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP
+# KBC — KCN & Cao su
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 

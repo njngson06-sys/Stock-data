@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
-company_name: "Công ty Cổ phần nhựa Bình Minh"
+company_name: ""
 close: 128.9
 pct_1d: 0.0
 pct_5d: -0.54
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, bmp]
 ---
 
-# BMP — Công ty Cổ phần nhựa Bình Minh
+# BMP — Hóa chất & VLXD
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Hóa chất & VLXD**
 

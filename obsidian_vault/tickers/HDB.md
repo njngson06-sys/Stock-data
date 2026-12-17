@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh"
+company_name: ""
 close: 20.3
 pct_1d: -1.46
 pct_5d: -1.69
@@ -37,7 +37,7 @@ patterns: "Quá bán RSI, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, hdb]
 ---
 
-# HDB — Ngân hàng Thương mại Cổ phần Phát triển Thành phố Hồ Chí Minh
+# HDB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

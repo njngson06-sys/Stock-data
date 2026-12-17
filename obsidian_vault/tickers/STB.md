@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng TMCP Sài Gòn Tài Lộc"
+company_name: ""
 close: 69.5
 pct_1d: -0.14
 pct_5d: -1.7
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, stb]
 ---
 
-# STB — Ngân hàng TMCP Sài Gòn Tài Lộc
+# STB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật"
+company_name: ""
 close: 6.62
 pct_1d: 2.64
 pct_5d: 1.53
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, ijc]
 ---
 
-# IJC — Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật
+# IJC — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công Ty Cổ Phần Chứng Khoán VietinBank"
+company_name: ""
 close: 21.1
 pct_1d: -0.47
 pct_5d: 0.72
@@ -37,7 +37,7 @@ patterns: "Death Cross"
 tags: [chung-khoan, quantpulse, cts]
 ---
 
-# CTS — Công Ty Cổ Phần Chứng Khoán VietinBank
+# CTS — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

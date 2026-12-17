@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Bluemarq Group"
+company_name: ""
 close: 10.05
 pct_1d: -0.5
 pct_5d: -1.47
@@ -37,7 +37,7 @@ patterns: "Death Cross"
 tags: [chung-khoan, quantpulse, dxg]
 ---
 
-# DXG — Công ty Cổ phần Bluemarq Group
+# DXG — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

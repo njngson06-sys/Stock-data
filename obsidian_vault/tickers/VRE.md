@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Vincom Retail"
+company_name: ""
 close: 23.15
 pct_1d: 0.43
 pct_5d: -1.07
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, vre]
 ---
 
-# VRE — Công ty Cổ phần Vincom Retail
+# VRE — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

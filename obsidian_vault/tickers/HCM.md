@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh"
+company_name: ""
 close: 22.25
 pct_1d: -0.22
 pct_5d: -1.55
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, hcm]
 ---
 
-# HCM — Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh
+# HCM — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Cảng & Vận tải"
-company_name: "Công Ty TNHH Vận Tải Và Công Nghiệp Hàng Hải Gemadept Holding"
+company_name: ""
 close: 49.65
 pct_1d: 0.1
 pct_5d: 1.33
@@ -37,7 +37,7 @@ patterns: "Ngoại gom mạnh"
 tags: [chung-khoan, quantpulse, gmd]
 ---
 
-# GMD — Công Ty TNHH Vận Tải Và Công Nghiệp Hàng Hải Gemadept Holding
+# GMD — Cảng & Vận tải
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Cảng & Vận tải**
 

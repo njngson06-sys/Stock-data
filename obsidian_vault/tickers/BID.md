@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam"
+company_name: ""
 close: 24.4
 pct_1d: -0.61
 pct_5d: -1.41
@@ -37,7 +37,7 @@ patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, bid]
 ---
 
-# BID — Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam
+# BID — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

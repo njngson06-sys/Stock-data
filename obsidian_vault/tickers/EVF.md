@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bảo hiểm & Tài chính"
-company_name: "Công ty Tài chính Tổng hợp Cổ phần Điện lực"
+company_name: ""
 close: 10.7
 pct_1d: 0.0
 pct_5d: -0.93
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, evf]
 ---
 
-# EVF — Công ty Tài chính Tổng hợp Cổ phần Điện lực
+# EVF — Bảo hiểm & Tài chính
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bảo hiểm & Tài chính**
 

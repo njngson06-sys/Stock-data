@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam"
+company_name: ""
 close: 15.2
 pct_1d: -0.98
 pct_5d: -0.65
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, eib]
 ---
 
-# EIB — Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam
+# EIB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

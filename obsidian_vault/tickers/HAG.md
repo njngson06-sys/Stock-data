@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Công ty Cổ phần Hoàng Anh Gia Lai"
+company_name: ""
 close: 13.65
 pct_1d: 0.0
 pct_5d: -1.09
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, hag]
 ---
 
-# HAG — Công ty Cổ phần Hoàng Anh Gia Lai
+# HAG — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

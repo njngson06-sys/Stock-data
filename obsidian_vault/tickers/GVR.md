@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần"
+company_name: ""
 close: 27.9
 pct_1d: -1.41
 pct_5d: -4.94
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, gvr]
 ---
 
-# GVR — Tập đoàn Công nghiệp Cao su Việt Nam - Công ty cổ phần
+# GVR — KCN & Cao su
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 

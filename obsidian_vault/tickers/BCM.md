@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP"
+company_name: ""
 close: 31.6
 pct_1d: -0.78
 pct_5d: 0.32
@@ -37,7 +37,7 @@ patterns: "MACD cắt lên"
 tags: [chung-khoan, quantpulse, bcm]
 ---
 
-# BCM — Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP
+# BCM — KCN & Cao su
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 

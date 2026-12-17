@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Nam Á"
+company_name: ""
 close: 12.45
 pct_1d: 2.47
 pct_5d: 0.81
@@ -37,7 +37,7 @@ patterns: "Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, nab]
 ---
 
-# NAB — Ngân hàng Thương mại Cổ phần Nam Á
+# NAB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

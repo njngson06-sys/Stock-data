@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thép & Kim loại"
-company_name: "Công ty Cổ phần Tập đoàn Hoa Sen"
+company_name: ""
 close: 9.91
 pct_1d: 0.0
 pct_5d: -4.25
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, hsg]
 ---
 
-# HSG — Công ty Cổ phần Tập đoàn Hoa Sen
+# HSG — Thép & Kim loại
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thép & Kim loại**
 

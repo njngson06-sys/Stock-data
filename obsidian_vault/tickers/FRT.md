@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bán lẻ"
-company_name: "Công ty cổ phần Bán lẻ Kỹ thuật số FPT"
+company_name: ""
 close: 152.5
 pct_1d: 0.0
 pct_5d: -1.1
@@ -37,7 +37,7 @@ patterns: "MACD cắt xuống, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, frt]
 ---
 
-# FRT — Công ty cổ phần Bán lẻ Kỹ thuật số FPT
+# FRT — Bán lẻ
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
 
@@ -56,7 +56,7 @@ FRT (HOSE · Bán lẻ) — Tích cực (Tổng hợp 64.0/100 | KT 77.0). Cấu
 
 ## Tin tức gần đây
 
-- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock · 2026-12-17 19:01 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock TT · 2026-12-17 19:01 · Trung tính)*
 - [Cuộc đua mở rộng chuỗi bán lẻ năm 2027: MWG, FRT có gì đáng chú ý?](https://cafef.vn/cuoc-dua-mo-rong-chuoi-ban-le-nam-2027-mwg-frt-co-gi-dang-chu-y-188261216213622438.chn) *(CafeF · 2026-12-17 00:01 · Tích cực)*
 
 ## Ghi chú cá nhân

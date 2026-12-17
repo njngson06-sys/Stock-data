@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công ty Cổ phần Chứng khoán FPT"
+company_name: ""
 close: 16.15
 pct_1d: -0.92
 pct_5d: -5.56
@@ -37,7 +37,7 @@ patterns: "Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, fts]
 ---
 
-# FTS — Công ty Cổ phần Chứng khoán FPT
+# FTS — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

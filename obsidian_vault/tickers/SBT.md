@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Công ty Cổ phần Thành Thành Công - Biên Hòa"
+company_name: ""
 close: 21.4
 pct_1d: -0.93
 pct_5d: -1.15
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, sbt]
 ---
 
-# SBT — Công ty Cổ phần Thành Thành Công - Biên Hòa
+# SBT — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

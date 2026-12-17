@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Công nghệ & VT"
-company_name: "Công ty Cổ phần Tập đoàn Công nghệ CMC"
+company_name: ""
 close: 22.3
 pct_1d: -5.91
 pct_5d: 7.21
@@ -37,7 +37,7 @@ patterns: "Golden Cross"
 tags: [chung-khoan, quantpulse, cmg]
 ---
 
-# CMG — Công ty Cổ phần Tập đoàn Công nghệ CMC
+# CMG — Công nghệ & VT
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Công nghệ & VT**
 

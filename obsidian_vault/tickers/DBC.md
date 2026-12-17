@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Công ty Cổ phần Tập đoàn Dabaco Việt Nam"
+company_name: ""
 close: 15.4
 pct_1d: -0.96
 pct_5d: 0.0
@@ -37,7 +37,7 @@ patterns: "Death Cross"
 tags: [chung-khoan, quantpulse, dbc]
 ---
 
-# DBC — Công ty Cổ phần Tập đoàn Dabaco Việt Nam
+# DBC — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

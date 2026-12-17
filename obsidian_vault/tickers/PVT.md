@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Dầu khí"
-company_name: "Tổng Công ty Cổ phần Vận tải dầu khí"
+company_name: ""
 close: 18.25
 pct_1d: 0.83
 pct_5d: -0.82
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, pvt]
 ---
 
-# PVT — Tổng Công ty Cổ phần Vận tải dầu khí
+# PVT — Dầu khí
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Dầu khí**
 

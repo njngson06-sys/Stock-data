@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Công Thương Việt Nam"
+company_name: ""
 close: 29.6
 pct_1d: -0.67
 pct_5d: -0.34
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại gom mạnh"
 tags: [chung-khoan, quantpulse, ctg]
 ---
 
-# CTG — Ngân hàng Thương mại Cổ phần Công Thương Việt Nam
+# CTG — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

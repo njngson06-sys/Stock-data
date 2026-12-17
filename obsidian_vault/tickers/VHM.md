@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty cổ phần Vinhomes"
+company_name: ""
 close: 55.7
 pct_1d: -2.28
 pct_5d: 1.27
@@ -37,7 +37,7 @@ patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, vhm]
 ---
 
-# VHM — Công ty cổ phần Vinhomes
+# VHM — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

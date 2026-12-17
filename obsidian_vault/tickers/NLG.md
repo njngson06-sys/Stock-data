@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Đầu tư Nam Long"
+company_name: ""
 close: 19.0
 pct_1d: 1.06
 pct_5d: -5.39
@@ -37,7 +37,7 @@ patterns: "Quá bán RSI, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, nlg]
 ---
 
-# NLG — Công ty Cổ phần Đầu tư Nam Long
+# NLG — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

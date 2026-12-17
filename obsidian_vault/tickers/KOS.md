@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty cổ phần Kosy"
+company_name: ""
 close: 2.73
 pct_1d: 6.64
 pct_5d: 13.28
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, kos]
 ---
 
-# KOS — Công ty cổ phần Kosy
+# KOS — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

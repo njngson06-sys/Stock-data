@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thủy sản & Dệt may"
-company_name: "Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công"
+company_name: ""
 close: 13.75
 pct_1d: -2.83
 pct_5d: 1.48
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, tcm]
 ---
 
-# TCM — Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công
+# TCM — Thủy sản & Dệt may
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thủy sản & Dệt may**
 

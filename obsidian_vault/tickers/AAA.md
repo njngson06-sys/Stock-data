@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
-company_name: "Công ty cổ phần Nhựa An Phát Xanh"
+company_name: ""
 close: 6.22
 pct_1d: 0.65
 pct_5d: 0.81
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, aaa]
 ---
 
-# AAA — Công ty cổ phần Nhựa An Phát Xanh
+# AAA — Hóa chất & VLXD
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Hóa chất & VLXD**
 

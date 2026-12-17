@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Cảng & Vận tải"
-company_name: "Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn"
+company_name: ""
 close: 38.65
 pct_1d: 0.13
 pct_5d: 1.18
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, scs]
 ---
 
-# SCS — Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn
+# SCS — Cảng & Vận tải
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Cảng & Vận tải**
 

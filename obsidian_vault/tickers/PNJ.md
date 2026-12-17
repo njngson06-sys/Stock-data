@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bán lẻ"
-company_name: "Công ty Cổ phần Vàng bạc đá quý Phú Nhuận"
+company_name: ""
 close: 14.8
 pct_1d: 1.72
 pct_5d: 32.14
@@ -37,7 +37,7 @@ patterns: "Breakout KL, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, pnj]
 ---
 
-# PNJ — Công ty Cổ phần Vàng bạc đá quý Phú Nhuận
+# PNJ — Bán lẻ
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
 

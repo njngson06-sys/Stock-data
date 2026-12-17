@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bảo hiểm & Tài chính"
-company_name: "Tập đoàn Bảo Việt"
+company_name: ""
 close: 52.5
 pct_1d: -1.87
 pct_5d: -6.42
@@ -37,7 +37,7 @@ patterns: "MACD cắt xuống, Phân kỳ dương RSI, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, bvh]
 ---
 
-# BVH — Tập đoàn Bảo Việt
+# BVH — Bảo hiểm & Tài chính
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bảo hiểm & Tài chính**
 

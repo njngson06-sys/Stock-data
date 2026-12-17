@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Dầu khí"
-company_name: "Tổng Công ty Cổ phần Khoan và Dịch vụ khoan dầu khí"
+company_name: ""
 close: 15.65
 pct_1d: -0.32
 pct_5d: -7.67
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, pvd]
 ---
 
-# PVD — Tổng Công ty Cổ phần Khoan và Dịch vụ khoan dầu khí
+# PVD — Dầu khí
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Dầu khí**
 

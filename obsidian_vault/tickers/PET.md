@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bán lẻ"
-company_name: "Tổng Công Ty Cổ Phần Dịch Vụ Tổng Hợp Dầu Khí"
+company_name: ""
 close: 53.8
 pct_1d: 1.89
 pct_5d: 12.08
@@ -37,7 +37,7 @@ patterns: "Breakout KL"
 tags: [chung-khoan, quantpulse, pet]
 ---
 
-# PET — Tổng Công Ty Cổ Phần Dịch Vụ Tổng Hợp Dầu Khí
+# PET — Bán lẻ
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
 

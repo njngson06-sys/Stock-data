@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Điện & Tiện ích"
-company_name: "Công ty Cổ phần - Tổng công ty nước - Môi trường Bình Dương"
+company_name: ""
 close: 39.7
 pct_1d: -5.59
 pct_5d: -6.37
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, bwe]
 ---
 
-# BWE — Công ty Cổ phần - Tổng công ty nước - Môi trường Bình Dương
+# BWE — Điện & Tiện ích
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
 

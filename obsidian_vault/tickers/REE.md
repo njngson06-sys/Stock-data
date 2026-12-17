@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Điện & Tiện ích"
-company_name: "Công ty Cổ phần Cơ điện lạnh"
+company_name: ""
 close: 45.35
 pct_1d: 0.55
 pct_5d: 2.49
@@ -37,7 +37,7 @@ patterns: "MACD cắt lên"
 tags: [chung-khoan, quantpulse, ree]
 ---
 
-# REE — Công ty Cổ phần Cơ điện lạnh
+# REE — Điện & Tiện ích
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
 

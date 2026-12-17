@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Kỹ Thương Việt Nam - Techcombank"
+company_name: ""
 close: 20.4
 pct_1d: -1.69
 pct_5d: -3.09
@@ -37,7 +37,7 @@ patterns: "MACD cắt xuống"
 tags: [chung-khoan, quantpulse, tcb]
 ---
 
-# TCB — Ngân hàng Thương mại Cổ phần Kỹ Thương Việt Nam - Techcombank
+# TCB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

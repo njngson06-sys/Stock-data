@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Công ty Cổ phần Cao su Phước Hòa"
+company_name: ""
 close: 27.7
 pct_1d: 0.36
 pct_5d: -1.77
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, phr]
 ---
 
-# PHR — Công ty Cổ phần Cao su Phước Hòa
+# PHR — KCN & Cao su
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 

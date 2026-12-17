@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Công ty Cổ phần Tập đoàn Masan"
+company_name: ""
 close: 66.0
 pct_1d: -0.75
 pct_5d: -2.8
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, msn]
 ---
 
-# MSN — Công ty Cổ phần Tập đoàn Masan
+# MSN — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

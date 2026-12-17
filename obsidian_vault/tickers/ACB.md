@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Á Châu"
+company_name: ""
 close: 19.5
 pct_1d: -1.02
 pct_5d: -2.01
@@ -37,7 +37,7 @@ patterns: "MACD cắt xuống, Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, acb]
 ---
 
-# ACB — Ngân hàng Thương mại Cổ phần Á Châu
+# ACB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

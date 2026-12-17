@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Đông Nam Á"
+company_name: ""
 close: 15.05
 pct_1d: 1.69
 pct_5d: 1.35
@@ -37,7 +37,7 @@ patterns: "MACD cắt lên"
 tags: [chung-khoan, quantpulse, ssb]
 ---
 
-# SSB — Ngân hàng Thương mại Cổ phần Đông Nam Á
+# SSB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
-company_name: "Tổng Công ty Cổ phần Phân bón và Hóa chất dầu khí"
+company_name: ""
 close: 17.45
 pct_1d: 1.75
 pct_5d: 1.16
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, dpm]
 ---
 
-# DPM — Tổng Công ty Cổ phần Phân bón và Hóa chất dầu khí
+# DPM — Hóa chất & VLXD
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Hóa chất & VLXD**
 

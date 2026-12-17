@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công ty Cổ phần Chứng khoán BIDV"
+company_name: ""
 close: 26.6
 pct_1d: -1.66
 pct_5d: 2.11
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, bsi]
 ---
 
-# BSI — Công ty Cổ phần Chứng khoán BIDV
+# BSI — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

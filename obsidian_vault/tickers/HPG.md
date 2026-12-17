@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thép & Kim loại"
-company_name: "Công ty Cổ phần Tập đoàn Hòa Phát"
+company_name: ""
 close: 19.9
 pct_1d: 0.0
 pct_5d: -1.49
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, hpg]
 ---
 
-# HPG — Công ty Cổ phần Tập đoàn Hòa Phát
+# HPG — Thép & Kim loại
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thép & Kim loại**
 

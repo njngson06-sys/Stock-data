@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Dầu khí"
-company_name: "Tổng Công ty Khí Việt Nam - CTCP"
+company_name: ""
 close: 70.3
 pct_1d: 0.43
 pct_5d: -1.54
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, gas]
 ---
 
-# GAS — Tổng Công ty Khí Việt Nam - CTCP
+# GAS — Dầu khí
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Dầu khí**
 

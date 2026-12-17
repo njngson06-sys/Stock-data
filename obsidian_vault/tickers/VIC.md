@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Tập đoàn VINGROUP - CTCP"
+company_name: ""
 close: 243.8
 pct_1d: 0.12
 pct_5d: -1.49
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, vic]
 ---
 
-# VIC — Tập đoàn VINGROUP - CTCP
+# VIC — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Xây dựng & Hạ tầng"
-company_name: "Công ty Cổ phần Tập đoàn Gelex"
+company_name: ""
 close: 19.0
 pct_1d: 0.0
 pct_5d: 2.7
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, gex]
 ---
 
-# GEX — Công ty Cổ phần Tập đoàn Gelex
+# GEX — Xây dựng & Hạ tầng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Xây dựng & Hạ tầng**
 
@@ -56,7 +56,7 @@ GEX (HOSE · Xây dựng & Hạ tầng) — Thận trọng (Tổng hợp 34.0/10
 
 ## Tin tức gần đây
 
-- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock · 2026-12-17 19:01 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock TT · 2026-12-17 19:01 · Trung tính)*
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

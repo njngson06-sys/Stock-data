@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Công ty Cổ phần Sữa Việt Nam"
+company_name: ""
 close: 51.8
 pct_1d: -0.95
 pct_5d: -2.23
@@ -37,7 +37,7 @@ patterns: "MACD cắt xuống"
 tags: [chung-khoan, quantpulse, vnm]
 ---
 
-# VNM — Công ty Cổ phần Sữa Việt Nam
+# VNM — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

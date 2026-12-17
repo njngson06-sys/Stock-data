@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam"
+company_name: ""
 close: 34.0
 pct_1d: -0.29
 pct_5d: 1.8
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, lpb]
 ---
 
-# LPB — Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam
+# LPB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

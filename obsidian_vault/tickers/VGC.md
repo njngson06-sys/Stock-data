@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Tổng Công ty Viglacera - CTCP"
+company_name: ""
 close: 39.25
 pct_1d: -0.25
 pct_5d: -0.13
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, vgc]
 ---
 
-# VGC — Tổng Công ty Viglacera - CTCP
+# VGC — KCN & Cao su
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 

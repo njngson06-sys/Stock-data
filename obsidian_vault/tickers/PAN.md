@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Công ty Cổ phần Tập đoàn PAN"
+company_name: ""
 close: 16.85
 pct_1d: -1.17
 pct_5d: 2.43
@@ -37,7 +37,7 @@ patterns: "Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, pan]
 ---
 
-# PAN — Công ty Cổ phần Tập đoàn PAN
+# PAN — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công ty Cổ phần Chứng khoán VNDIRECT"
+company_name: ""
 close: 13.3
 pct_1d: -0.37
 pct_5d: -1.48
@@ -37,7 +37,7 @@ patterns: "Death Cross"
 tags: [chung-khoan, quantpulse, vnd]
 ---
 
-# VND — Công ty Cổ phần Chứng khoán VNDIRECT
+# VND — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

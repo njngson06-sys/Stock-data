@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Xây dựng & Hạ tầng"
-company_name: "Công ty cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả"
+company_name: ""
 close: 8.95
 pct_1d: -0.44
 pct_5d: 0.45
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, hhv]
 ---
 
-# HHV — Công ty cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả
+# HHV — Xây dựng & Hạ tầng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Xây dựng & Hạ tầng**
 

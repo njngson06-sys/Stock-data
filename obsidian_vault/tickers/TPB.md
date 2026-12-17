@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại cổ phần Tiên Phong"
+company_name: ""
 close: 12.15
 pct_1d: 0.41
 pct_5d: -2.8
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, tpb]
 ---
 
-# TPB — Ngân hàng Thương mại cổ phần Tiên Phong
+# TPB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

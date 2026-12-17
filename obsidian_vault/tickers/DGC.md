@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
-company_name: "Công ty cổ phần Tập đoàn Hóa chất Đức Giang"
+company_name: ""
 close: 35.3
 pct_1d: 4.75
 pct_5d: 2.62
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, dgc]
 ---
 
-# DGC — Công ty cổ phần Tập đoàn Hóa chất Đức Giang
+# DGC — Hóa chất & VLXD
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Hóa chất & VLXD**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn"
+company_name: ""
 close: 43.45
 pct_1d: -0.11
 pct_5d: -1.03
@@ -37,7 +37,7 @@ patterns: "Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, sab]
 ---
 
-# SAB — Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn
+# SAB — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

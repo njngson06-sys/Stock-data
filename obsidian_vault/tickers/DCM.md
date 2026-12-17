@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
-company_name: "Công ty Cổ phần Phân Bón Dầu khí Cà Mau"
+company_name: ""
 close: 28.45
 pct_1d: 0.18
 pct_5d: -1.56
@@ -37,7 +37,7 @@ patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, dcm]
 ---
 
-# DCM — Công ty Cổ phần Phân Bón Dầu khí Cà Mau
+# DCM — Hóa chất & VLXD
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Hóa chất & VLXD**
 

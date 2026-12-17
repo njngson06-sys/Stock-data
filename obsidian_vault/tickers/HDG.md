@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Tập đoàn Hà Đô"
+company_name: ""
 close: 16.45
 pct_1d: 0.0
 pct_5d: 0.3
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, hdg]
 ---
 
-# HDG — Công ty Cổ phần Tập đoàn Hà Đô
+# HDG — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

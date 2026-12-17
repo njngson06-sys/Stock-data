@@ -2,9 +2,9 @@
 ticker: "IDC"
 type: stock-note
 date: "2026-12-17"
-exchange: "HNX"
+exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Tổng Công ty IDICO - CTCP"
+company_name: ""
 close: 35.5
 pct_1d: -0.28
 pct_5d: -1.66
@@ -37,13 +37,13 @@ patterns: ""
 tags: [chung-khoan, quantpulse, idc]
 ---
 
-# IDC — Tổng Công ty IDICO - CTCP
+# IDC — KCN & Cao su
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HNX** | Ngành: **KCN & Cao su**
+> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 
 ## Nhận định tự động
 
-IDC (HNX · KCN & Cao su) — Tích cực mạnh (Tổng hợp 80.0/100 | KT 78.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 51.0 (trung tính), ADX 10.6 (đi ngang), CMF +0.391. Định giá: P/E 8.2x, P/B 2.05x, ROE 20.9% (điểm CB 91). Tổ chức: Ngoại phiên +9.7 tỷ, 5P +14.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 33.40 | KC 37.10 | SL 33.17.
+IDC (HOSE · KCN & Cao su) — Tích cực mạnh (Tổng hợp 80.0/100 | KT 78.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 51.0 (trung tính), ADX 10.6 (đi ngang), CMF +0.391. Định giá: P/E 8.2x, P/B 2.05x, ROE 20.9% (điểm CB 91). Tổ chức: Ngoại phiên +9.7 tỷ, 5P +14.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 33.40 | KC 37.10 | SL 33.17.
 
 ## Chỉ số nổi bật
 

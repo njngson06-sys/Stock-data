@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bán lẻ"
-company_name: "Công ty Cổ phần Thế giới Số"
+company_name: ""
 close: 38.0
 pct_1d: -1.43
 pct_5d: -1.43
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, dgw]
 ---
 
-# DGW — Công ty Cổ phần Thế giới Số
+# DGW — Bán lẻ
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
 

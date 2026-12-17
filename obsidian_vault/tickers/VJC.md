@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Cảng & Vận tải"
-company_name: "Công ty cổ phần Hàng không VIETJET"
+company_name: ""
 close: 134.0
 pct_1d: -0.59
 pct_5d: 0.98
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, vjc]
 ---
 
-# VJC — Công ty cổ phần Hàng không VIETJET
+# VJC — Cảng & Vận tải
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Cảng & Vận tải**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Phương Đông"
+company_name: ""
 close: 10.3
 pct_1d: 1.48
 pct_5d: -0.48
@@ -37,7 +37,7 @@ patterns: "Death Cross, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, ocb]
 ---
 
-# OCB — Ngân hàng Thương mại Cổ phần Phương Đông
+# OCB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Xây dựng & Hạ tầng"
-company_name: "Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh"
+company_name: ""
 close: 11.8
 pct_1d: 0.85
 pct_5d: 0.0
@@ -37,7 +37,7 @@ patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, cii]
 ---
 
-# CII — Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh
+# CII — Xây dựng & Hạ tầng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Xây dựng & Hạ tầng**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Địa ốc Sài Gòn Thương Tín"
+company_name: ""
 close: 3.48
 pct_1d: 3.57
 pct_5d: 2.96
@@ -37,7 +37,7 @@ patterns: "MACD cắt lên"
 tags: [chung-khoan, quantpulse, scr]
 ---
 
-# SCR — Công ty Cổ phần Địa ốc Sài Gòn Thương Tín
+# SCR — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

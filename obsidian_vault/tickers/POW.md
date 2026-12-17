@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Điện & Tiện ích"
-company_name: "Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần"
+company_name: ""
 close: 12.85
 pct_1d: -1.53
 pct_5d: 0.39
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, pow]
 ---
 
-# POW — Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần
+# POW — Điện & Tiện ích
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Sài Gòn - Hà Nội"
+company_name: ""
 close: 10.25
 pct_1d: -0.49
 pct_5d: 0.49
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, shb]
 ---
 
-# SHB — Ngân hàng Thương mại Cổ phần Sài Gòn - Hà Nội
+# SHB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

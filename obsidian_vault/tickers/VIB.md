@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam"
+company_name: ""
 close: 13.0
 pct_1d: 0.39
 pct_5d: 0.39
@@ -37,7 +37,7 @@ patterns: "MACD cắt lên"
 tags: [chung-khoan, quantpulse, vib]
 ---
 
-# VIB — Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam
+# VIB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh"
+company_name: ""
 close: 4.26
 pct_1d: 4.16
 pct_5d: 3.15
@@ -37,7 +37,7 @@ patterns: "MACD cắt lên"
 tags: [chung-khoan, quantpulse, dxs]
 ---
 
-# DXS — Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh
+# DXS — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

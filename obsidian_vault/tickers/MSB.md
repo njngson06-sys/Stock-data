@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam"
+company_name: ""
 close: 15.75
 pct_1d: 0.64
 pct_5d: 0.32
@@ -37,7 +37,7 @@ patterns: "Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, msb]
 ---
 
-# MSB — Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam
+# MSB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công ty Cổ phần Chứng khoán Vietcap"
+company_name: ""
 close: 17.45
 pct_1d: -1.13
 pct_5d: -2.51
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, vci]
 ---
 
-# VCI — Công ty Cổ phần Chứng khoán Vietcap
+# VCI — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Dầu khí"
-company_name: "Tập đoàn Xăng dầu Việt Nam"
+company_name: ""
 close: 29.25
 pct_1d: -0.51
 pct_5d: -2.34
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, plx]
 ---
 
-# PLX — Tập đoàn Xăng dầu Việt Nam
+# PLX — Dầu khí
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Dầu khí**
 

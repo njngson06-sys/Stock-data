@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Chứng khoán"
-company_name: "Công ty Cổ phần chứng khoán SSI"
+company_name: ""
 close: 18.35
 pct_1d: -0.81
 pct_5d: -0.54
@@ -37,7 +37,7 @@ patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, ssi]
 ---
 
-# SSI — Công ty Cổ phần chứng khoán SSI
+# SSI — Chứng khoán
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Chứng khoán**
 

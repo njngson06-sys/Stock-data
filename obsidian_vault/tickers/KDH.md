@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Đầu tư và Kinh doanh Nhà Khang Điền"
+company_name: ""
 close: 13.15
 pct_1d: 0.0
 pct_5d: -1.13
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, kdh]
 ---
 
-# KDH — Công ty Cổ phần Đầu tư và Kinh doanh Nhà Khang Điền
+# KDH — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: "Công ty cổ phần Sonadezi Châu Đức"
+company_name: ""
 close: 19.15
 pct_1d: 0.0
 pct_5d: -1.54
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, szc]
 ---
 
-# SZC — Công ty cổ phần Sonadezi Châu Đức
+# SZC — KCN & Cao su
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 

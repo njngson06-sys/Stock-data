@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: "CÔNG TY CỔ PHẦN TẬP ĐOÀN KIDO"
+company_name: ""
 close: 50.0
 pct_1d: 0.0
 pct_5d: 0.0
@@ -37,7 +37,7 @@ patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, kdc]
 ---
 
-# KDC — CÔNG TY CỔ PHẦN TẬP ĐOÀN KIDO
+# KDC — Thực phẩm & Nông nghiệp
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 

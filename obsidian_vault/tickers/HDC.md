@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Phát triển nhà Bà Rịa-Vũng Tàu"
+company_name: ""
 close: 10.4
 pct_1d: 0.0
 pct_5d: -0.95
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, hdc]
 ---
 
-# HDC — Công ty Cổ phần Phát triển nhà Bà Rịa-Vũng Tàu
+# HDC — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy"
+company_name: ""
 close: 11.9
 pct_1d: 1.28
 pct_5d: -0.42
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, tch]
 ---
 
-# TCH — Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy
+# TCH — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

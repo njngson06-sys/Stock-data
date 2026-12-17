@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Tổng công ty Đầu tư phát triển Xây dựng"
+company_name: ""
 close: 8.9
 pct_1d: -0.22
 pct_5d: -3.05
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, dig]
 ---
 
-# DIG — Tổng công ty Đầu tư phát triển Xây dựng
+# DIG — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

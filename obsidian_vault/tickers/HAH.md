@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Cảng & Vận tải"
-company_name: "Công ty Cổ phần Vận tải và xếp dỡ Hải An"
+company_name: ""
 close: 48.0
 pct_1d: 0.84
 pct_5d: 4.58
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, hah]
 ---
 
-# HAH — Công ty Cổ phần Vận tải và xếp dỡ Hải An
+# HAH — Cảng & Vận tải
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Cảng & Vận tải**
 

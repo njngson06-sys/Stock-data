@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Bất động sản"
-company_name: "Công ty Cổ phần Phát triển Bất động sản Phát Đạt"
+company_name: ""
 close: 10.3
 pct_1d: 0.0
 pct_5d: -3.29
@@ -37,7 +37,7 @@ patterns: "Quá bán RSI"
 tags: [chung-khoan, quantpulse, pdr]
 ---
 
-# PDR — Công ty Cổ phần Phát triển Bất động sản Phát Đạt
+# PDR — Bất động sản
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 

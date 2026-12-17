@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng"
+company_name: ""
 close: 19.95
 pct_1d: 0.0
 pct_5d: -0.5
@@ -37,7 +37,7 @@ patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, vpb]
 ---
 
-# VPB — Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng
+# VPB — Ngân hàng
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 

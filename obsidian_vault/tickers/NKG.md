@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thép & Kim loại"
-company_name: "Công ty Cổ phần Thép Nam Kim"
+company_name: ""
 close: 10.35
 pct_1d: -0.96
 pct_5d: -4.61
@@ -37,7 +37,7 @@ patterns: "Death Cross"
 tags: [chung-khoan, quantpulse, nkg]
 ---
 
-# NKG — Công ty Cổ phần Thép Nam Kim
+# NKG — Thép & Kim loại
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thép & Kim loại**
 

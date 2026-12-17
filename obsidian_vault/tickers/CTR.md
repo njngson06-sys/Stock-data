@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Công nghệ & VT"
-company_name: "Tổng công ty cổ phần công trình Viettel"
+company_name: ""
 close: 59.2
 pct_1d: -0.17
 pct_5d: -3.27
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, ctr]
 ---
 
-# CTR — Tổng công ty cổ phần công trình Viettel
+# CTR — Công nghệ & VT
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Công nghệ & VT**
 

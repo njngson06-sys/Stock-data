@@ -4,7 +4,7 @@ type: stock-note
 date: "2026-12-17"
 exchange: "HOSE"
 sector: "Thủy sản & Dệt may"
-company_name: "Công ty TNHH Amicogen Nam Việt"
+company_name: ""
 close: 17.75
 pct_1d: -1.39
 pct_5d: 6.93
@@ -37,7 +37,7 @@ patterns: ""
 tags: [chung-khoan, quantpulse, anv]
 ---
 
-# ANV — Công ty TNHH Amicogen Nam Việt
+# ANV — Thủy sản & Dệt may
 
 > Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thủy sản & Dệt may**
 
