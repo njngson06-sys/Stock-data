@@ -56,7 +56,7 @@ GEX (HOSE · Xây dựng & Hạ tầng) — Thận trọng (Tổng hợp 38.0/10
 
 ## Tin tức gần đây
 
-- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock · 2026-12-17 19:01 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock TT · 2026-12-17 19:01 · Trung tính)*
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->
