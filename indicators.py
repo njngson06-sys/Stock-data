@@ -1191,16 +1191,68 @@ def save_results(
         win_rate_20d DOUBLE PRECISION
     )
     """
+import re
+
+    def _parse_schema(create_sql: str) -> dict:
+        schema = {}
+        body = create_sql.split("(", 1)[1].rsplit(")", 1)[0]
+        for line in body.splitlines():
+            line = line.strip().rstrip(",")
+            if not line or line.upper().startswith(
+                ("PRIMARY KEY", "UNIQUE", "CHECK", "FOREIGN KEY", "CONSTRAINT")
+            ):
+                continue
+            col, rest = line.split(None, 1)
+            dtype = re.split(
+                r"\s+(?:NOT\s+NULL|NULL|PRIMARY\s+KEY|DEFAULT|UNIQUE|REFERENCES)\b",
+                rest,
+                flags=re.I,
+            )[0]
+            schema[col.lower()] = " ".join(dtype.lower().split())
+        return schema
 
     t0 = time.time()
     with engine.begin() as conn:
-        conn.execute(text(create_ind))
-        for sql in ind_migrations:
-            conn.execute(text(sql))
-        conn.execute(text(create_summary))
-        for sql in sum_migrations:
-            conn.execute(text(sql))
-        conn.execute(text(create_bt))
+        def _ensure_table_schema(tbl: str, create_sql: str):
+            expected = _parse_schema(create_sql)
+            rows = conn.execute(
+                text(
+                    "SELECT column_name, data_type FROM information_schema.columns "
+                    "WHERE table_schema = 'public' AND table_name = :t"
+                ),
+                {"t": tbl},
+            ).fetchall()
+            existing = {
+                r[0].lower(): " ".join(str(r[1]).lower().split()) for r in rows
+            }
+
+            if existing:
+                missing = sorted(set(expected) - set(existing))
+                extra = sorted(set(existing) - set(expected))
+                mismatched = sorted(
+                    c
+                    for c in (set(expected) & set(existing))
+                    if expected[c] != existing[c]
+                )
+                if missing or extra or mismatched:
+                    print(
+                        f"Nâng cấp schema bảng {tbl} lên {VERSION} "
+                        f"(thiếu={len(missing)}, dư={len(extra)}, lệch_kiểu={len(mismatched)}) -> tạo lại."
+                    )
+                    if missing:
+                        print(f"  + Cột thiếu (tối đa 10): {missing[:10]}")
+                    if extra:
+                        print(f"  - Cột dư (tối đa 10): {extra[:10]}")
+                    if mismatched:
+                        print(
+                            f"  ~ Cột lệch kiểu: {[(c, existing[c], expected[c]) for c in mismatched[:10]]}"
+                        )
+                    conn.execute(text(f"DROP TABLE IF EXISTS {tbl}"))
+            conn.execute(text(create_sql))
+
+        _ensure_table_schema("indicators", create_ind)
+        _ensure_table_schema("market_daily_summary", create_summary)
+        _ensure_table_schema("score_backtest", create_bt)
 
         # TRUNCATE + INSERT nguyên tử (zero dead-tuple bloat trên Neon Free Tier)
         conn.execute(text("TRUNCATE TABLE indicators"))
