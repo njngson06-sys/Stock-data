@@ -9,7 +9,7 @@ on:
       - '*.py'
       - 'scripts/*.py'
       - 'requirements.txt'
-      - '.github/workflows/daily_run.yml'
+      - '.github/workflows/main.yml'
   workflow_dispatch:
     inputs:
       market_scope:
@@ -95,12 +95,14 @@ jobs:
         if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
 
       - name: Luu obsidian_vault ve repo (tuy chon cho Obsidian Git)
-        if: ${{ !cancelled() && steps.charts.outcome == 'success' && hashFiles('obsidian_vault/**') != '' }}
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add obsidian_vault/
-          git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push)
+          if [ -d obsidian_vault ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add obsidian_vault/
+            git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push)
+          fi
 
       - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
         run: python notify.py
@@ -109,8 +111,3 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DASHBOARD_URL: ${{ steps.deployment.outputs.page_url }}
-
-      - name: Dang len GitHub Pages
-        uses: actions/deploy-pages@v4
-        id: deployment
-        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
