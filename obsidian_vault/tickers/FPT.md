@@ -1,0 +1,66 @@
+---
+ticker: "FPT"
+type: stock-note
+date: "2026-12-17"
+exchange: "HOSE"
+sector: "Công nghệ & VT"
+company_name: "Công ty Cổ phần FPT"
+close: 47.75
+pct_1d: 0.0
+pct_5d: -1.14
+pct_20d: 4.04
+avg_val_20d: 590.07
+vol_ratio: 0.55
+rsi_14: 48.5
+mfi_14: 61.4
+cmf_20: -0.154
+adx_14: 24.8
+rs_20d: 7.24
+pe: null
+pb: null
+eps: null
+roe: null
+roa: null
+market_cap: null
+dividend_yield: null
+foreign_net_bn: 103.18
+foreign_net_5d_bn: 347.11
+foreign_net_20d_bn: 837.37
+prop_net_bn: null
+prop_net_5d_bn: 0.0
+quant_score: 39
+fundamental_score: null
+inst_flow_score: 64.8
+composite_score: 45
+composite_badge: "Trung tính"
+patterns: "Ngoại gom mạnh"
+tags: [chung-khoan, quantpulse, fpt]
+---
+
+# FPT — Công ty Cổ phần FPT
+
+> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Công nghệ & VT**
+
+## Nhận định tự động
+
+FPT (HOSE · Công nghệ & VT) — Trung tính (Tổng hợp 45.0/100 | KT 39.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 48.5 (trung tính), ADX 24.8 (xu hướng yếu), CMF -0.154. Tổ chức: Ngoại phiên +103.2 tỷ, 5P +347.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.06 | KC 49.30 | SL 44.52. Mẫu hình: Ngoại gom mạnh.
+
+## Chỉ số nổi bật
+
+- **Giá đóng cửa:** 47.75 (0.0% 1P · 4.04% 20P) | **GTGD TB 20P:** 590.07 tỷ
+- **Điểm số:** Composite **45** (Trung tính) — KT 39 · CB None · Tổ chức 64.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 43.06 · Kháng cự 20P 49.3 · Cắt lỗ 44.52 · Mục tiêu 52.59 (R:R 0.48)
+- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Tổ chức:** Ngoại 1P 103.18 tỷ · 5P 347.11 tỷ · 20P 837.37 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Ngoại gom mạnh
+
+## Tin tức gần đây
+
+- [FPT báo tin vui từ "cỗ máy kiếm tiền" mới](https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn) *(CafeF · 2026-12-17 09:04 · Trung tính)*
+- [FPT vừa đón tin vui tại nền kinh tế lớn thứ tư châu Á](https://cafef.vn/fpt-vua-don-tin-vui-tai-nen-kinh-te-lon-thu-tu-chau-a-188261217003157274.chn) *(CafeF · 2026-12-17 01:01 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1512-khoi-ngoai-mua-rong-manh-fpt-830-1524192.htm) *(Vietstock · 2026-12-15 19:33 · Tích cực)*
+
+## Ghi chú cá nhân
+<!-- USER_NOTES_START -->
+_Viết luận điểm đầu tư, vùng giải ngân và cảnh báo cá nhân của bạn tại đây._
+<!-- USER_NOTES_END -->

@@ -1,0 +1,60 @@
+---
+ticker: "HAG"
+type: stock-note
+date: "2026-12-17"
+exchange: "HOSE"
+sector: "Thực phẩm & Nông nghiệp"
+company_name: "Công ty Cổ phần Hoàng Anh Gia Lai"
+close: 13.65
+pct_1d: 0.0
+pct_5d: -1.09
+pct_20d: 0.37
+avg_val_20d: 34.86
+vol_ratio: 0.69
+rsi_14: 43.1
+mfi_14: 9.7
+cmf_20: 0.65
+adx_14: 20.5
+rs_20d: 3.56
+pe: null
+pb: null
+eps: null
+roe: null
+roa: null
+market_cap: null
+dividend_yield: null
+foreign_net_bn: -0.88
+foreign_net_5d_bn: -4.93
+foreign_net_20d_bn: -15.39
+prop_net_bn: null
+prop_net_5d_bn: 0.0
+quant_score: 50
+fundamental_score: null
+inst_flow_score: 46.1
+composite_score: 49
+composite_badge: "Trung tính"
+patterns: ""
+tags: [chung-khoan, quantpulse, hag]
+---
+
+# HAG — Công ty Cổ phần Hoàng Anh Gia Lai
+
+> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
+
+## Nhận định tự động
+
+HAG (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 49.0/100 | KT 50.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 43.1 (trung tính), ADX 20.5 (xu hướng yếu), CMF +0.650. Tổ chức: Ngoại phiên -0.9 tỷ, 5P -4.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.25 | KC 14.00 | SL 13.18.
+
+## Chỉ số nổi bật
+
+- **Giá đóng cửa:** 13.65 (0.0% 1P · 0.37% 20P) | **GTGD TB 20P:** 34.86 tỷ
+- **Điểm số:** Composite **49** (Trung tính) — KT 50 · CB None · Tổ chức 46.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 13.25 · Kháng cự 20P 14.0 · Cắt lỗ 13.18 · Mục tiêu 14.36 (R:R 0.74)
+- **Cơ bản:** P/E None · P/B None · ROE None% · EPS None · Vốn hóa None tỷ
+- **Tổ chức:** Ngoại 1P -0.88 tỷ · 5P -4.93 tỷ · 20P -15.39 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Không có
+
+## Ghi chú cá nhân
+<!-- USER_NOTES_START -->
+_Viết luận điểm đầu tư, vùng giải ngân và cảnh báo cá nhân của bạn tại đây._
+<!-- USER_NOTES_END -->
