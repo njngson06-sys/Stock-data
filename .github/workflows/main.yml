@@ -1,30 +1,57 @@
-name: Daily Stock Scraper
+name: Daily Stock Scraper V4.0
 
 on:
   schedule:
-    - cron: '15 10 * * 1-5'
+    - cron: '15 10 * * 1-5'   # 17:15 giờ VN (UTC+7), Thứ 2 - Thứ 6
   push:
     branches: [main, master]
     paths:
       - '*.py'
+      - 'scripts/*.py'
       - 'requirements.txt'
       - '.github/workflows/daily_run.yml'
   workflow_dispatch:
+    inputs:
+      market_scope:
+        description: 'Phạm vi thị trường (ALL hoặc TOP100)'
+        required: false
+        default: 'ALL'
+        type: choice
+        options:
+          - ALL
+          - TOP100
+      force_full_sync:
+        description: 'Ép đồng bộ toàn bộ lịch sử giá (1 = có, 0 = tăng dần)'
+        required: false
+        default: '0'
+        type: choice
+        options:
+          - '0'
+          - '1'
 
 concurrency:
-  group: daily-run
+  group: daily-run-v4
   cancel-in-progress: false
 
 jobs:
   run-bot:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     permissions:
-      contents: read
+      contents: write
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
+    env:
+      NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
+      MARKET_SCOPE: ${{ github.event.inputs.market_scope || 'ALL' }}
+      FORCE_FULL_SYNC: ${{ github.event.inputs.force_full_sync || '0' }}
+      INDICATORS_KEEP_SESSIONS: '180'
+      INLINE_CHART_LIMIT: '30'
+      OBSIDIAN_TICKER_LIMIT: '200'
 
     steps:
       - name: Tai code tu repo
@@ -41,29 +68,47 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Tram 1 - Lay gia va nap vao Neon
-        run: python scraper.py
-        env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      - name: Kiem thu nhanh pipeline [V4.0]
+        run: python -m unittest test_pipeline.py -v
 
-      - name: Tram 2 - Tinh chi bao ky thuat
+      - name: Tram 1 [V4.0] - Lay gia toan thi truong, BCTC, dong tien & tin tuc vao Neon
+        run: python scraper.py
+
+      - name: Tram 2 [V4.0] - Tinh chi bao, Composite Score & Backtest
         run: python indicators.py
         if: ${{ !cancelled() }}
-        env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
-      - name: Tram 3 - Ve bieu do HTML
+      - name: Tram 3 [V4.0] - Xuat Dashboard Shards, CSV & Obsidian Vault
         id: charts
         run: python charts.py
         if: ${{ !cancelled() }}
-        env:
-          DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
       - name: Dong goi thu muc site
         uses: actions/upload-pages-artifact@v4
         if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
         with:
           path: site
+
+      - name: Dang len GitHub Pages
+        uses: actions/deploy-pages@v4
+        id: deployment
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+
+      - name: Luu obsidian_vault ve repo (tuy chon cho Obsidian Git)
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' && hashFiles('obsidian_vault/**') != '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add obsidian_vault/
+          git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push)
+
+      - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
+        run: python notify.py
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ steps.deployment.outputs.page_url }}
 
       - name: Dang len GitHub Pages
         uses: actions/deploy-pages@v4
