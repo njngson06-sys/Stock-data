@@ -56,6 +56,7 @@ FPT (HOSE · Công nghệ & VT) — Trung tính (Tổng hợp 45.0/100 | KT 39.0
 
 ## Tin tức gần đây
 
+- ["Cá mập" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ](https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn) *(CafeF · 2026-12-18 00:05 · Trung tính)*
 - [FPT báo tin vui từ "cỗ máy kiếm tiền" mới](https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn) *(CafeF · 2026-12-17 09:04 · Trung tính)*
 - [FPT vừa đón tin vui tại nền kinh tế lớn thứ tư châu Á](https://cafef.vn/fpt-vua-don-tin-vui-tai-nen-kinh-te-lon-thu-tu-chau-a-188261217003157274.chn) *(CafeF · 2026-12-17 01:01 · Trung tính)*
 - [Theo dấu dòng tiền cá mập 15/12: Khối ngoại mua ròng mạnh FPT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1512-khoi-ngoai-mua-rong-manh-fpt-830-1524192.htm) *(Vietstock · 2026-12-15 19:33 · Tích cực)*
