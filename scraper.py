@@ -691,10 +691,12 @@ _VNDIRECT_RATIO_PRIORITY = {
     # Định giá
     "PRICE_TO_EARNINGS": ("pe", 3),
     "PRICE_TO_EARNING": ("pe", 3),
+    "PRICE_TO_EARNINGS_RATIO": ("pe", 2),
     "PE": ("pe", 3),
     "P_E": ("pe", 2),
     "PE_TTM": ("pe", 2),
     "PRICE_TO_BOOK": ("pb", 3),
+    "PRICE_TO_BOOK_RATIO": ("pb", 2),
     "PB": ("pb", 3),
     "P_B": ("pb", 2),
     # Thu nhập / sinh lời
@@ -703,39 +705,69 @@ _VNDIRECT_RATIO_PRIORITY = {
     "EPS_TR": ("eps", 2),
     "EPS_TTM": ("eps", 2),
     "EPS_BASIC": ("eps", 2),
+    "EPS_4Q": ("eps", 2),
+    "TRAILING_EPS": ("eps", 2),
     "EARNING_PER_SHARE": ("eps", 2),
     "ROE": ("roe", 3),
     "ROAE": ("roe", 2),
     "ROAE_TR_AVG5Q": ("roe", 2),
+    "ROAE_TR_AVG4Q": ("roe", 2),
+    "ROE_TR_AVG5Q": ("roe", 2),
+    "ROE_TTM": ("roe", 2),
     "ROE_AVG": ("roe", 1),
     "ROA": ("roa", 3),
     "ROAA": ("roa", 2),
     "ROAA_TR_AVG5Q": ("roa", 2),
+    "ROAA_TR_AVG4Q": ("roa", 2),
+    "ROA_TR_AVG5Q": ("roa", 2),
+    "ROA_TTM": ("roa", 2),
     "ROA_AVG": ("roa", 1),
     # Vốn hóa & Đòn bẩy & Cổ tức
     "MARKETCAP": ("market_cap", 3),
     "MARKET_CAP": ("market_cap", 3),
     "MARKET_CAPITALIZATION": ("market_cap", 2),
+    "MKT_CAP": ("market_cap", 2),
     "DEBT_TO_EQUITY": ("debt_to_equity", 3),
     "DE_RATIO": ("debt_to_equity", 2),
     "TOTAL_DEBT_TO_EQUITY": ("debt_to_equity", 2),
     "DEBT_EQUITY": ("debt_to_equity", 2),
+    "DEBT_ON_EQUITY": ("debt_to_equity", 2),
+    "TOTAL_DEBT_ON_EQUITY": ("debt_to_equity", 2),
     "DIVIDEND_YIELD": ("dividend_yield", 3),
     "DIV_YIELD": ("dividend_yield", 2),
+    "CASH_DIVIDEND_YIELD": ("dividend_yield", 2),
     # Tăng trưởng YoY
     "NET_SALES_GROWTH_YOY": ("rev_growth_yoy", 3),
     "REVENUE_GROWTH_YOY": ("rev_growth_yoy", 3),
     "REV_GROWTH_YOY": ("rev_growth_yoy", 2),
     "NET_REVENUE_GROWTH_YOY": ("rev_growth_yoy", 2),
+    "SALES_GROWTH_YOY": ("rev_growth_yoy", 2),
+    "NET_SALES_GROWTH_TR": ("rev_growth_yoy", 2),
+    "REVENUE_GROWTH_TR": ("rev_growth_yoy", 2),
     "REVENUE_GROWTH": ("rev_growth_yoy", 1),
     "NET_PROFIT_GROWTH_YOY": ("profit_growth_yoy", 3),
     "EARNING_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "EARNINGS_GROWTH_YOY": ("profit_growth_yoy", 2),
     "NP_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "NPAT_GROWTH_YOY": ("profit_growth_yoy", 2),
     "NET_INCOME_GROWTH_YOY": ("profit_growth_yoy", 2),
     "PROFIT_GROWTH_YOY": ("profit_growth_yoy", 2),
+    "NET_PROFIT_GROWTH_TR": ("profit_growth_yoy", 2),
     "NET_PROFIT_GROWTH": ("profit_growth_yoy", 1),
 }
 _VNDIRECT_RATIO_MAP = {k: v[0] for k, v in _VNDIRECT_RATIO_PRIORITY.items()}
+_VNDIRECT_DAILY_COLS = ("pe", "pb", "market_cap", "dividend_yield")
+_VNDIRECT_DAILY_CODES = ",".join(
+    sorted(k for k, (col, _) in _VNDIRECT_RATIO_PRIORITY.items() if col in _VNDIRECT_DAILY_COLS)
+)
+_VNDIRECT_PERIOD_CODES = ",".join(
+    sorted(k for k, (col, _) in _VNDIRECT_RATIO_PRIORITY.items() if col not in _VNDIRECT_DAILY_COLS)
+)
+_VNDIRECT_CORE_CODES = (
+    "PRICE_TO_EARNINGS,PRICE_TO_BOOK,MARKETCAP,DIVIDEND_YIELD,"
+    "EPS,BASIC_EPS,EPS_TR,ROE,ROAE_TR_AVG5Q,ROA,ROAA_TR_AVG5Q,"
+    "DEBT_TO_EQUITY,NET_SALES_GROWTH_YOY,NET_PROFIT_GROWTH_YOY"
+)
 _FUND_PCT_COLS = ("roe", "roa", "rev_growth_yoy", "profit_growth_yoy", "dividend_yield")
 _FUND_CORE_COLS = ("pe", "pb", "roe")
 _VND_FUND_HEADERS = {
@@ -750,7 +782,7 @@ _TCBS_FUND_HEADERS = {
 }
 
 
-def _short_body(resp, limit: int = 120) -> str:
+def _short_body(resp, limit: int = 140) -> str:
     try:
         txt = re.sub(r"\s+", " ", (resp.text or "")).strip()
         return txt[:limit]
@@ -819,7 +851,7 @@ def _clean_fundamental_row(row: dict) -> dict:
 
 
 def parse_vndirect_ratios(payload: dict, unmatched_codes: set = None) -> dict:
-    """Chuyển đổi payload /v4/ratios/latest thành dict {ticker: metrics}, giữ ngày mới nhất riêng theo từng chỉ số."""
+    """Chuyển đổi payload /v4/ratios/latest hoặc /v4/ratios thành dict {ticker: metrics}."""
     if not isinstance(payload, dict):
         return {}
     items = payload.get("data") or []
@@ -860,9 +892,13 @@ def parse_vndirect_ratios(payload: dict, unmatched_codes: set = None) -> dict:
 
 
 def _merge_fundamental_dicts(dst: dict, src: dict):
-    """Gộp bản ghi mới vào dst theo từng cột (chỉ ghi đè khi src có giá trị không rỗng)."""
+    """Gộp bản ghi mới vào dst theo từng cột (chỉ điền cột còn trống, giữ ngày mới nhất)."""
     for k, v in src.items():
         if v is None or v == "":
+            continue
+        if k == "report_date":
+            if str(v) > str(dst.get("report_date") or ""):
+                dst["report_date"] = v
             continue
         if k not in dst or dst[k] is None or dst[k] == "":
             dst[k] = v
@@ -913,66 +949,77 @@ def _normalize_batch_pct_units(records: list, min_samples: int = 10):
                     r[col] = r[col] * 100.0
 
 
-def _vndirect_ratio_strategies(codes_csv: str, ratio_codes: str) -> list:
-    from datetime import timedelta
-    cutoff_540d = (datetime.now(VN_TZ) - timedelta(days=540)).strftime("%Y-%m-%d")
-    core_codes = (
-        "PRICE_TO_EARNINGS,PRICE_TO_BOOK,MARKETCAP,DIVIDEND_YIELD,"
-        "EPS,BASIC_EPS,EPS_TR,ROE,ROAE_TR_AVG5Q,ROA,ROAA_TR_AVG5Q,"
-        "DEBT_TO_EQUITY,NET_SALES_GROWTH_YOY,NET_PROFIT_GROWTH_YOY"
-    )
+def _vndirect_ratio_strategies(codes_csv: str, ratio_codes: str, cutoff_30d: str, cutoff_540d: str) -> list:
+    """Các chiến lược gọi VNDirect theo đúng ràng buộc filter + where + order của /v4/ratios/latest và /v4/ratios."""
+    latest_url = "https://api-finfo.vndirect.com.vn/v4/ratios/latest"
+    ratios_url = "https://api-finfo.vndirect.com.vn/v4/ratios"
     return [
         (
             "latest_ord_date",
-            {
+            40,
+            [(latest_url, {
                 "filter": f"ratioCode:{ratio_codes}",
                 "where": f"code:{codes_csv}",
                 "order": "reportDate",
                 "size": 4000,
-            },
-            40,
+            })],
         ),
         (
             "latest_ord_desc",
-            {
+            40,
+            [(latest_url, {
                 "filter": f"ratioCode:{ratio_codes}",
                 "where": f"code:{codes_csv}",
                 "order": "reportDate:desc",
                 "size": 4000,
-            },
-            40,
+            })],
         ),
         (
             "latest_win_ord_date",
-            {
+            40,
+            [(latest_url, {
                 "filter": f"ratioCode:{ratio_codes}",
                 "where": f"code:{codes_csv}~reportDate:gt:{cutoff_540d}",
                 "order": "reportDate",
                 "size": 4000,
-            },
-            40,
+            })],
         ),
         (
-            "latest_core_win",
-            {
-                "filter": f"ratioCode:{core_codes}",
+            "latest_core_ord_date",
+            40,
+            [(latest_url, {
+                "filter": f"ratioCode:{_VNDIRECT_CORE_CODES}",
                 "where": f"code:{codes_csv}~reportDate:gt:{cutoff_540d}",
                 "order": "reportDate",
                 "size": 4000,
-            },
-            40,
+            })],
         ),
         (
             "latest_filter_code",
-            {
+            20,
+            [(latest_url, {
                 "filter": f"code:{codes_csv}",
                 "where": f"reportDate:gt:{cutoff_540d}",
                 "order": "reportDate",
                 "size": 5000,
-            },
-            20,
+            })],
         ),
-    ]
+        (
+            "ratios_q_split",
+            25,
+            [
+                (ratios_url, {
+                    "q": f"code:{codes_csv}~ratioCode:{_VNDIRECT_DAILY_CODES}~reportDate:gte:{cutoff_30d}",
+                    "sort": "reportDate:desc",
+                    "size": 4000,
+                }),
+                (ratios_url, {
+                    "q": f"code:{codes_csv}~ratioCode:{_VNDIRECT_PERIOD_CODES}~reportDate:gte:{cutoff_540d}",
+                    "sort": "reportDate:desc",
+                    "size": 4000,
+                }),
+            ],
+        ),
     ]
 
 
@@ -991,56 +1038,106 @@ def _fetch_vndirect_ratio_page(url: str, params: dict) -> tuple:
         return 0, {}, str(exc)[:140]
 
 
+def _execute_vnd_ratio_requests(requests_spec: list, max_pages: int = 5) -> tuple:
+    """Thực thi 1 hoặc 2 request (tách daily/quarterly), tự đọc thêm trang. Trả (last_status, items, last_err)."""
+    all_items = []
+    any_ok = False
+    last_status = 0
+    last_err = ""
+    for url, params in requests_spec:
+        status, payload, err = _fetch_vndirect_ratio_page(url, params)
+        last_status = status
+        if status != 200:
+            last_err = err
+            continue
+        any_ok = True
+        items = payload.get("data") if isinstance(payload.get("data"), list) else []
+        all_items.extend(items)
+        total_pages = int(_to_float(payload.get("totalPages")) or 1)
+        if total_pages > 1:
+            for pg in range(2, min(total_pages, max_pages) + 1):
+                st2, pl2, _ = _fetch_vndirect_ratio_page(url, {**params, "page": pg})
+                if st2 != 200:
+                    break
+                items2 = pl2.get("data") if isinstance(pl2.get("data"), list) else []
+                all_items.extend(items2)
+    return (200 if any_ok else last_status), all_items, last_err
+
+
 def fetch_fundamentals(tickers: list) -> pd.DataFrame:
-    """Thu thập BCTC/chỉ số cơ bản theo lô (VNDirect auto-probe -> TCBS fallback), kèm log chẩn đoán rõ."""
-    now_str = datetime.now(VN_TZ).strftime("%Y-%m-%d %H:%M")
+    """Thu thập BCTC/chỉ số cơ bản theo lô (VNDirect /v4/ratios/latest -> /v4/ratios -> TCBS fallback)."""
+    now_dt = datetime.now(VN_TZ)
+    now_str = now_dt.strftime("%Y-%m-%d %H:%M")
+    cutoff_30d = (now_dt - timedelta(days=30)).strftime("%Y-%m-%d")
+    cutoff_540d = (now_dt - timedelta(days=540)).strftime("%Y-%m-%d")
     results = {}
     if not tickers:
         return pd.DataFrame()
 
     ratio_codes = ",".join(sorted(set(_VNDIRECT_RATIO_MAP.keys())))
-    vnd_url = "https://api-finfo.vndirect.com.vn/v4/ratios/latest"
+    ticker_set = set(tickers)
 
     # 1. Tự động dò cú pháp VNDirect trên lô mẫu (ưu tiên mã thuộc WATCH_LIST để chắc chắn có BCTC)
     probe_tickers = [t for t in tickers if t in WATCH_SET][:10] or tickers[:10]
+    probe_set = set(probe_tickers)
     probe_csv = ",".join(probe_tickers)
     chosen_strat = None
     chosen_batch_size = 40
     vnd_merged = {}
     probe_unmatched = set()
     probe_saw_raw_data = False
+    fallback_candidate = None  # Lưu lại nếu where=code bị bỏ qua nhưng vẫn chứa mã trong mẫu
 
     print(f"  -> Đang lấy BCTC / Định giá (VNDirect dò cú pháp trên {len(probe_tickers)} mã mẫu)...")
-    for strat_name, params, bsize in _vndirect_ratio_strategies(probe_csv, ratio_codes):
-        status, payload, err = _fetch_vndirect_ratio_page(vnd_url, params)
-        raw_items = payload.get("data") if isinstance(payload.get("data"), list) else []
-        unmatched = set()
-        parsed = parse_vndirect_ratios(payload, unmatched_codes=unmatched) if status == 200 else {}
+    for strat_name, bsize, req_spec in _vndirect_ratio_strategies(
+        probe_csv, ratio_codes, cutoff_30d, cutoff_540d
+    ):
+        status, raw_items, err = _execute_vnd_ratio_requests(req_spec, max_pages=2)
         if status != 200:
             print(f"  [Fund VNDirect probe:{strat_name}] HTTP {status}: {err or 'lỗi kết nối'}")
             continue
         if raw_items:
             probe_saw_raw_data = True
+        unmatched = set()
+        parsed = parse_vndirect_ratios({"data": raw_items}, unmatched_codes=unmatched)
         probe_unmatched.update(unmatched)
+        in_probe = sum(1 for tk in parsed if tk in probe_set)
+        outside = len(parsed) - in_probe
         print(
-            f"  [Fund VNDirect probe:{strat_name}] HTTP 200 | raw={len(raw_items)} dòng | khớp={len(parsed)} mã"
+            f"  [Fund VNDirect probe:{strat_name}] HTTP 200 | raw={len(raw_items)} dòng "
+            f"| khớp={len(parsed)} mã (mẫu={in_probe}/{len(probe_tickers)}, ngoài mẫu={outside})"
         )
-        if parsed:
+        if in_probe > 0 and outside == 0:
             chosen_strat = strat_name
             chosen_batch_size = bsize
             for tk, rec in parsed.items():
-                vnd_merged[tk] = rec
+                if tk in ticker_set:
+                    vnd_merged[tk] = rec
             if unmatched:
                 print(
-                    f"  [Fund VNDirect] ratioCode chưa ánh xạ mẫu: {sorted(unmatched)[:12]}"
+                    f"  [Fund VNDirect] ratioCode chưa ánh xạ mẫu: {sorted(unmatched)[:15]}"
                 )
             break
+        elif in_probe > 0 and fallback_candidate is None:
+            fallback_candidate = (strat_name, bsize, parsed, unmatched)
         elif raw_items:
             sample = raw_items[0] if isinstance(raw_items[0], dict) else {}
             print(
-                f"  [Fund VNDirect probe:{strat_name}] Có dữ liệu nhưng chưa khớp ratioCode. "
+                f"  [Fund VNDirect probe:{strat_name}] Có dữ liệu nhưng chưa khớp mã mẫu/ratioCode. "
                 f"Keys={sorted(sample.keys())[:10]} | Chưa ánh xạ={sorted(unmatched)[:15]}"
             )
+
+    if not chosen_strat and fallback_candidate:
+        chosen_strat, chosen_batch_size, parsed_fb, unmatched_fb = fallback_candidate
+        for tk, rec in parsed_fb.items():
+            if tk in ticker_set:
+                vnd_merged[tk] = rec
+        print(
+            f"  [Fund VNDirect] Dùng ứng viên dự phòng '{chosen_strat}' "
+            f"(lưu ý API trả kèm mã ngoài lô)."
+        )
+        if unmatched_fb:
+            print(f"  [Fund VNDirect] ratioCode chưa ánh xạ mẫu: {sorted(unmatched_fb)[:15]}")
 
     if chosen_strat:
         remaining = [t for t in tickers if t not in vnd_merged]
@@ -1059,36 +1156,29 @@ def fetch_fundamentals(tickers: list) -> pd.DataFrame:
                 print(f"  [Fund VNDirect] Tự ngắt nguồn do lỗi liên tiếp ({DEAD_LIMIT} lần).")
                 break
             codes_csv = ",".join(batch)
-            params = dict(_vndirect_ratio_strategies(codes_csv, ratio_codes)[
-                ["q_ratio", "filter_where", "q_code"].index(chosen_strat)
-            ][1])
-            status, payload, err = _fetch_vndirect_ratio_page(vnd_url, params)
+            strat_map = {
+                name: spec
+                for name, _, spec in _vndirect_ratio_strategies(
+                    codes_csv, ratio_codes, cutoff_30d, cutoff_540d
+                )
+            }
+            status, raw_items, err = _execute_vnd_ratio_requests(strat_map[chosen_strat], max_pages=5)
             if status != 200:
                 fail_streak += 1
                 if logged_err < 3:
                     print(f"  [Fund VNDirect] HTTP {status}: {err or 'lỗi kết nối'}")
                     logged_err += 1
                 continue
-            parsed = parse_vndirect_ratios(payload)
-            # Đọc thêm trang nếu vượt size giới hạn (tối đa 5 trang/lô)
-            total_pages = int(_to_float(payload.get("totalPages")) or 1)
-            if total_pages > 1:
-                for pg in range(2, min(total_pages, 5) + 1):
-                    p_next = {**params, "page": pg}
-                    st2, pl2, _ = _fetch_vndirect_ratio_page(vnd_url, p_next)
-                    if st2 != 200:
-                        break
-                    for tk2, rec2 in parse_vndirect_ratios(pl2).items():
-                        _merge_fundamental_dicts(parsed.setdefault(tk2, {"ticker": tk2}), rec2)
-            if parsed:
+            parsed = parse_vndirect_ratios({"data": raw_items})
+            kept = {tk: rec for tk, rec in parsed.items() if tk in ticker_set}
+            if kept:
                 fail_streak = 0
-                for tk, rec in parsed.items():
+                for tk, rec in kept.items():
                     _merge_fundamental_dicts(vnd_merged.setdefault(tk, {"ticker": tk}), rec)
             else:
                 fail_streak += 1
                 if logged_err < 2:
-                    raw_cnt = len(payload.get("data") or [])
-                    print(f"  [Fund VNDirect] Lô trả HTTP 200 nhưng khớp=0 mã (raw={raw_cnt}).")
+                    print(f"  [Fund VNDirect] Lô trả HTTP 200 nhưng khớp=0 mã (raw={len(raw_items)}).")
                     logged_err += 1
             time.sleep(0.06)
     elif probe_saw_raw_data:
@@ -1097,7 +1187,7 @@ def fetch_fundamentals(tickers: list) -> pd.DataFrame:
             f"Mẫu mã chưa ánh xạ: {sorted(probe_unmatched)[:20]}"
         )
     else:
-        print("  [Fund VNDirect] Không thu được dữ liệu từ cả 3 cú pháp -> chuyển TCBS fallback.")
+        print("  [Fund VNDirect] Không thu được dữ liệu từ cả 6 cú pháp -> chuyển TCBS fallback.")
 
     if vnd_merged:
         vnd_raw_rows = list(vnd_merged.values())
@@ -1133,7 +1223,7 @@ def fetch_fundamentals(tickers: list) -> pd.DataFrame:
         for tk in to_fetch:
             if tcbs_streak >= DEAD_LIMIT:
                 print(
-                    f"  [Fund TCBS fallback] Tự ngắt sau {DEAD_LIMIT} lỗi liên tiếp "
+                    f"  [Fund TCBS fallback] Tự ngắt sau {tcbs_streak} lỗi liên tiếp "
                     f"(lỗi cuối: {last_err})."
                 )
                 break
@@ -1141,8 +1231,13 @@ def fetch_fundamentals(tickers: list) -> pd.DataFrame:
                 url = f"https://apipubaws.tcbs.com.vn/tcanalysis/v1/ticker/{tk}/overview"
                 resp = get_session().get(url, headers=_TCBS_FUND_HEADERS, timeout=12)
                 if resp.status_code != 200:
+                    body = _short_body(resp)
+                    last_err = f"HTTP {resp.status_code} ({body})"
+                    if resp.status_code == 404 and "service not found" in body.lower():
+                        tcbs_streak = DEAD_LIMIT
+                        print(f"  [Fund TCBS {tk}] {last_err} — endpoint không còn khả dụng, bỏ qua ngay.")
+                        continue
                     tcbs_streak += 1
-                    last_err = f"HTTP {resp.status_code} ({_short_body(resp)})"
                     if tcbs_logged < 3:
                         print(f"  [Fund TCBS {tk}] {last_err}")
                         tcbs_logged += 1
