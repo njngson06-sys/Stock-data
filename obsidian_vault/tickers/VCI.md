@@ -56,6 +56,7 @@ VCI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 31.0/100 | KT 9.0)
 
 ## Tin tức gần đây
 
+- [Vietcap: Làn sóng tái cơ cấu vốn Nhà nước với tâm điểm BSR, GAS và PGV](http://vietstock.vn/2026/12/vietcap-lan-song-tai-co-cau-von-nha-nuoc-voi-tam-diem-bsr-gas-va-pgv-145-1525546.htm) *(Vietstock TT · 2026-12-18 22:30 · Trung tính)*
 - [VanEck và Xtrackers sắp cơ cấu danh mục: NVL được mua mạnh, SHB và VCI đối mặt áp lực bán triệu cổ phiếu](https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn) *(CafeF · 2026-12-16 15:29 · Trung tính)*
 
 ## Ghi chú cá nhân

@@ -22,16 +22,16 @@ eps: 2976.8
 roe: 12.88
 roa: 6.86
 market_cap: 9433.8
-dividend_yield: null
+dividend_yield: 0.0
 foreign_net_bn: 11.65
 foreign_net_5d_bn: 24.12
 foreign_net_20d_bn: -49.69
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 72
-fundamental_score: 76.7
+fundamental_score: 70.1
 inst_flow_score: 55.6
-composite_score: 70
+composite_score: 68
 composite_badge: "Tích cực"
 patterns: "Breakout KL, Nén BB"
 tags: [chung-khoan, quantpulse, pvt]
@@ -43,12 +43,12 @@ tags: [chung-khoan, quantpulse, pvt]
 
 ## Nhận định tự động
 
-PVT (HOSE · Dầu khí) — Tích cực (Tổng hợp 70.0/100 | KT 72.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 55.0 (trung tính), ADX 37.3 (xu hướng tăng), CMF +0.150. Định giá: P/E 6.1x, P/B 0.96x, ROE 12.9% (điểm CB 77). Tổ chức: Ngoại phiên +11.6 tỷ, 5P +24.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.40 | KC 19.50 | SL 18.25. Mẫu hình: Breakout KL, Nén BB.
+PVT (HOSE · Dầu khí) — Tích cực (Tổng hợp 68.0/100 | KT 72.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 55.0 (trung tính), ADX 37.3 (xu hướng tăng), CMF +0.150. Định giá: P/E 6.1x, P/B 0.96x, ROE 12.9% (điểm CB 70). Tổ chức: Ngoại phiên +11.6 tỷ, 5P +24.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.40 | KC 19.50 | SL 18.25. Mẫu hình: Breakout KL, Nén BB.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 19.5 (6.85% 1P · 5.41% 20P) | **GTGD TB 20P:** 51.35 tỷ
-- **Điểm số:** Composite **70** (Tích cực) — KT 72 · CB 76.7 · Tổ chức 55.6
+- **Điểm số:** Composite **68** (Tích cực) — KT 72 · CB 70.1 · Tổ chức 55.6
 - **Kế hoạch ATR:** Hỗ trợ 20P 17.4 · Kháng cự 20P 19.5 · Cắt lỗ 18.25 · Mục tiêu 21.38 (R:R 1.5)
 - **Cơ bản:** P/E 6.13 · P/B 0.96 · ROE 12.88% · EPS 2976.8 · Vốn hóa 9433.8 tỷ
 - **Tổ chức:** Ngoại 1P 11.65 tỷ · 5P 24.12 tỷ · 20P -49.69 tỷ | Tự doanh 5P 0.0 tỷ

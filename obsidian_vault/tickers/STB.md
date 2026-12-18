@@ -56,8 +56,8 @@ STB (HOSE · Ngân hàng) — Thận trọng (Tổng hợp 32.0/100 | KT 43.0). 
 
 ## Tin tức gần đây
 
-- [Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm) *(Vietstock · 2026-12-18 19:03 · Tích cực)*
-- [Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên](http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm) *(Vietstock · 2026-12-18 17:26 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm) *(Vietstock TT · 2026-12-18 19:03 · Tích cực)*
+- [Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên](http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm) *(Vietstock TT · 2026-12-18 17:26 · Trung tính)*
 - [Hơn 6,351 tỷ đồng cổ phiếu ngân hàng được ‘sang tay” phiên 15/12, điểm nhấn tại LPB, STB, MSB](http://vietstock.vn/2026/12/hon-6351-ty-dong-co-phieu-ngan-hang-duoc-8216sang-tay-phien-1512-diem-nhan-tai-lpb-stb-msb-830-1524040.htm) *(Vietstock · 2026-12-15 17:38 · Trung tính)*
 
 ## Ghi chú cá nhân

@@ -20,7 +20,7 @@ pe: 25.87
 pb: 2.1
 eps: 1070.9
 roe: 8.59
-roa: 2.76
+roa: 2.73
 market_cap: 30525.8
 dividend_yield: 2.83
 foreign_net_bn: 6.81

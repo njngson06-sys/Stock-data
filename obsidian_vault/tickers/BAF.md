@@ -22,14 +22,14 @@ eps: 253.4
 roe: 2.16
 roa: 0.77
 market_cap: 12637.1
-dividend_yield: null
+dividend_yield: 0.0
 foreign_net_bn: -2.35
 foreign_net_5d_bn: -19.37
 foreign_net_20d_bn: -59.3
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 72
-fundamental_score: 11.7
+fundamental_score: 11.9
 inst_flow_score: 31.0
 composite_score: 46
 composite_badge: "Trung tính"
@@ -48,7 +48,7 @@ BAF (HOSE · Khác) — Trung tính (Tổng hợp 46.0/100 | KT 72.0). Cấu tr�
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 30.7 (0.16% 1P · -0.81% 20P) | **GTGD TB 20P:** 27.66 tỷ
-- **Điểm số:** Composite **46** (Trung tính) — KT 72 · CB 11.7 · Tổ chức 31.0
+- **Điểm số:** Composite **46** (Trung tính) — KT 72 · CB 11.9 · Tổ chức 31.0
 - **Kế hoạch ATR:** Hỗ trợ 20P 29.5 · Kháng cự 20P 31.05 · Cắt lỗ 29.78 · Mục tiêu 32.07 (R:R 0.38)
 - **Cơ bản:** P/E 136.68 · P/B 2.53 · ROE 2.16% · EPS 253.4 · Vốn hóa 12637.1 tỷ
 - **Tổ chức:** Ngoại 1P -2.35 tỷ · 5P -19.37 tỷ · 20P -59.3 tỷ | Tự doanh 5P 0.0 tỷ

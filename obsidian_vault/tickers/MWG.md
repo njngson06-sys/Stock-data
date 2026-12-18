@@ -56,7 +56,7 @@ MWG (HOSE · Bán lẻ) — Trung tính (Tổng hợp 57.0/100 | KT 42.0). Cấu
 
 ## Tin tức gần đây
 
-- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock · 2026-12-17 19:01 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock TT · 2026-12-17 19:01 · Trung tính)*
 - [Cuộc đua mở rộng chuỗi bán lẻ năm 2027: MWG, FRT có gì đáng chú ý?](https://cafef.vn/cuoc-dua-mo-rong-chuoi-ban-le-nam-2027-mwg-frt-co-gi-dang-chu-y-188261216213622438.chn) *(CafeF · 2026-12-17 00:01 · Tích cực)*
 - [CDH Investments sẽ mua tối đa 10% cổ phần chuỗi điện máy tại Indonesia của MWG](https://cafef.vn/cdh-investments-se-mua-toi-da-10-co-phan-chuoi-dien-may-tai-indonesia-cua-mwg-188261216195529041.chn) *(CafeF · 2026-12-16 19:55 · Trung tính)*
 

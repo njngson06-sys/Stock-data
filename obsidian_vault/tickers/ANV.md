@@ -22,7 +22,7 @@ eps: 2961.3
 roe: 21.07
 roa: 12.83
 market_cap: 4726.0
-dividend_yield: null
+dividend_yield: 6.39
 foreign_net_bn: 0.14
 foreign_net_5d_bn: 5.33
 foreign_net_20d_bn: 7.23

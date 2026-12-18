@@ -16,7 +16,7 @@ mfi_14: 32.4
 cmf_20: -0.421
 adx_14: 33.2
 rs_20d: -10.65
-pe: null
+pe: 9.59
 pb: 0.9
 eps: -301.2
 roe: -2.71
@@ -29,9 +29,9 @@ foreign_net_20d_bn: -1.54
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 7
-fundamental_score: 23.4
+fundamental_score: 46.3
 inst_flow_score: 47.5
-composite_score: 20
+composite_score: 27
 composite_badge: "Tiêu cực"
 patterns: ""
 tags: [chung-khoan, quantpulse, vds]
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, vds]
 
 ## Nhận định tự động
 
-VDS (HOSE · Khác) — Tiêu cực (Tổng hợp 20.0/100 | KT 7.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 30.3 (trung tính), ADX 33.2 (xu hướng giảm), CMF -0.421. Định giá: P/B 0.90x, ROE -2.7% (điểm CB 23). Tổ chức: Ngoại phiên -0.5 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.00 | KC 9.46 | SL 7.58.
+VDS (HOSE · Khác) — Tiêu cực (Tổng hợp 27.0/100 | KT 7.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 30.3 (trung tính), ADX 33.2 (xu hướng giảm), CMF -0.421. Định giá: P/E 9.6x, P/B 0.90x, ROE -2.7% (điểm CB 46). Tổ chức: Ngoại phiên -0.5 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.00 | KC 9.46 | SL 7.58.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 8.15 (-2.4% 1P · -13.39% 20P) | **GTGD TB 20P:** 3.07 tỷ
-- **Điểm số:** Composite **20** (Tiêu cực) — KT 7 · CB 23.4 · Tổ chức 47.5
+- **Điểm số:** Composite **27** (Tiêu cực) — KT 7 · CB 46.3 · Tổ chức 47.5
 - **Kế hoạch ATR:** Hỗ trợ 20P 8.0 · Kháng cự 20P 9.46 · Cắt lỗ 7.58 · Mục tiêu 9.0 (R:R 2.31)
-- **Cơ bản:** P/E None · P/B 0.9 · ROE -2.71% · EPS -301.2 · Vốn hóa 2498.3 tỷ
+- **Cơ bản:** P/E 9.59 · P/B 0.9 · ROE -2.71% · EPS -301.2 · Vốn hóa 2498.3 tỷ
 - **Tổ chức:** Ngoại 1P -0.48 tỷ · 5P -0.17 tỷ · 20P -1.54 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
