@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
 company_name: ""
-close: 12.8
-pct_1d: -1.54
-pct_5d: 3.23
-pct_20d: 4.07
-avg_val_20d: 2.7
-vol_ratio: 0.72
-rsi_14: 54.2
-mfi_14: 72.1
-cmf_20: 0.315
+close: 12.55
+pct_1d: -3.46
+pct_5d: 1.21
+pct_20d: 2.03
+avg_val_20d: 2.92
+vol_ratio: 2.14
+rsi_14: 49.1
+mfi_14: 58.1
+cmf_20: 0.226
 adx_14: 13.4
-rs_20d: 6.08
+rs_20d: 4.77
 pe: 12.39
 pb: 0.97
 eps: 1049.2
@@ -28,11 +28,11 @@ foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: -1.89
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 80
+quant_score: 61
 fundamental_score: 55.2
-inst_flow_score: 47.9
-composite_score: 66
-composite_badge: "Tích cực"
+inst_flow_score: 48.1
+composite_score: 57
+composite_badge: "Trung tính"
 patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, ht1]
 ---
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, ht1]
 
 ## Nhận định tự động
 
-HT1 (HOSE · Hóa chất & VLXD) — Tích cực (Tổng hợp 66.0/100 | KT 80.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 54.2 (trung tính), ADX 13.4 (đi ngang), CMF +0.315. Định giá: P/E 12.4x, P/B 0.97x, ROE 7.8% (điểm CB 55). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.90 | KC 13.20 | SL 12.07. Mẫu hình: Nén BB.
+HT1 (HOSE · Hóa chất & VLXD) — Trung tính (Tổng hợp 57.0/100 | KT 61.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.1 (trung tính), ADX 13.4 (đi ngang), CMF +0.226. Định giá: P/E 12.4x, P/B 0.97x, ROE 7.8% (điểm CB 55). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.90 | KC 13.20 | SL 11.79. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 12.8 (-1.54% 1P · 4.07% 20P) | **GTGD TB 20P:** 2.7 tỷ
-- **Điểm số:** Composite **66** (Tích cực) — KT 80 · CB 55.2 · Tổ chức 47.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 11.9 · Kháng cự 20P 13.2 · Cắt lỗ 12.07 · Mục tiêu 13.89 (R:R 0.55)
+- **Giá đóng cửa:** 12.55 (-3.46% 1P · 2.03% 20P) | **GTGD TB 20P:** 2.92 tỷ
+- **Điểm số:** Composite **57** (Trung tính) — KT 61 · CB 55.2 · Tổ chức 48.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 11.9 · Kháng cự 20P 13.2 · Cắt lỗ 11.79 · Mục tiêu 13.69 (R:R 0.85)
 - **Cơ bản:** P/E 12.39 · P/B 0.97 · ROE 7.84% · EPS 1049.2 · Vốn hóa 4960.7 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P -1.89 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB

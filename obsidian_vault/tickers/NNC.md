@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Đá Núi Nhỏ"
-close: 44.45
-pct_1d: -0.78
-pct_5d: -0.11
-pct_20d: -7.01
-avg_val_20d: 2.71
-vol_ratio: 0.69
-rsi_14: 46.2
-mfi_14: 42.7
-cmf_20: 0.463
+close: 44.25
+pct_1d: -1.23
+pct_5d: -0.56
+pct_20d: -7.43
+avg_val_20d: 2.8
+vol_ratio: 1.33
+rsi_14: 45.1
+mfi_14: 40.7
+cmf_20: 0.451
 adx_14: 25.8
-rs_20d: -4.99
+rs_20d: -4.69
 pe: 4.59
 pb: 1.5
 eps: 9760.7
@@ -28,10 +28,10 @@ foreign_net_5d_bn: -0.0
 foreign_net_20d_bn: -0.0
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 43
+quant_score: 39
 fundamental_score: 89.6
 inst_flow_score: 50.0
-composite_score: 58
+composite_score: 56
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, nnc]
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, nnc]
 
 ## Nhận định tự động
 
-NNC (HOSE · Khác) — Trung tính (Tổng hợp 58.0/100 | KT 43.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 46.2 (trung tính), ADX 25.8 (xu hướng giảm), CMF +0.463. Định giá: P/E 4.6x, P/B 1.50x, ROE 37.4% (điểm CB 90). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 41.20 | KC 47.50 | SL 41.09.
+NNC (HOSE · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 39.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 45.1 (trung tính), ADX 25.8 (xu hướng giảm), CMF +0.451. Định giá: P/E 4.6x, P/B 1.50x, ROE 37.4% (điểm CB 90). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 41.20 | KC 47.50 | SL 40.89.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 44.45 (-0.78% 1P · -7.01% 20P) | **GTGD TB 20P:** 2.71 tỷ
-- **Điểm số:** Composite **58** (Trung tính) — KT 43 · CB 89.6 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 41.2 · Kháng cự 20P 47.5 · Cắt lỗ 41.09 · Mục tiêu 49.49 (R:R 0.91)
+- **Giá đóng cửa:** 44.25 (-1.23% 1P · -7.43% 20P) | **GTGD TB 20P:** 2.8 tỷ
+- **Điểm số:** Composite **56** (Trung tính) — KT 39 · CB 89.6 · Tổ chức 50.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 41.2 · Kháng cự 20P 47.5 · Cắt lỗ 40.89 · Mục tiêu 49.29 (R:R 0.97)
 - **Cơ bản:** P/E 4.59 · P/B 1.5 · ROE 37.41% · EPS 9760.7 · Vốn hóa 982.0 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.0 tỷ · 20P -0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

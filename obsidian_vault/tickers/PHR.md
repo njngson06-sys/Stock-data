@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "KCN & Cao su"
 company_name: "Công ty Cổ phần Cao su Phước Hòa"
-close: 28.05
-pct_1d: 1.26
-pct_5d: 0.0
-pct_20d: 0.72
-avg_val_20d: 10.73
-vol_ratio: 0.38
-rsi_14: 45.3
-mfi_14: 71.7
-cmf_20: 0.093
-adx_14: 28.2
-rs_20d: 2.74
+close: 28.15
+pct_1d: 1.62
+pct_5d: 0.36
+pct_20d: 1.08
+avg_val_20d: 10.97
+vol_ratio: 0.81
+rsi_14: 46.9
+mfi_14: 72.6
+cmf_20: 0.096
+adx_14: 27.9
+rs_20d: 3.82
 pe: 6.13
 pb: 1.39
 eps: 4519.0
@@ -23,15 +23,15 @@ roe: 24.06
 roa: 16.62
 market_cap: 6756.0
 dividend_yield: 0.03
-foreign_net_bn: 0.73
-foreign_net_5d_bn: -0.31
-foreign_net_20d_bn: -3.8
+foreign_net_bn: 2.14
+foreign_net_5d_bn: 1.1
+foreign_net_20d_bn: -2.39
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 57
+quant_score: 58
 fundamental_score: 86.6
-inst_flow_score: 48.4
-composite_score: 64
+inst_flow_score: 51.2
+composite_score: 65
 composite_badge: "Tích cực"
 patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, phr]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, phr]
 
 ## Nhận định tự động
 
-PHR (HOSE · KCN & Cao su) — Tích cực (Tổng hợp 64.0/100 | KT 57.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 45.3 (trung tính), ADX 28.2 (xu hướng giảm), CMF +0.093. Định giá: P/E 6.1x, P/B 1.39x, ROE 24.1% (điểm CB 87). Tổ chức: Ngoại phiên +0.7 tỷ, 5P -0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.50 | KC 28.70 | SL 26.87. Mẫu hình: Nén BB.
+PHR (HOSE · KCN & Cao su) — Tích cực (Tổng hợp 65.0/100 | KT 58.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 46.9 (trung tính), ADX 27.9 (xu hướng giảm), CMF +0.096. Định giá: P/E 6.1x, P/B 1.39x, ROE 24.1% (điểm CB 87). Tổ chức: Ngoại phiên +2.1 tỷ, 5P +1.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.50 | KC 28.70 | SL 26.95. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 28.05 (1.26% 1P · 0.72% 20P) | **GTGD TB 20P:** 10.73 tỷ
-- **Điểm số:** Composite **64** (Tích cực) — KT 57 · CB 86.6 · Tổ chức 48.4
-- **Kế hoạch ATR:** Hỗ trợ 20P 26.5 · Kháng cự 20P 28.7 · Cắt lỗ 26.87 · Mục tiêu 29.82 (R:R 0.55)
+- **Giá đóng cửa:** 28.15 (1.62% 1P · 1.08% 20P) | **GTGD TB 20P:** 10.97 tỷ
+- **Điểm số:** Composite **65** (Tích cực) — KT 58 · CB 86.6 · Tổ chức 51.2
+- **Kế hoạch ATR:** Hỗ trợ 20P 26.5 · Kháng cự 20P 28.7 · Cắt lỗ 26.95 · Mục tiêu 29.95 (R:R 0.46)
 - **Cơ bản:** P/E 6.13 · P/B 1.39 · ROE 24.06% · EPS 4519.0 · Vốn hóa 6756.0 tỷ
-- **Tổ chức:** Ngoại 1P 0.73 tỷ · 5P -0.31 tỷ · 20P -3.8 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 2.14 tỷ · 5P 1.1 tỷ · 20P -2.39 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 
 ## Ghi chú cá nhân

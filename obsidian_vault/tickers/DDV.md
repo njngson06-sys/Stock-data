@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần DAP - VINACHEM"
-close: 15.0
-pct_1d: 0.67
-pct_5d: 7.14
-pct_20d: 1.35
-avg_val_20d: 4.86
-vol_ratio: 0.18
-rsi_14: 57.6
-mfi_14: 60.6
-cmf_20: 0.015
-adx_14: 35.8
-rs_20d: 3.37
+close: 14.7
+pct_1d: -1.34
+pct_5d: 5.0
+pct_20d: -0.68
+avg_val_20d: 5.13
+vol_ratio: 1.2
+rsi_14: 51.8
+mfi_14: 56.3
+cmf_20: -0.01
+adx_14: 35.5
+rs_20d: 2.06
 pe: 5.57
 pb: 0.99
 eps: 2693.3
@@ -28,12 +28,12 @@ foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: -2.72
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 58
+quant_score: 59
 fundamental_score: 92.5
-inst_flow_score: 48.3
-composite_score: 66
+inst_flow_score: 48.4
+composite_score: 67
 composite_badge: "Tích cực"
-patterns: ""
+patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, ddv]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, ddv]
 
 ## Nhận định tự động
 
-DDV (UPCOM · Khác) — Tích cực (Tổng hợp 66.0/100 | KT 58.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 57.6 (trung tính), ADX 35.8 (xu hướng tăng), CMF +0.015. Định giá: P/E 5.6x, P/B 0.99x, ROE 17.6% (điểm CB 92). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.50 | KC 15.50 | SL 14.03.
+DDV (UPCOM · Khác) — Tích cực (Tổng hợp 67.0/100 | KT 59.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 51.8 (trung tính), ADX 35.5 (xu hướng tăng), CMF -0.010. Định giá: P/E 5.6x, P/B 0.99x, ROE 17.6% (điểm CB 92). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.50 | KC 15.50 | SL 13.70. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 15.0 (0.67% 1P · 1.35% 20P) | **GTGD TB 20P:** 4.86 tỷ
-- **Điểm số:** Composite **66** (Tích cực) — KT 58 · CB 92.5 · Tổ chức 48.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 13.5 · Kháng cự 20P 15.5 · Cắt lỗ 14.03 · Mục tiêu 16.46 (R:R 0.51)
+- **Giá đóng cửa:** 14.7 (-1.34% 1P · -0.68% 20P) | **GTGD TB 20P:** 5.13 tỷ
+- **Điểm số:** Composite **67** (Tích cực) — KT 59 · CB 92.5 · Tổ chức 48.4
+- **Kế hoạch ATR:** Hỗ trợ 20P 13.5 · Kháng cự 20P 15.5 · Cắt lỗ 13.7 · Mục tiêu 16.21 (R:R 0.8)
 - **Cơ bản:** P/E 5.57 · P/B 0.99 · ROE 17.59% · EPS 2693.3 · Vốn hóa 2190.6 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P -2.72 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Không có
+- **Mẫu hình:** Nén BB
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

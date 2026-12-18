@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Bán lẻ"
 company_name: "Công ty Cổ phần đầu tư Thế giới di động"
-close: 69.5
-pct_1d: -0.14
-pct_5d: 0.29
-pct_20d: -3.61
-avg_val_20d: 172.22
-vol_ratio: 0.28
-rsi_14: 44.8
-mfi_14: 67.4
-cmf_20: 0.001
-adx_14: 22.8
-rs_20d: -1.59
+close: 69.3
+pct_1d: -0.43
+pct_5d: 0.0
+pct_20d: -3.88
+avg_val_20d: 176.25
+vol_ratio: 0.73
+rsi_14: 44.0
+mfi_14: 65.0
+cmf_20: 0.003
+adx_14: 23.4
+rs_20d: -1.14
 pe: 9.19
 pb: 2.25
 eps: 7576.1
@@ -23,7 +23,7 @@ roe: 29.47
 roa: 12.14
 market_cap: 102708.3
 dividend_yield: 1.44
-foreign_net_bn: 0.0
+foreign_net_bn: -0.0
 foreign_net_5d_bn: 0.19
 foreign_net_20d_bn: -0.28
 prop_net_bn: null
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, mwg]
 
 ## Nhận định tự động
 
-MWG (HOSE · Bán lẻ) — Trung tính (Tổng hợp 57.0/100 | KT 42.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.8 (trung tính), ADX 22.8 (xu hướng yếu), CMF +0.001. Định giá: P/E 9.2x, P/B 2.25x, ROE 29.5% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 67.00 | KC 71.80 | SL 66.66.
+MWG (HOSE · Bán lẻ) — Trung tính (Tổng hợp 57.0/100 | KT 42.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.0 (trung tính), ADX 23.4 (xu hướng yếu), CMF +0.003. Định giá: P/E 9.2x, P/B 2.25x, ROE 29.5% (điểm CB 85). Tổ chức: Ngoại phiên -0.0 tỷ, 5P +0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 67.00 | KC 71.80 | SL 66.36.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 69.5 (-0.14% 1P · -3.61% 20P) | **GTGD TB 20P:** 172.22 tỷ
+- **Giá đóng cửa:** 69.3 (-0.43% 1P · -3.88% 20P) | **GTGD TB 20P:** 176.25 tỷ
 - **Điểm số:** Composite **57** (Trung tính) — KT 42 · CB 85.1 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 67.0 · Kháng cự 20P 71.8 · Cắt lỗ 66.66 · Mục tiêu 73.77 (R:R 0.81)
+- **Kế hoạch ATR:** Hỗ trợ 20P 67.0 · Kháng cự 20P 71.8 · Cắt lỗ 66.36 · Mục tiêu 73.72 (R:R 0.85)
 - **Cơ bản:** P/E 9.19 · P/B 2.25 · ROE 29.47% · EPS 7576.1 · Vốn hóa 102708.3 tỷ
-- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.19 tỷ · 20P -0.28 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -0.0 tỷ · 5P 0.19 tỷ · 20P -0.28 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Tin tức gần đây

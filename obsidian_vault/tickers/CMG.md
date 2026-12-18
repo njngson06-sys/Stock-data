@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Công nghệ & VT"
 company_name: "Công ty Cổ phần Tập đoàn Công nghệ CMC"
-close: 22.35
-pct_1d: 0.22
-pct_5d: 0.45
-pct_20d: 36.28
-avg_val_20d: 24.3
-vol_ratio: 0.36
-rsi_14: 63.7
-mfi_14: 78.4
-cmf_20: 0.135
-adx_14: 36.5
-rs_20d: 38.3
+close: 22.6
+pct_1d: 1.35
+pct_5d: 1.57
+pct_20d: 37.8
+avg_val_20d: 25.2
+vol_ratio: 1.0
+rsi_14: 64.7
+mfi_14: 75.4
+cmf_20: 0.164
+adx_14: 36.4
+rs_20d: 40.54
 pe: 13.22
 pb: 1.54
 eps: 1686.9
@@ -23,15 +23,15 @@ roe: 9.63
 roa: 3.86
 market_cap: 5193.5
 dividend_yield: 0.0
-foreign_net_bn: 1.37
-foreign_net_5d_bn: 8.85
-foreign_net_20d_bn: 0.34
+foreign_net_bn: 3.24
+foreign_net_5d_bn: 10.72
+foreign_net_20d_bn: 2.21
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 75
+quant_score: 82
 fundamental_score: 46.3
-inst_flow_score: 56.6
-composite_score: 63
+inst_flow_score: 57.9
+composite_score: 66
 composite_badge: "Tích cực"
 patterns: "Golden Cross"
 tags: [chung-khoan, quantpulse, cmg]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, cmg]
 
 ## Nhận định tự động
 
-CMG (HOSE · Công nghệ & VT) — Tích cực (Tổng hợp 63.0/100 | KT 75.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 63.7 (trung tính), ADX 36.5 (xu hướng tăng), CMF +0.135. Định giá: P/E 13.2x, P/B 1.54x, ROE 9.6% (điểm CB 46). Tổ chức: Ngoại phiên +1.4 tỷ, 5P +8.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 15.75 | KC 25.15 | SL 20.17. Mẫu hình: Golden Cross.
+CMG (HOSE · Công nghệ & VT) — Tích cực (Tổng hợp 66.0/100 | KT 82.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 64.7 (trung tính), ADX 36.4 (xu hướng tăng), CMF +0.164. Định giá: P/E 13.2x, P/B 1.54x, ROE 9.6% (điểm CB 46). Tổ chức: Ngoại phiên +3.2 tỷ, 5P +10.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 15.75 | KC 25.15 | SL 20.40. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 22.35 (0.22% 1P · 36.28% 20P) | **GTGD TB 20P:** 24.3 tỷ
-- **Điểm số:** Composite **63** (Tích cực) — KT 75 · CB 46.3 · Tổ chức 56.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 15.75 · Kháng cự 20P 25.15 · Cắt lỗ 20.17 · Mục tiêu 25.62 (R:R 1.28)
+- **Giá đóng cửa:** 22.6 (1.35% 1P · 37.8% 20P) | **GTGD TB 20P:** 25.2 tỷ
+- **Điểm số:** Composite **66** (Tích cực) — KT 82 · CB 46.3 · Tổ chức 57.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 15.75 · Kháng cự 20P 25.15 · Cắt lỗ 20.4 · Mục tiêu 25.9 (R:R 1.16)
 - **Cơ bản:** P/E 13.22 · P/B 1.54 · ROE 9.63% · EPS 1686.9 · Vốn hóa 5193.5 tỷ
-- **Tổ chức:** Ngoại 1P 1.37 tỷ · 5P 8.85 tỷ · 20P 0.34 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 3.24 tỷ · 5P 10.72 tỷ · 20P 2.21 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross
 
 ## Ghi chú cá nhân

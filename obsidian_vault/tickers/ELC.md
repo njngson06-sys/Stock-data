@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Công nghệ - viễn thông ELCOM"
-close: 10.95
-pct_1d: -0.45
-pct_5d: -3.52
-pct_20d: 11.17
-avg_val_20d: 11.2
-vol_ratio: 0.23
-rsi_14: 52.7
-mfi_14: 62.2
-cmf_20: 0.083
-adx_14: 28.0
-rs_20d: 13.19
+close: 10.5
+pct_1d: -4.55
+pct_5d: -7.49
+pct_20d: 6.6
+avg_val_20d: 11.68
+vol_ratio: 1.06
+rsi_14: 46.7
+mfi_14: 59.2
+cmf_20: 0.021
+adx_14: 27.4
+rs_20d: 9.34
 pe: 9.45
 pb: 0.94
 eps: 1163.5
@@ -23,16 +23,16 @@ roe: 8.89
 roa: 5.54
 market_cap: 1295.2
 dividend_yield: 0.0
-foreign_net_bn: -0.4
-foreign_net_5d_bn: -2.44
-foreign_net_20d_bn: -2.29
+foreign_net_bn: 0.0
+foreign_net_5d_bn: -2.05
+foreign_net_20d_bn: -1.89
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 69
+quant_score: 43
 fundamental_score: 62.7
-inst_flow_score: 45.5
-composite_score: 62
-composite_badge: "Tích cực"
+inst_flow_score: 46.4
+composite_score: 50
+composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, elc]
 ---
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, elc]
 
 ## Nhận định tự động
 
-ELC (HOSE · Khác) — Tích cực (Tổng hợp 62.0/100 | KT 69.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 52.7 (trung tính), ADX 28.0 (xu hướng tăng), CMF +0.083. Định giá: P/E 9.5x, P/B 0.94x, ROE 8.9% (điểm CB 63). Tổ chức: Ngoại phiên -0.4 tỷ, 5P -2.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.25 | KC 11.75 | SL 9.93.
+ELC (HOSE · Khác) — Trung tính (Tổng hợp 50.0/100 | KT 43.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 46.7 (trung tính), ADX 27.4 (xu hướng tăng), CMF +0.021. Định giá: P/E 9.5x, P/B 0.94x, ROE 8.9% (điểm CB 63). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.25 | KC 11.75 | SL 9.43.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.95 (-0.45% 1P · 11.17% 20P) | **GTGD TB 20P:** 11.2 tỷ
-- **Điểm số:** Composite **62** (Tích cực) — KT 69 · CB 62.7 · Tổ chức 45.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 9.25 · Kháng cự 20P 11.75 · Cắt lỗ 9.93 · Mục tiêu 12.49 (R:R 0.78)
+- **Giá đóng cửa:** 10.5 (-4.55% 1P · 6.6% 20P) | **GTGD TB 20P:** 11.68 tỷ
+- **Điểm số:** Composite **50** (Trung tính) — KT 43 · CB 62.7 · Tổ chức 46.4
+- **Kế hoạch ATR:** Hỗ trợ 20P 9.25 · Kháng cự 20P 11.75 · Cắt lỗ 9.43 · Mục tiêu 12.1 (R:R 1.17)
 - **Cơ bản:** P/E 9.45 · P/B 0.94 · ROE 8.89% · EPS 1163.5 · Vốn hóa 1295.2 tỷ
-- **Tổ chức:** Ngoại 1P -0.4 tỷ · 5P -2.44 tỷ · 20P -2.29 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -2.05 tỷ · 20P -1.89 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

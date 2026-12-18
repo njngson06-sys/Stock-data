@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Bất động sản"
 company_name: "Công ty Cổ phần Đầu tư và Kinh doanh Nhà Khang Điền"
-close: 13.15
-pct_1d: 0.0
-pct_5d: 0.0
-pct_20d: -16.77
-avg_val_20d: 92.58
-vol_ratio: 0.16
-rsi_14: 39.0
-mfi_14: 44.6
-cmf_20: -0.227
-adx_14: 31.6
-rs_20d: -14.75
+close: 13.0
+pct_1d: -1.14
+pct_5d: -1.14
+pct_20d: -17.72
+avg_val_20d: 94.53
+vol_ratio: 0.6
+rsi_14: 37.3
+mfi_14: 42.6
+cmf_20: -0.239
+adx_14: 31.9
+rs_20d: -14.98
 pe: 9.65
 pb: 0.87
 eps: 1512.5
@@ -23,14 +23,14 @@ roe: 8.22
 roa: 4.47
 market_cap: 16375.7
 dividend_yield: 0.0
-foreign_net_bn: -0.47
-foreign_net_5d_bn: -34.51
-foreign_net_20d_bn: -8.41
+foreign_net_bn: -5.72
+foreign_net_5d_bn: -39.76
+foreign_net_20d_bn: -13.65
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 15
 fundamental_score: 62.7
-inst_flow_score: 43.0
+inst_flow_score: 42.0
 composite_score: 35
 composite_badge: "Thận trọng"
 patterns: ""
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, kdh]
 
 ## Nhận định tự động
 
-KDH (HOSE · Bất động sản) — Thận trọng (Tổng hợp 35.0/100 | KT 15.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 39.0 (trung tính), ADX 31.6 (xu hướng giảm), CMF -0.227. Định giá: P/E 9.6x, P/B 0.87x, ROE 8.2% (điểm CB 63). Tổ chức: Ngoại phiên -0.5 tỷ, 5P -34.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.80 | KC 15.75 | SL 12.21.
+KDH (HOSE · Bất động sản) — Thận trọng (Tổng hợp 35.0/100 | KT 15.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.3 (trung tính), ADX 31.9 (xu hướng giảm), CMF -0.239. Định giá: P/E 9.6x, P/B 0.87x, ROE 8.2% (điểm CB 63). Tổ chức: Ngoại phiên -5.7 tỷ, 5P -39.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.80 | KC 15.75 | SL 12.04.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 13.15 (0.0% 1P · -16.77% 20P) | **GTGD TB 20P:** 92.58 tỷ
-- **Điểm số:** Composite **35** (Thận trọng) — KT 15 · CB 62.7 · Tổ chức 43.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 12.8 · Kháng cự 20P 15.75 · Cắt lỗ 12.21 · Mục tiêu 14.56 (R:R 2.77)
+- **Giá đóng cửa:** 13.0 (-1.14% 1P · -17.72% 20P) | **GTGD TB 20P:** 94.53 tỷ
+- **Điểm số:** Composite **35** (Thận trọng) — KT 15 · CB 62.7 · Tổ chức 42.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 12.8 · Kháng cự 20P 15.75 · Cắt lỗ 12.04 · Mục tiêu 14.44 (R:R 2.87)
 - **Cơ bản:** P/E 9.65 · P/B 0.87 · ROE 8.22% · EPS 1512.5 · Vốn hóa 16375.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.47 tỷ · 5P -34.51 tỷ · 20P -8.41 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -5.72 tỷ · 5P -39.76 tỷ · 20P -13.65 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

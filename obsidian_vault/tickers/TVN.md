@@ -9,13 +9,13 @@ close: 8.8
 pct_1d: 0.0
 pct_5d: -1.12
 pct_20d: 0.0
-avg_val_20d: 2.35
-vol_ratio: 0.2
+avg_val_20d: 2.43
+vol_ratio: 0.86
 rsi_14: 42.9
-mfi_14: 57.6
-cmf_20: 0.093
-adx_14: 22.6
-rs_20d: 2.02
+mfi_14: 52.4
+cmf_20: 0.1
+adx_14: 23.1
+rs_20d: 2.74
 pe: 3.35
 pb: 0.58
 eps: 2632.5
@@ -28,10 +28,10 @@ foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: 0.0
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 49
+quant_score: 50
 fundamental_score: 85.1
 inst_flow_score: 50.0
-composite_score: 60
+composite_score: 61
 composite_badge: "Tích cực"
 patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, tvn]
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, tvn]
 
 ## Nhận định tự động
 
-TVN (UPCOM · Khác) — Tích cực (Tổng hợp 60.0/100 | KT 49.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.9 (trung tính), ADX 22.6 (xu hướng yếu), CMF +0.093. Định giá: P/E 3.4x, P/B 0.58x, ROE 16.5% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.40 | KC 9.20 | SL 8.34. Mẫu hình: Nén BB.
+TVN (UPCOM · Khác) — Tích cực (Tổng hợp 61.0/100 | KT 50.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.9 (trung tính), ADX 23.1 (xu hướng yếu), CMF +0.100. Định giá: P/E 3.4x, P/B 0.58x, ROE 16.5% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.40 | KC 9.20 | SL 8.32. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 8.8 (0.0% 1P · 0.0% 20P) | **GTGD TB 20P:** 2.35 tỷ
-- **Điểm số:** Composite **60** (Tích cực) — KT 49 · CB 85.1 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.4 · Kháng cự 20P 9.2 · Cắt lỗ 8.34 · Mục tiêu 9.5 (R:R 0.86)
+- **Giá đóng cửa:** 8.8 (0.0% 1P · 0.0% 20P) | **GTGD TB 20P:** 2.43 tỷ
+- **Điểm số:** Composite **61** (Tích cực) — KT 50 · CB 85.1 · Tổ chức 50.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.4 · Kháng cự 20P 9.2 · Cắt lỗ 8.32 · Mục tiêu 9.52 (R:R 0.84)
 - **Cơ bản:** P/E 3.35 · P/B 0.58 · ROE 16.54% · EPS 2632.5 · Vốn hóa 5986.7 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB

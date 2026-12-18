@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Chứng khoán"
 company_name: "Công ty Cổ phần Chứng khoán Vietcap"
-close: 17.45
-pct_1d: 0.0
-pct_5d: -0.29
-pct_20d: -7.67
-avg_val_20d: 109.76
-vol_ratio: 0.35
-rsi_14: 37.0
-mfi_14: 34.3
-cmf_20: -0.331
-adx_14: 39.0
-rs_20d: -5.65
+close: 17.1
+pct_1d: -2.01
+pct_5d: -2.29
+pct_20d: -9.52
+avg_val_20d: 113.18
+vol_ratio: 0.99
+rsi_14: 33.5
+mfi_14: 32.7
+cmf_20: -0.364
+adx_14: 39.4
+rs_20d: -6.78
 pe: 14.34
 pb: 1.19
 eps: 1216.5
@@ -23,15 +23,15 @@ roe: 8.54
 roa: 3.83
 market_cap: 20106.4
 dividend_yield: 3.17
-foreign_net_bn: 3.99
-foreign_net_5d_bn: 1.99
-foreign_net_20d_bn: 4.89
+foreign_net_bn: -5.5
+foreign_net_5d_bn: -7.51
+foreign_net_20d_bn: -4.6
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 14
+quant_score: 9
 fundamental_score: 56.7
-inst_flow_score: 50.5
-composite_score: 34
+inst_flow_score: 48.7
+composite_score: 31
 composite_badge: "Thận trọng"
 patterns: ""
 tags: [chung-khoan, quantpulse, vci]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, vci]
 
 ## Nhận định tự động
 
-VCI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 34.0/100 | KT 14.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.0 (trung tính), ADX 39.0 (xu hướng giảm), CMF -0.331. Định giá: P/E 14.3x, P/B 1.19x, ROE 8.5% (điểm CB 57). Tổ chức: Ngoại phiên +4.0 tỷ, 5P +2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.00 | KC 19.10 | SL 16.47.
+VCI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 31.0/100 | KT 9.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.5 (trung tính), ADX 39.4 (xu hướng giảm), CMF -0.364. Định giá: P/E 14.3x, P/B 1.19x, ROE 8.5% (điểm CB 57). Tổ chức: Ngoại phiên -5.5 tỷ, 5P -7.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.00 | KC 19.10 | SL 16.07.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 17.45 (0.0% 1P · -7.67% 20P) | **GTGD TB 20P:** 109.76 tỷ
-- **Điểm số:** Composite **34** (Thận trọng) — KT 14 · CB 56.7 · Tổ chức 50.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.0 · Kháng cự 20P 19.1 · Cắt lỗ 16.47 · Mục tiêu 18.92 (R:R 1.68)
+- **Giá đóng cửa:** 17.1 (-2.01% 1P · -9.52% 20P) | **GTGD TB 20P:** 113.18 tỷ
+- **Điểm số:** Composite **31** (Thận trọng) — KT 9 · CB 56.7 · Tổ chức 48.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.0 · Kháng cự 20P 19.1 · Cắt lỗ 16.07 · Mục tiêu 18.64 (R:R 1.95)
 - **Cơ bản:** P/E 14.34 · P/B 1.19 · ROE 8.54% · EPS 1216.5 · Vốn hóa 20106.4 tỷ
-- **Tổ chức:** Ngoại 1P 3.99 tỷ · 5P 1.99 tỷ · 20P 4.89 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -5.5 tỷ · 5P -7.51 tỷ · 20P -4.6 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Tin tức gần đây

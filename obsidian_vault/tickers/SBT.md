@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
 company_name: "Công ty Cổ phần Thành Thành Công - Biên Hòa"
-close: 21.25
-pct_1d: -0.7
-pct_5d: -1.85
-pct_20d: 0.71
-avg_val_20d: 22.92
-vol_ratio: 0.45
-rsi_14: 40.0
-mfi_14: 79.3
-cmf_20: 0.713
-adx_14: 18.5
-rs_20d: 2.73
+close: 21.8
+pct_1d: 1.87
+pct_5d: 0.69
+pct_20d: 3.32
+avg_val_20d: 24.33
+vol_ratio: 1.56
+rsi_14: 63.4
+mfi_14: 84.3
+cmf_20: 0.758
+adx_14: 17.1
+rs_20d: 6.06
 pe: 25.69
 pb: 1.64
 eps: 852.4
@@ -23,17 +23,17 @@ roe: 6.49
 roa: 2.13
 market_cap: 20463.7
 dividend_yield: 0.46
-foreign_net_bn: -1.44
-foreign_net_5d_bn: -5.94
-foreign_net_20d_bn: 17.96
+foreign_net_bn: 11.08
+foreign_net_5d_bn: 6.57
+foreign_net_20d_bn: 30.47
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 42
+quant_score: 86
 fundamental_score: 28.4
-inst_flow_score: 47.7
-composite_score: 39
-composite_badge: "Thận trọng"
-patterns: "Golden Cross, MACD cắt xuống"
+inst_flow_score: 58.6
+composite_score: 63
+composite_badge: "Tích cực"
+patterns: "Breakout KL, Golden Cross"
 tags: [chung-khoan, quantpulse, sbt]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, sbt]
 
 ## Nhận định tự động
 
-SBT (HOSE · Thực phẩm & Nông nghiệp) — Thận trọng (Tổng hợp 39.0/100 | KT 42.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 40.0 (trung tính), ADX 18.5 (đi ngang), CMF +0.713. Định giá: P/E 25.7x, P/B 1.64x, ROE 6.5% (điểm CB 28). Tổ chức: Ngoại phiên -1.4 tỷ, 5P -5.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.80 | KC 21.70 | SL 20.75. Mẫu hình: Golden Cross, MACD cắt xuống.
+SBT (HOSE · Thực phẩm & Nông nghiệp) — Tích cực (Tổng hợp 63.0/100 | KT 86.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 63.4 (trung tính), ADX 17.1 (đi ngang), CMF +0.758. Định giá: P/E 25.7x, P/B 1.64x, ROE 6.5% (điểm CB 28). Tổ chức: Ngoại phiên +11.1 tỷ, 5P +6.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.80 | KC 21.80 | SL 21.24. Mẫu hình: Breakout KL, Golden Cross.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 21.25 (-0.7% 1P · 0.71% 20P) | **GTGD TB 20P:** 22.92 tỷ
-- **Điểm số:** Composite **39** (Thận trọng) — KT 42 · CB 28.4 · Tổ chức 47.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 20.8 · Kháng cự 20P 21.7 · Cắt lỗ 20.75 · Mục tiêu 21.99 (R:R 0.91)
+- **Giá đóng cửa:** 21.8 (1.87% 1P · 3.32% 20P) | **GTGD TB 20P:** 24.33 tỷ
+- **Điểm số:** Composite **63** (Tích cực) — KT 86 · CB 28.4 · Tổ chức 58.6
+- **Kế hoạch ATR:** Hỗ trợ 20P 20.8 · Kháng cự 20P 21.8 · Cắt lỗ 21.24 · Mục tiêu 22.64 (R:R 1.5)
 - **Cơ bản:** P/E 25.69 · P/B 1.64 · ROE 6.49% · EPS 852.4 · Vốn hóa 20463.7 tỷ
-- **Tổ chức:** Ngoại 1P -1.44 tỷ · 5P -5.94 tỷ · 20P 17.96 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Golden Cross, MACD cắt xuống
+- **Tổ chức:** Ngoại 1P 11.08 tỷ · 5P 6.57 tỷ · 20P 30.47 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Breakout KL, Golden Cross
 
 ## Tin tức gần đây
 

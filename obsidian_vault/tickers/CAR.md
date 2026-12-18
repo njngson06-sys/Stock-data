@@ -9,13 +9,13 @@ close: 69.3
 pct_1d: -10.0
 pct_5d: -27.81
 pct_20d: -52.37
-avg_val_20d: 2.88
-vol_ratio: 0.0
+avg_val_20d: 2.91
+vol_ratio: 0.28
 rsi_14: 32.4
-mfi_14: 7.3
-cmf_20: -0.018
+mfi_14: 5.3
+cmf_20: -0.017
 adx_14: 30.0
-rs_20d: -50.35
+rs_20d: -49.63
 pe: 46.8
 pb: 6.55
 eps: 1645.3
@@ -43,11 +43,11 @@ tags: [chung-khoan, quantpulse, car]
 
 ## Nhận định tự động
 
-CAR (HNX · Khác) — Thận trọng (Tổng hợp 37.0/100 | KT 32.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 32.4 (trung tính), ADX 30.0 (xu hướng giảm), CMF -0.018. Định giá: P/E 46.8x, P/B 6.55x, ROE 14.2% (điểm CB 36). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 69.30 | KC 150.00 | SL 53.69.
+CAR (HNX · Khác) — Thận trọng (Tổng hợp 37.0/100 | KT 32.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 32.4 (trung tính), ADX 30.0 (xu hướng giảm), CMF -0.017. Định giá: P/E 46.8x, P/B 6.55x, ROE 14.2% (điểm CB 36). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 69.30 | KC 150.00 | SL 53.69.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 69.3 (-10.0% 1P · -52.37% 20P) | **GTGD TB 20P:** 2.88 tỷ
+- **Giá đóng cửa:** 69.3 (-10.0% 1P · -52.37% 20P) | **GTGD TB 20P:** 2.91 tỷ
 - **Điểm số:** Composite **37** (Thận trọng) — KT 32 · CB 35.8 · Tổ chức 50.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 69.3 · Kháng cự 20P 150.0 · Cắt lỗ 53.69 · Mục tiêu 92.72 (R:R 5.17)
 - **Cơ bản:** P/E 46.8 · P/B 6.55 · ROE 14.2% · EPS 1645.3 · Vốn hóa 428.5 tỷ
