@@ -126,7 +126,12 @@ jobs:
             git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push) || echo "::warning::Khong push duoc obsidian_vault (kiem tra quyen Workflow permissions)."
           fi
 
-      - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
+      - - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
           python - <<'PYEOF'
           import os, re, requests
@@ -141,9 +146,3 @@ jobs:
               print("getMe err:", e)
           PYEOF
           python notify.py
-        run: python notify.py
-        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DASHBOARD_URL: ${{ steps.deployment.outputs.page_url }}
