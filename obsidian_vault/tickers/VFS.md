@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HNX"
 sector: "Khác"
 company_name: "Công ty cổ phần chứng khoán Nhất Việt"
-close: 8.6
-pct_1d: 0.0
-pct_5d: -4.44
-pct_20d: -5.49
-avg_val_20d: 7.09
-vol_ratio: 0.18
-rsi_14: 27.6
-mfi_14: 37.7
-cmf_20: 0.426
+close: 8.5
+pct_1d: -1.16
+pct_5d: -5.56
+pct_20d: -6.59
+avg_val_20d: 7.23
+vol_ratio: 0.59
+rsi_14: 25.5
+mfi_14: 36.4
+cmf_20: 0.409
 adx_14: 24.5
-rs_20d: -3.29
+rs_20d: -4.62
 pe: 10.71
 pb: 0.41
 eps: 803.2
@@ -28,7 +28,7 @@ foreign_net_5d_bn: -1.22
 foreign_net_20d_bn: -0.55
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 32
+quant_score: 31
 fundamental_score: 59.7
 inst_flow_score: 46.7
 composite_score: 43
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, vfs]
 
 ## Nhận định tự động
 
-VFS (HNX · Khác) — Thận trọng (Tổng hợp 43.0/100 | KT 32.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 27.6 (quá bán), ADX 24.5 (xu hướng yếu), CMF +0.426. Định giá: P/E 10.7x, P/B 0.41x, ROE 7.1% (điểm CB 60). Tổ chức: Ngoại phiên -0.0 tỷ, 5P -1.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.30 | KC 9.60 | SL 8.05. Mẫu hình: Quá bán RSI.
+VFS (HNX · Khác) — Thận trọng (Tổng hợp 43.0/100 | KT 31.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 25.5 (quá bán), ADX 24.5 (xu hướng yếu), CMF +0.409. Định giá: P/E 10.7x, P/B 0.41x, ROE 7.1% (điểm CB 60). Tổ chức: Ngoại phiên -0.0 tỷ, 5P -1.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.30 | KC 9.60 | SL 7.94. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 8.6 (0.0% 1P · -5.49% 20P) | **GTGD TB 20P:** 7.09 tỷ
-- **Điểm số:** Composite **43** (Thận trọng) — KT 32 · CB 59.7 · Tổ chức 46.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.3 · Kháng cự 20P 9.6 · Cắt lỗ 8.05 · Mục tiêu 9.42 (R:R 1.83)
+- **Giá đóng cửa:** 8.5 (-1.16% 1P · -6.59% 20P) | **GTGD TB 20P:** 7.23 tỷ
+- **Điểm số:** Composite **43** (Thận trọng) — KT 31 · CB 59.7 · Tổ chức 46.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.3 · Kháng cự 20P 9.6 · Cắt lỗ 7.94 · Mục tiêu 9.34 (R:R 1.96)
 - **Cơ bản:** P/E 10.71 · P/B 0.41 · ROE 7.06% · EPS 803.2 · Vốn hóa 1324.1 tỷ
 - **Tổ chức:** Ngoại 1P -0.03 tỷ · 5P -1.22 tỷ · 20P -0.55 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI

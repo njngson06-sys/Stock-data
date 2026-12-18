@@ -9,13 +9,13 @@ close: 24.0
 pct_1d: 0.42
 pct_5d: 1.27
 pct_20d: -2.72
-avg_val_20d: 7.04
-vol_ratio: 0.04
+avg_val_20d: 7.08
+vol_ratio: 0.16
 rsi_14: 46.2
-mfi_14: 60.2
-cmf_20: -0.196
+mfi_14: 60.6
+cmf_20: -0.201
 adx_14: 23.3
-rs_20d: -0.52
+rs_20d: -0.75
 pe: 15.53
 pb: 0.64
 eps: 1538.7
@@ -23,15 +23,15 @@ roe: 4.14
 roa: 1.6
 market_cap: 1725.6
 dividend_yield: 3.28
-foreign_net_bn: 0.0
-foreign_net_5d_bn: -0.11
-foreign_net_20d_bn: -0.85
+foreign_net_bn: -0.15
+foreign_net_5d_bn: -0.25
+foreign_net_20d_bn: -0.99
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 38
 fundamental_score: 38.8
-inst_flow_score: 49.4
-composite_score: 41
+inst_flow_score: 48.9
+composite_score: 40
 composite_badge: "Thận trọng"
 patterns: "MACD cắt lên, Nén BB"
 tags: [chung-khoan, quantpulse, bvs]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, bvs]
 
 ## Nhận định tự động
 
-BVS (HNX · Khác) — Thận trọng (Tổng hợp 41.0/100 | KT 38.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 46.2 (trung tính), ADX 23.3 (xu hướng yếu), CMF -0.196. Định giá: P/E 15.5x, P/B 0.64x, ROE 4.1% (điểm CB 39). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.50 | KC 25.34 | SL 22.16. Mẫu hình: MACD cắt lên, Nén BB.
+BVS (HNX · Khác) — Thận trọng (Tổng hợp 40.0/100 | KT 38.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 46.2 (trung tính), ADX 23.3 (xu hướng yếu), CMF -0.201. Định giá: P/E 15.5x, P/B 0.64x, ROE 4.1% (điểm CB 39). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.50 | KC 25.34 | SL 22.16. Mẫu hình: MACD cắt lên, Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 24.0 (0.42% 1P · -2.72% 20P) | **GTGD TB 20P:** 7.04 tỷ
-- **Điểm số:** Composite **41** (Thận trọng) — KT 38 · CB 38.8 · Tổ chức 49.4
+- **Giá đóng cửa:** 24.0 (0.42% 1P · -2.72% 20P) | **GTGD TB 20P:** 7.08 tỷ
+- **Điểm số:** Composite **40** (Thận trọng) — KT 38 · CB 38.8 · Tổ chức 48.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 21.5 · Kháng cự 20P 25.34 · Cắt lỗ 22.16 · Mục tiêu 26.76 (R:R 0.73)
 - **Cơ bản:** P/E 15.53 · P/B 0.64 · ROE 4.14% · EPS 1538.7 · Vốn hóa 1725.6 tỷ
-- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.11 tỷ · 20P -0.85 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -0.15 tỷ · 5P -0.25 tỷ · 20P -0.99 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt lên, Nén BB
 
 ## Ghi chú cá nhân

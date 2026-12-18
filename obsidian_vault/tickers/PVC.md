@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HNX"
 sector: "Khác"
 company_name: "Tổng công ty Hóa chất và Dịch vụ Dầu khí - CTCP (PVChem)"
-close: 9.5
-pct_1d: 1.06
-pct_5d: -3.06
-pct_20d: -4.04
-avg_val_20d: 4.3
-vol_ratio: 0.05
-rsi_14: 36.0
-mfi_14: 27.8
-cmf_20: -0.329
+close: 9.6
+pct_1d: 2.13
+pct_5d: -2.04
+pct_20d: -3.03
+avg_val_20d: 4.32
+vol_ratio: 0.14
+rsi_14: 39.1
+mfi_14: 28.3
+cmf_20: -0.32
 adx_14: 44.5
-rs_20d: -1.83
+rs_20d: -1.06
 pe: 23.93
 pb: 0.79
 eps: 392.8
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, pvc]
 
 ## Nhận định tự động
 
-PVC (HNX · Khác) — Tiêu cực (Tổng hợp 28.0/100 | KT 22.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 36.0 (trung tính), ADX 44.5 (xu hướng giảm), CMF -0.329. Định giá: P/E 23.9x, P/B 0.79x, ROE 3.0% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.30 | KC 10.40 | SL 8.88.
+PVC (HNX · Khác) — Tiêu cực (Tổng hợp 28.0/100 | KT 22.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 39.1 (trung tính), ADX 44.5 (xu hướng giảm), CMF -0.320. Định giá: P/E 23.9x, P/B 0.79x, ROE 3.0% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.30 | KC 10.40 | SL 8.97.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 9.5 (1.06% 1P · -4.04% 20P) | **GTGD TB 20P:** 4.3 tỷ
+- **Giá đóng cửa:** 9.6 (2.13% 1P · -3.03% 20P) | **GTGD TB 20P:** 4.32 tỷ
 - **Điểm số:** Composite **28** (Tiêu cực) — KT 22 · CB 23.9 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 9.3 · Kháng cự 20P 10.4 · Cắt lỗ 8.88 · Mục tiêu 10.43 (R:R 1.45)
+- **Kế hoạch ATR:** Hỗ trợ 20P 9.3 · Kháng cự 20P 10.4 · Cắt lỗ 8.97 · Mục tiêu 10.55 (R:R 1.26)
 - **Cơ bản:** P/E 23.93 · P/B 0.79 · ROE 2.97% · EPS 392.8 · Vốn hóa 763.2 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

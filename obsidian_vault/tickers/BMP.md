@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
 company_name: "Công ty Cổ phần nhựa Bình Minh"
-close: 128.9
-pct_1d: 0.0
-pct_5d: 0.16
-pct_20d: 0.7
-avg_val_20d: 7.32
-vol_ratio: 0.0
-rsi_14: 44.9
-mfi_14: 19.2
-cmf_20: 0.094
-adx_14: 11.6
-rs_20d: 2.91
+close: 129.0
+pct_1d: 0.08
+pct_5d: 0.23
+pct_20d: 0.78
+avg_val_20d: 7.33
+vol_ratio: 0.03
+rsi_14: 45.5
+mfi_14: 19.4
+cmf_20: 0.093
+adx_14: 11.7
+rs_20d: 2.75
 pe: 8.43
 pb: 3.33
 eps: 15292.1
@@ -23,14 +23,14 @@ roe: 41.1
 roa: 34.26
 market_cap: 10551.9
 dividend_yield: 11.53
-foreign_net_bn: -0.03
-foreign_net_5d_bn: 0.89
-foreign_net_20d_bn: 31.16
+foreign_net_bn: -0.22
+foreign_net_5d_bn: 0.7
+foreign_net_20d_bn: 30.97
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 44
 fundamental_score: 91.0
-inst_flow_score: 64.9
+inst_flow_score: 64.4
 composite_score: 62
 composite_badge: "Tích cực"
 patterns: ""
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, bmp]
 
 ## Nhận định tự động
 
-BMP (HOSE · Hóa chất & VLXD) — Tích cực (Tổng hợp 62.0/100 | KT 44.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.9 (trung tính), ADX 11.6 (đi ngang), CMF +0.094. Định giá: P/E 8.4x, P/B 3.33x, ROE 41.1% (điểm CB 91). Tổ chức: Ngoại phiên -0.0 tỷ, 5P +0.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 127.00 | KC 134.50 | SL 125.98.
+BMP (HOSE · Hóa chất & VLXD) — Tích cực (Tổng hợp 62.0/100 | KT 44.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 45.5 (trung tính), ADX 11.7 (đi ngang), CMF +0.093. Định giá: P/E 8.4x, P/B 3.33x, ROE 41.1% (điểm CB 91). Tổ chức: Ngoại phiên -0.2 tỷ, 5P +0.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 127.00 | KC 134.50 | SL 126.01.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 128.9 (0.0% 1P · 0.7% 20P) | **GTGD TB 20P:** 7.32 tỷ
-- **Điểm số:** Composite **62** (Tích cực) — KT 44 · CB 91.0 · Tổ chức 64.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 127.0 · Kháng cự 20P 134.5 · Cắt lỗ 125.98 · Mục tiêu 133.28 (R:R 1.92)
+- **Giá đóng cửa:** 129.0 (0.08% 1P · 0.78% 20P) | **GTGD TB 20P:** 7.33 tỷ
+- **Điểm số:** Composite **62** (Tích cực) — KT 44 · CB 91.0 · Tổ chức 64.4
+- **Kế hoạch ATR:** Hỗ trợ 20P 127.0 · Kháng cự 20P 134.5 · Cắt lỗ 126.01 · Mục tiêu 133.49 (R:R 1.84)
 - **Cơ bản:** P/E 8.43 · P/B 3.33 · ROE 41.1% · EPS 15292.1 · Vốn hóa 10551.9 tỷ
-- **Tổ chức:** Ngoại 1P -0.03 tỷ · 5P 0.89 tỷ · 20P 31.16 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -0.22 tỷ · 5P 0.7 tỷ · 20P 30.97 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

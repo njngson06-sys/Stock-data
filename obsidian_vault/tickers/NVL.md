@@ -9,13 +9,13 @@ close: 9.99
 pct_1d: -0.1
 pct_5d: 0.1
 pct_20d: -3.01
-avg_val_20d: 98.88
-vol_ratio: 0.04
+avg_val_20d: 99.18
+vol_ratio: 0.09
 rsi_14: 47.3
-mfi_14: 51.5
-cmf_20: 0.183
+mfi_14: 51.7
+cmf_20: 0.182
 adx_14: 20.0
-rs_20d: -0.8
+rs_20d: -1.04
 pe: 3.87
 pb: 0.37
 eps: 1940.4
@@ -23,14 +23,14 @@ roe: 10.32
 roa: 2.47
 market_cap: 24065.8
 dividend_yield: 0.0
-foreign_net_bn: 0.25
-foreign_net_5d_bn: -7.3
-foreign_net_20d_bn: 1.39
+foreign_net_bn: 0.66
+foreign_net_5d_bn: -6.89
+foreign_net_20d_bn: 1.8
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 53
 fundamental_score: 65.7
-inst_flow_score: 48.7
+inst_flow_score: 48.8
 composite_score: 56
 composite_badge: "Trung tính"
 patterns: ""
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, nvl]
 
 ## Nhận định tự động
 
-NVL (HOSE · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 53.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 47.3 (trung tính), ADX 20.0 (đi ngang), CMF +0.183. Định giá: P/E 3.9x, P/B 0.37x, ROE 10.3% (điểm CB 66). Tổ chức: Ngoại phiên +0.2 tỷ, 5P -7.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.70 | KC 10.30 | SL 9.42.
+NVL (HOSE · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 53.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 47.3 (trung tính), ADX 20.0 (đi ngang), CMF +0.182. Định giá: P/E 3.9x, P/B 0.37x, ROE 10.3% (điểm CB 66). Tổ chức: Ngoại phiên +0.7 tỷ, 5P -6.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.70 | KC 10.30 | SL 9.41.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 9.99 (-0.1% 1P · -3.01% 20P) | **GTGD TB 20P:** 98.88 tỷ
-- **Điểm số:** Composite **56** (Trung tính) — KT 53 · CB 65.7 · Tổ chức 48.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.7 · Kháng cự 20P 10.3 · Cắt lỗ 9.42 · Mục tiêu 10.85 (R:R 0.54)
+- **Giá đóng cửa:** 9.99 (-0.1% 1P · -3.01% 20P) | **GTGD TB 20P:** 99.18 tỷ
+- **Điểm số:** Composite **56** (Trung tính) — KT 53 · CB 65.7 · Tổ chức 48.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.7 · Kháng cự 20P 10.3 · Cắt lỗ 9.41 · Mục tiêu 10.87 (R:R 0.53)
 - **Cơ bản:** P/E 3.87 · P/B 0.37 · ROE 10.32% · EPS 1940.4 · Vốn hóa 24065.8 tỷ
-- **Tổ chức:** Ngoại 1P 0.25 tỷ · 5P -7.3 tỷ · 20P 1.39 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 0.66 tỷ · 5P -6.89 tỷ · 20P 1.8 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

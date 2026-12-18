@@ -5,33 +5,33 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Ngân hàng"
 company_name: "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam"
-close: 15.65
-pct_1d: -0.63
-pct_5d: -0.63
-pct_20d: 2.14
-avg_val_20d: 111.36
-vol_ratio: 0.02
-rsi_14: 61.5
-mfi_14: 49.2
-cmf_20: 0.656
+close: 15.75
+pct_1d: 0.0
+pct_5d: 0.0
+pct_20d: 2.79
+avg_val_20d: 112.4
+vol_ratio: 0.19
+rsi_14: 65.1
+mfi_14: 50.1
+cmf_20: 0.659
 adx_14: 24.3
-rs_20d: 4.35
-pe: 11.69
-pb: 1.56
+rs_20d: 4.77
+pe: 11.76
+pb: 1.57
 eps: 1673.4
 roe: 14.3
 roa: 1.52
-market_cap: 73242.0
+market_cap: 73710.0
 dividend_yield: 0.0
-foreign_net_bn: 1.78
-foreign_net_5d_bn: -153.68
-foreign_net_20d_bn: -340.84
+foreign_net_bn: 9.73
+foreign_net_5d_bn: -145.73
+foreign_net_20d_bn: -332.89
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 85
+quant_score: 88
 fundamental_score: 53.7
-inst_flow_score: 16.0
-composite_score: 62
+inst_flow_score: 17.8
+composite_score: 64
 composite_badge: "Tích cực"
 patterns: "Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, msb]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, msb]
 
 ## Nhận định tự động
 
-MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 62.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 61.5 (trung tính), ADX 24.3 (xu hướng yếu), CMF +0.656. Định giá: P/E 11.7x, P/B 1.56x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên +1.8 tỷ, 5P -153.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 15.85 | SL 15.03. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
+MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 64.0/100 | KT 88.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 65.1 (trung tính), ADX 24.3 (xu hướng yếu), CMF +0.659. Định giá: P/E 11.8x, P/B 1.57x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên +9.7 tỷ, 5P -145.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 15.85 | SL 15.13. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 15.65 (-0.63% 1P · 2.14% 20P) | **GTGD TB 20P:** 111.36 tỷ
-- **Điểm số:** Composite **62** (Tích cực) — KT 85 · CB 53.7 · Tổ chức 16.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 15.85 · Cắt lỗ 15.03 · Mục tiêu 16.59 (R:R 0.32)
-- **Cơ bản:** P/E 11.69 · P/B 1.56 · ROE 14.3% · EPS 1673.4 · Vốn hóa 73242.0 tỷ
-- **Tổ chức:** Ngoại 1P 1.78 tỷ · 5P -153.68 tỷ · 20P -340.84 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 15.75 (0.0% 1P · 2.79% 20P) | **GTGD TB 20P:** 112.4 tỷ
+- **Điểm số:** Composite **64** (Tích cực) — KT 88 · CB 53.7 · Tổ chức 17.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 15.85 · Cắt lỗ 15.13 · Mục tiêu 16.69 (R:R 1.5)
+- **Cơ bản:** P/E 11.76 · P/B 1.57 · ROE 14.3% · EPS 1673.4 · Vốn hóa 73710.0 tỷ
+- **Tổ chức:** Ngoại 1P 9.73 tỷ · 5P -145.73 tỷ · 20P -332.89 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh
 
 ## Tin tức gần đây

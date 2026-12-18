@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Bất động sản"
 company_name: "Tập đoàn VINGROUP - CTCP"
-close: 242.5
-pct_1d: -0.53
-pct_5d: -2.02
-pct_20d: 1.04
-avg_val_20d: 371.46
-vol_ratio: 0.0
-rsi_14: 52.8
-mfi_14: 65.1
-cmf_20: 0.185
-adx_14: 13.2
-rs_20d: 3.25
+close: 244.9
+pct_1d: 0.45
+pct_5d: -1.05
+pct_20d: 2.04
+avg_val_20d: 372.73
+vol_ratio: 0.07
+rsi_14: 55.9
+mfi_14: 65.3
+cmf_20: 0.188
+adx_14: 13.0
+rs_20d: 4.01
 pe: 44.0
 pb: 9.8
 eps: 5581.9
@@ -23,15 +23,15 @@ roe: 24.03
 roa: 3.41
 market_cap: 1892421.1
 dividend_yield: 0.0
-foreign_net_bn: -3.1
-foreign_net_5d_bn: -122.26
-foreign_net_20d_bn: -5364.04
+foreign_net_bn: -1.06
+foreign_net_5d_bn: -120.22
+foreign_net_20d_bn: -5362.0
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 83
+quant_score: 87
 fundamental_score: 43.3
-inst_flow_score: 29.1
-composite_score: 60
+inst_flow_score: 29.2
+composite_score: 62
 composite_badge: "Tích cực"
 patterns: ""
 tags: [chung-khoan, quantpulse, vic]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, vic]
 
 ## Nhận định tự động
 
-VIC (HOSE · Bất động sản) — Tích cực (Tổng hợp 60.0/100 | KT 83.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 52.8 (trung tính), ADX 13.2 (đi ngang), CMF +0.185. Định giá: P/E 44.0x, P/B 9.80x, ROE 24.0% (điểm CB 43). Tổ chức: Ngoại phiên -3.1 tỷ, 5P -122.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 225.00 | KC 253.80 | SL 229.96.
+VIC (HOSE · Bất động sản) — Tích cực (Tổng hợp 62.0/100 | KT 87.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 55.9 (trung tính), ADX 13.0 (đi ngang), CMF +0.188. Định giá: P/E 44.0x, P/B 9.80x, ROE 24.0% (điểm CB 43). Tổ chức: Ngoại phiên -1.1 tỷ, 5P -120.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 225.00 | KC 253.80 | SL 232.19.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 242.5 (-0.53% 1P · 1.04% 20P) | **GTGD TB 20P:** 371.46 tỷ
-- **Điểm số:** Composite **60** (Tích cực) — KT 83 · CB 43.3 · Tổ chức 29.1
-- **Kế hoạch ATR:** Hỗ trợ 20P 225.0 · Kháng cự 20P 253.8 · Cắt lỗ 229.96 · Mục tiêu 261.32 (R:R 0.9)
+- **Giá đóng cửa:** 244.9 (0.45% 1P · 2.04% 20P) | **GTGD TB 20P:** 372.73 tỷ
+- **Điểm số:** Composite **62** (Tích cực) — KT 87 · CB 43.3 · Tổ chức 29.2
+- **Kế hoạch ATR:** Hỗ trợ 20P 225.0 · Kháng cự 20P 253.8 · Cắt lỗ 232.19 · Mục tiêu 263.97 (R:R 0.7)
 - **Cơ bản:** P/E 44.0 · P/B 9.8 · ROE 24.03% · EPS 5581.9 · Vốn hóa 1892421.1 tỷ
-- **Tổ chức:** Ngoại 1P -3.1 tỷ · 5P -122.26 tỷ · 20P -5364.04 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -1.06 tỷ · 5P -120.22 tỷ · 20P -5362.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

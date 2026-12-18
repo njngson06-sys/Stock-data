@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HNX"
 sector: "Khác"
 company_name: "Công ty Cổ phần TASCO"
-close: 12.2
-pct_1d: 0.0
-pct_5d: 0.0
-pct_20d: -1.61
-avg_val_20d: 23.33
-vol_ratio: 0.0
-rsi_14: 46.1
+close: 12.1
+pct_1d: -0.82
+pct_5d: -0.82
+pct_20d: -2.42
+avg_val_20d: 23.35
+vol_ratio: 0.01
+rsi_14: 43.9
 mfi_14: 27.1
-cmf_20: 0.546
+cmf_20: 0.545
 adx_14: 13.3
-rs_20d: 0.59
+rs_20d: -0.45
 pe: 46.78
 pb: 1.18
 eps: 260.8
@@ -28,10 +28,10 @@ foreign_net_5d_bn: -2.84
 foreign_net_20d_bn: -5.79
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 42
+quant_score: 37
 fundamental_score: 20.9
 inst_flow_score: 47.1
-composite_score: 37
+composite_score: 34
 composite_badge: "Thận trọng"
 patterns: ""
 tags: [chung-khoan, quantpulse, hut]
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, hut]
 
 ## Nhận định tự động
 
-HUT (HNX · Khác) — Thận trọng (Tổng hợp 37.0/100 | KT 42.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 46.1 (trung tính), ADX 13.3 (đi ngang), CMF +0.546. Định giá: P/E 46.8x, P/B 1.18x, ROE 1.6% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -2.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.90 | KC 13.30 | SL 11.58.
+HUT (HNX · Khác) — Thận trọng (Tổng hợp 34.0/100 | KT 37.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 43.9 (trung tính), ADX 13.3 (đi ngang), CMF +0.545. Định giá: P/E 46.8x, P/B 1.18x, ROE 1.6% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -2.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.90 | KC 13.30 | SL 11.47.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 12.2 (0.0% 1P · -1.61% 20P) | **GTGD TB 20P:** 23.33 tỷ
-- **Điểm số:** Composite **37** (Thận trọng) — KT 42 · CB 20.9 · Tổ chức 47.1
-- **Kế hoạch ATR:** Hỗ trợ 20P 11.9 · Kháng cự 20P 13.3 · Cắt lỗ 11.58 · Mục tiêu 13.13 (R:R 1.78)
+- **Giá đóng cửa:** 12.1 (-0.82% 1P · -2.42% 20P) | **GTGD TB 20P:** 23.35 tỷ
+- **Điểm số:** Composite **34** (Thận trọng) — KT 37 · CB 20.9 · Tổ chức 47.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 11.9 · Kháng cự 20P 13.3 · Cắt lỗ 11.47 · Mục tiêu 13.05 (R:R 1.9)
 - **Cơ bản:** P/E 46.78 · P/B 1.18 · ROE 1.62% · EPS 260.8 · Vốn hóa 13033.1 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -2.84 tỷ · 20P -5.79 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

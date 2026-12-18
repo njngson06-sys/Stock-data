@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Công nghệ & VT"
 company_name: "Công ty Cổ phần FPT"
-close: 48.25
-pct_1d: 1.05
-pct_5d: 1.37
-pct_20d: 8.01
-avg_val_20d: 549.33
-vol_ratio: 0.02
-rsi_14: 50.9
-mfi_14: 56.9
-cmf_20: -0.094
+close: 47.85
+pct_1d: 0.21
+pct_5d: 0.53
+pct_20d: 7.11
+avg_val_20d: 551.08
+vol_ratio: 0.08
+rsi_14: 49.0
+mfi_14: 57.1
+cmf_20: -0.097
 adx_14: 24.0
-rs_20d: 10.22
+rs_20d: 9.09
 pe: 8.75
 pb: 2.1
 eps: 5455.5
@@ -23,15 +23,15 @@ roe: 24.29
 roa: 13.24
 market_cap: 90043.5
 dividend_yield: 3.78
-foreign_net_bn: 2.6
-foreign_net_5d_bn: 240.79
-foreign_net_20d_bn: 1112.08
+foreign_net_bn: 7.67
+foreign_net_5d_bn: 245.85
+foreign_net_20d_bn: 1117.14
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 47
+quant_score: 42
 fundamental_score: 92.5
-inst_flow_score: 64.0
-composite_score: 64
+inst_flow_score: 64.1
+composite_score: 62
 composite_badge: "Tích cực"
 patterns: ""
 tags: [chung-khoan, quantpulse, fpt]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, fpt]
 
 ## Nhận định tự động
 
-FPT (HOSE · Công nghệ & VT) — Tích cực (Tổng hợp 64.0/100 | KT 47.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 50.9 (trung tính), ADX 24.0 (xu hướng yếu), CMF -0.094. Định giá: P/E 8.8x, P/B 2.10x, ROE 24.3% (điểm CB 92). Tổ chức: Ngoại phiên +2.6 tỷ, 5P +240.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.06 | KC 49.30 | SL 45.17.
+FPT (HOSE · Công nghệ & VT) — Tích cực (Tổng hợp 62.0/100 | KT 42.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.0 (trung tính), ADX 24.0 (xu hướng yếu), CMF -0.097. Định giá: P/E 8.8x, P/B 2.10x, ROE 24.3% (điểm CB 92). Tổ chức: Ngoại phiên +7.7 tỷ, 5P +245.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.06 | KC 49.30 | SL 44.77.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 48.25 (1.05% 1P · 8.01% 20P) | **GTGD TB 20P:** 549.33 tỷ
-- **Điểm số:** Composite **64** (Tích cực) — KT 47 · CB 92.5 · Tổ chức 64.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 43.06 · Kháng cự 20P 49.3 · Cắt lỗ 45.17 · Mục tiêu 52.87 (R:R 0.34)
+- **Giá đóng cửa:** 47.85 (0.21% 1P · 7.11% 20P) | **GTGD TB 20P:** 551.08 tỷ
+- **Điểm số:** Composite **62** (Tích cực) — KT 42 · CB 92.5 · Tổ chức 64.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 43.06 · Kháng cự 20P 49.3 · Cắt lỗ 44.77 · Mục tiêu 52.47 (R:R 0.47)
 - **Cơ bản:** P/E 8.75 · P/B 2.1 · ROE 24.29% · EPS 5455.5 · Vốn hóa 90043.5 tỷ
-- **Tổ chức:** Ngoại 1P 2.6 tỷ · 5P 240.79 tỷ · 20P 1112.08 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 7.67 tỷ · 5P 245.85 tỷ · 20P 1117.14 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Tin tức gần đây

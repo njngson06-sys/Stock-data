@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Tổng công ty Máy Động lực và Máy Nông nghiệp Việt Nam – CTCP"
-close: 31.1
-pct_1d: 0.0
-pct_5d: 1.3
-pct_20d: 3.32
-avg_val_20d: 7.28
-vol_ratio: 0.0
-rsi_14: 48.0
-mfi_14: 46.3
-cmf_20: 0.246
-adx_14: 17.6
-rs_20d: 5.53
+close: 31.2
+pct_1d: 0.32
+pct_5d: 1.63
+pct_20d: 3.65
+avg_val_20d: 7.29
+vol_ratio: 0.03
+rsi_14: 49.9
+mfi_14: 46.4
+cmf_20: 0.245
+adx_14: 17.8
+rs_20d: 5.63
 pe: 5.28
 pb: 1.61
 eps: 5888.6
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, vea]
 
 ## Nhận định tự động
 
-VEA (UPCOM · Khác) — Tích cực (Tổng hợp 73.0/100 | KT 68.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 48.0 (trung tính), ADX 17.6 (đi ngang), CMF +0.246. Định giá: P/E 5.3x, P/B 1.61x, ROE 28.6% (điểm CB 96). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 29.90 | KC 31.70 | SL 30.26.
+VEA (UPCOM · Khác) — Tích cực (Tổng hợp 73.0/100 | KT 68.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 49.9 (trung tính), ADX 17.8 (đi ngang), CMF +0.245. Định giá: P/E 5.3x, P/B 1.61x, ROE 28.6% (điểm CB 96). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 29.90 | KC 31.70 | SL 30.33.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 31.1 (0.0% 1P · 3.32% 20P) | **GTGD TB 20P:** 7.28 tỷ
+- **Giá đóng cửa:** 31.2 (0.32% 1P · 3.65% 20P) | **GTGD TB 20P:** 7.29 tỷ
 - **Điểm số:** Composite **73** (Tích cực) — KT 68 · CB 95.5 · Tổ chức 49.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 29.9 · Kháng cự 20P 31.7 · Cắt lỗ 30.26 · Mục tiêu 32.36 (R:R 0.72)
+- **Kế hoạch ATR:** Hỗ trợ 20P 29.9 · Kháng cự 20P 31.7 · Cắt lỗ 30.33 · Mục tiêu 32.5 (R:R 0.58)
 - **Cơ bản:** P/E 5.28 · P/B 1.61 · ROE 28.56% · EPS 5888.6 · Vốn hóa 41291.1 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P -0.44 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

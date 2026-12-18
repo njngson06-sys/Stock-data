@@ -15,7 +15,7 @@ rsi_14: 85.2
 mfi_14: 21.0
 cmf_20: 0.369
 adx_14: 88.6
-rs_20d: 1.14
+rs_20d: 0.91
 pe: null
 pb: 3.05
 eps: null
@@ -28,10 +28,10 @@ foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: 0.05
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 44
+quant_score: 43
 fundamental_score: 85.0
 inst_flow_score: 50.1
-composite_score: 58
+composite_score: 57
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, hgi]
@@ -43,12 +43,12 @@ tags: [chung-khoan, quantpulse, hgi]
 
 ## Nhận định tự động
 
-HGI (UPCOM · Khác) — Trung tính (Tổng hợp 58.0/100 | KT 44.0). RSI 85.2 (quá mua), ADX 88.6 (xu hướng giảm), CMF +0.369. Định giá: P/B 3.05x, ROE 44.3% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 64.00 | KC 66.00 | SL 51.32.
+HGI (UPCOM · Khác) — Trung tính (Tổng hợp 57.0/100 | KT 43.0). RSI 85.2 (quá mua), ADX 88.6 (xu hướng giảm), CMF +0.369. Định giá: P/B 3.05x, ROE 44.3% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 64.00 | KC 66.00 | SL 51.32.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 65.0 (-0.76% 1P · -1.07% 20P) | **GTGD TB 20P:** 2.37 tỷ
-- **Điểm số:** Composite **58** (Trung tính) — KT 44 · CB 85.0 · Tổ chức 50.1
+- **Điểm số:** Composite **57** (Trung tính) — KT 43 · CB 85.0 · Tổ chức 50.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 64.0 · Kháng cự 20P 66.0 · Cắt lỗ 51.32 · Mục tiêu 85.53 (R:R 0.07)
 - **Cơ bản:** P/E None · P/B 3.05 · ROE 44.33% · EPS None · Vốn hóa 12168.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.05 tỷ | Tự doanh 5P 0.0 tỷ

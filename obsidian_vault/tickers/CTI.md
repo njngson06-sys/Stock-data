@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Đầu tư Phát triển Cường Thuận IDICO"
-close: 17.35
-pct_1d: 0.0
-pct_5d: 0.58
-pct_20d: -5.71
-avg_val_20d: 5.34
-vol_ratio: 0.01
-rsi_14: 44.7
-mfi_14: 44.1
-cmf_20: 0.312
+close: 17.3
+pct_1d: -0.29
+pct_5d: 0.29
+pct_20d: -5.98
+avg_val_20d: 5.35
+vol_ratio: 0.08
+rsi_14: 43.7
+mfi_14: 44.4
+cmf_20: 0.311
 adx_14: 18.5
-rs_20d: -3.5
+rs_20d: -4.01
 pe: 7.14
 pb: 0.69
 eps: 2431.3
@@ -23,14 +23,14 @@ roe: 8.76
 roa: 3.52
 market_cap: 1202.4
 dividend_yield: 5.24
-foreign_net_bn: 0.0
-foreign_net_5d_bn: 0.48
-foreign_net_20d_bn: 0.29
+foreign_net_bn: 0.03
+foreign_net_5d_bn: 0.51
+foreign_net_20d_bn: 0.32
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 56
 fundamental_score: 67.2
-inst_flow_score: 51.8
+inst_flow_score: 51.9
 composite_score: 59
 composite_badge: "Trung tính"
 patterns: ""
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, cti]
 
 ## Nhận định tự động
 
-CTI (HOSE · Khác) — Trung tính (Tổng hợp 59.0/100 | KT 56.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 44.7 (trung tính), ADX 18.5 (đi ngang), CMF +0.312. Định giá: P/E 7.1x, P/B 0.69x, ROE 8.8% (điểm CB 67). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.05 | KC 18.75 | SL 16.58.
+CTI (HOSE · Khác) — Trung tính (Tổng hợp 59.0/100 | KT 56.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 43.7 (trung tính), ADX 18.5 (đi ngang), CMF +0.311. Định giá: P/E 7.1x, P/B 0.69x, ROE 8.8% (điểm CB 67). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.05 | KC 18.75 | SL 16.51.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 17.35 (0.0% 1P · -5.71% 20P) | **GTGD TB 20P:** 5.34 tỷ
-- **Điểm số:** Composite **59** (Trung tính) — KT 56 · CB 67.2 · Tổ chức 51.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.05 · Kháng cự 20P 18.75 · Cắt lỗ 16.58 · Mục tiêu 18.51 (R:R 1.81)
+- **Giá đóng cửa:** 17.3 (-0.29% 1P · -5.98% 20P) | **GTGD TB 20P:** 5.35 tỷ
+- **Điểm số:** Composite **59** (Trung tính) — KT 56 · CB 67.2 · Tổ chức 51.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.05 · Kháng cự 20P 18.75 · Cắt lỗ 16.51 · Mục tiêu 18.48 (R:R 1.84)
 - **Cơ bản:** P/E 7.14 · P/B 0.69 · ROE 8.76% · EPS 2431.3 · Vốn hóa 1202.4 tỷ
-- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.48 tỷ · 20P 0.29 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 0.03 tỷ · 5P 0.51 tỷ · 20P 0.32 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

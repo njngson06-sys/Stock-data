@@ -9,13 +9,13 @@ close: 10.8
 pct_1d: 0.93
 pct_5d: 2.86
 pct_20d: -1.82
-avg_val_20d: 3.38
-vol_ratio: 0.03
+avg_val_20d: 3.4
+vol_ratio: 0.16
 rsi_14: 49.2
-mfi_14: 58.3
-cmf_20: 0.123
+mfi_14: 58.2
+cmf_20: 0.131
 adx_14: 23.9
-rs_20d: 0.39
+rs_20d: 0.15
 pe: 4.6
 pb: 0.66
 eps: 2319.7
@@ -43,11 +43,11 @@ tags: [chung-khoan, quantpulse, vgt]
 
 ## Nhận định tự động
 
-VGT (UPCOM · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 57.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.2 (trung tính), ADX 23.9 (xu hướng yếu), CMF +0.123. Định giá: P/E 4.6x, P/B 0.66x, ROE 11.2% (điểm CB 79). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -9.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.10 | KC 11.20 | SL 10.19. Mẫu hình: Nén BB, Ngoại xả mạnh.
+VGT (UPCOM · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 57.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.2 (trung tính), ADX 23.9 (xu hướng yếu), CMF +0.131. Định giá: P/E 4.6x, P/B 0.66x, ROE 11.2% (điểm CB 79). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -9.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.10 | KC 11.20 | SL 10.19. Mẫu hình: Nén BB, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.8 (0.93% 1P · -1.82% 20P) | **GTGD TB 20P:** 3.38 tỷ
+- **Giá đóng cửa:** 10.8 (0.93% 1P · -1.82% 20P) | **GTGD TB 20P:** 3.4 tỷ
 - **Điểm số:** Composite **56** (Trung tính) — KT 57 · CB 79.1 · Tổ chức 16.4
 - **Kế hoạch ATR:** Hỗ trợ 20P 10.1 · Kháng cự 20P 11.2 · Cắt lỗ 10.19 · Mục tiêu 11.72 (R:R 0.66)
 - **Cơ bản:** P/E 4.6 · P/B 0.66 · ROE 11.16% · EPS 2319.7 · Vốn hóa 5337.5 tỷ

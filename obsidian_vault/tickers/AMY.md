@@ -5,15 +5,15 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty cổ phần Công nghiệp Á Mỹ"
-close: 46.5
-pct_1d: 0.0
-pct_5d: 2.88
+close: 46.65
+pct_1d: 0.32
+pct_5d: 3.21
 pct_20d: null
-avg_val_20d: 2.63
-vol_ratio: 0.04
-rsi_14: 30.2
-mfi_14: 44.7
-cmf_20: 0.557
+avg_val_20d: 2.65
+vol_ratio: 0.18
+rsi_14: 31.7
+mfi_14: 45.6
+cmf_20: 0.562
 adx_14: null
 rs_20d: null
 pe: null
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, amy]
 
 ## Nhận định tự động
 
-AMY (HOSE · Khác) — Tích cực (Tổng hợp 63.0/100 | KT 60.0). RSI 30.2 (trung tính), CMF +0.557. Định giá: P/B 3.93x, ROE 36.6% (điểm CB 78). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.17 | KC 47.01 | SL 41.80. Mẫu hình: Gần đỉnh 52T.
+AMY (HOSE · Khác) — Tích cực (Tổng hợp 63.0/100 | KT 60.0). RSI 31.7 (trung tính), CMF +0.562. Định giá: P/B 3.93x, ROE 36.6% (điểm CB 78). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.17 | KC 47.01 | SL 41.93. Mẫu hình: Gần đỉnh 52T.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 46.5 (0.0% 1P · None% 20P) | **GTGD TB 20P:** 2.63 tỷ
+- **Giá đóng cửa:** 46.65 (0.32% 1P · None% 20P) | **GTGD TB 20P:** 2.65 tỷ
 - **Điểm số:** Composite **63** (Tích cực) — KT 60 · CB 77.5 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 40.17 · Kháng cự 20P 47.01 · Cắt lỗ 41.8 · Mục tiêu 53.54 (R:R 0.11)
+- **Kế hoạch ATR:** Hỗ trợ 20P 40.17 · Kháng cự 20P 47.01 · Cắt lỗ 41.93 · Mục tiêu 53.72 (R:R 1.5)
 - **Cơ bản:** P/E None · P/B 3.93 · ROE 36.56% · EPS None · Vốn hóa 7465.9 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.01 tỷ · 20P 0.05 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Gần đỉnh 52T

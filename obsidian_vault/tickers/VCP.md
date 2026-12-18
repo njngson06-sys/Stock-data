@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần Đầu tư Xây dựng và Phát triển Năng lượng Vinaconex"
-close: 34.2
-pct_1d: -1.72
-pct_5d: 3.32
-pct_20d: -2.56
-avg_val_20d: 10.23
-vol_ratio: 0.0
-rsi_14: 54.2
-mfi_14: 74.5
-cmf_20: -0.161
-adx_14: 29.5
-rs_20d: -0.36
+close: 35.5
+pct_1d: 2.01
+pct_5d: 7.25
+pct_20d: 1.14
+avg_val_20d: 10.31
+vol_ratio: 0.14
+rsi_14: 58.0
+mfi_14: 74.9
+cmf_20: -0.157
+adx_14: 29.7
+rs_20d: 3.11
 pe: 4.16
 pb: 1.13
 eps: 8363.9
@@ -28,11 +28,11 @@ foreign_net_5d_bn: 0.3
 foreign_net_20d_bn: 0.31
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 70
+quant_score: 75
 fundamental_score: 94.0
 inst_flow_score: 50.6
-composite_score: 73
-composite_badge: "Tích cực"
+composite_score: 76
+composite_badge: "Tích cực mạnh"
 patterns: ""
 tags: [chung-khoan, quantpulse, vcp]
 ---
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, vcp]
 
 ## Nhận định tự động
 
-VCP (UPCOM · Khác) — Tích cực (Tổng hợp 73.0/100 | KT 70.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 54.2 (trung tính), ADX 29.5 (xu hướng tăng), CMF -0.161. Định giá: P/E 4.2x, P/B 1.13x, ROE 25.3% (điểm CB 94). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.60 | KC 42.00 | SL 29.03.
+VCP (UPCOM · Khác) — Tích cực mạnh (Tổng hợp 76.0/100 | KT 75.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 58.0 (trung tính), ADX 29.7 (xu hướng tăng), CMF -0.157. Định giá: P/E 4.2x, P/B 1.13x, ROE 25.3% (điểm CB 94). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.60 | KC 42.00 | SL 30.13.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 34.2 (-1.72% 1P · -2.56% 20P) | **GTGD TB 20P:** 10.23 tỷ
-- **Điểm số:** Composite **73** (Tích cực) — KT 70 · CB 94.0 · Tổ chức 50.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 26.6 · Kháng cự 20P 42.0 · Cắt lỗ 29.03 · Mục tiêu 41.96 (R:R 1.51)
+- **Giá đóng cửa:** 35.5 (2.01% 1P · 1.14% 20P) | **GTGD TB 20P:** 10.31 tỷ
+- **Điểm số:** Composite **76** (Tích cực mạnh) — KT 75 · CB 94.0 · Tổ chức 50.6
+- **Kế hoạch ATR:** Hỗ trợ 20P 26.6 · Kháng cự 20P 42.0 · Cắt lỗ 30.13 · Mục tiêu 43.56 (R:R 1.21)
 - **Cơ bản:** P/E 4.16 · P/B 1.13 · ROE 25.3% · EPS 8363.9 · Vốn hóa 2914.0 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.3 tỷ · 20P 0.31 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

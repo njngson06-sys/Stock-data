@@ -9,13 +9,13 @@ close: 61.2
 pct_1d: 9.87
 pct_5d: 36.61
 pct_20d: -11.18
-avg_val_20d: 3.14
-vol_ratio: 0.68
+avg_val_20d: 3.17
+vol_ratio: 0.84
 rsi_14: 52.3
-mfi_14: 53.8
-cmf_20: 0.066
+mfi_14: 54.8
+cmf_20: 0.073
 adx_14: 32.5
-rs_20d: -8.97
+rs_20d: -9.2
 pe: 160.75
 pb: 4.23
 eps: 346.5
@@ -43,11 +43,11 @@ tags: [chung-khoan, quantpulse, thd]
 
 ## Nhận định tự động
 
-THD (HNX · Khác) — Thận trọng (Tổng hợp 40.0/100 | KT 54.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 52.3 (trung tính), ADX 32.5 (xu hướng tăng), CMF +0.066. Định giá: P/E 160.8x, P/B 4.23x, ROE 2.9% (điểm CB 10). Tổ chức: Ngoại phiên -0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.00 | KC 68.90 | SL 50.55.
+THD (HNX · Khác) — Thận trọng (Tổng hợp 40.0/100 | KT 54.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 52.3 (trung tính), ADX 32.5 (xu hướng tăng), CMF +0.073. Định giá: P/E 160.8x, P/B 4.23x, ROE 2.9% (điểm CB 10). Tổ chức: Ngoại phiên -0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.00 | KC 68.90 | SL 50.55.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 61.2 (9.87% 1P · -11.18% 20P) | **GTGD TB 20P:** 3.14 tỷ
+- **Giá đóng cửa:** 61.2 (9.87% 1P · -11.18% 20P) | **GTGD TB 20P:** 3.17 tỷ
 - **Điểm số:** Composite **40** (Thận trọng) — KT 54 · CB 10.4 · Tổ chức 48.2
 - **Kế hoạch ATR:** Hỗ trợ 20P 40.0 · Kháng cự 20P 68.9 · Cắt lỗ 50.55 · Mục tiêu 77.18 (R:R 0.72)
 - **Cơ bản:** P/E 160.75 · P/B 4.23 · ROE 2.85% · EPS 346.5 · Vốn hóa 21444.5 tỷ
