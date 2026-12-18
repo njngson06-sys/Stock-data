@@ -127,6 +127,20 @@ jobs:
           fi
 
       - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
+        run: |
+          python - <<'PYEOF'
+          import os, re, requests
+          t = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+          c = os.environ.get("TELEGRAM_CHAT_ID", "")
+          print("TOKEN len:", len(t), "| has_bot_prefix:", t.startswith("bot"), "| has_quote:", ('"' in t or "'" in t), "| has_space:", t != t.strip())
+          print("CHAT_ID len:", len(c), "| digits_only:", bool(re.fullmatch(r"-?\d+", c)), "| starts_minus:", c.startswith("-"), "| has_quote:", ('"' in c or "'" in c), "| has_space:", c != c.strip())
+          try:
+              r = requests.get(f"https://api.telegram.org/bot{t.strip()}/getMe", timeout=10).json()
+              print("BOT username:", r.get("result", {}).get("username") if r.get("ok") else r.get("description"))
+          except Exception as e:
+              print("getMe err:", e)
+          PYEOF
+          python notify.py
         run: python notify.py
         if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
         env:
