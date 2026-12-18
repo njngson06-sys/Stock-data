@@ -1,21 +1,21 @@
 ---
 ticker: "VOS"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Vận tải biển Việt Nam"
-close: 10.05
-pct_1d: 0.0
-pct_5d: -0.99
-pct_20d: -2.9
-avg_val_20d: 3.45
-vol_ratio: 1.04
-rsi_14: 40.9
-mfi_14: 29.3
-cmf_20: -0.202
-adx_14: 19.6
-rs_20d: 0.29
+close: 10.1
+pct_1d: 0.5
+pct_5d: 1.0
+pct_20d: -1.94
+avg_val_20d: 3.27
+vol_ratio: 0.03
+rsi_14: 42.7
+mfi_14: 27.1
+cmf_20: -0.185
+adx_14: 19.4
+rs_20d: 0.26
 pe: 4.15
 pb: 0.72
 eps: 2422.6
@@ -23,15 +23,15 @@ roe: 16.59
 roa: 8.61
 market_cap: 1407.0
 dividend_yield: 15.63
-foreign_net_bn: 0.57
-foreign_net_5d_bn: -0.1
-foreign_net_20d_bn: 0.72
+foreign_net_bn: 0.0
+foreign_net_5d_bn: -0.17
+foreign_net_20d_bn: 0.37
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 27
+quant_score: 32
 fundamental_score: 92.5
-inst_flow_score: 50.1
-composite_score: 51
+inst_flow_score: 49.4
+composite_score: 54
 composite_badge: "Trung tính"
 patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, vos]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, vos]
 
 # VOS — Công ty Cổ phần Vận tải biển Việt Nam
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-VOS (HOSE · Khác) — Trung tính (Tổng hợp 51.0/100 | KT 27.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.9 (trung tính), ADX 19.6 (đi ngang), CMF -0.202. Định giá: P/E 4.1x, P/B 0.72x, ROE 16.6% (điểm CB 92). Tổ chức: Ngoại phiên +0.6 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.90 | KC 10.50 | SL 9.57. Mẫu hình: Nén BB.
+VOS (HOSE · Khác) — Trung tính (Tổng hợp 54.0/100 | KT 32.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.7 (trung tính), ADX 19.4 (đi ngang), CMF -0.185. Định giá: P/E 4.1x, P/B 0.72x, ROE 16.6% (điểm CB 92). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.90 | KC 10.50 | SL 9.65. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.05 (0.0% 1P · -2.9% 20P) | **GTGD TB 20P:** 3.45 tỷ
-- **Điểm số:** Composite **51** (Trung tính) — KT 27 · CB 92.5 · Tổ chức 50.1
-- **Kế hoạch ATR:** Hỗ trợ 20P 9.9 · Kháng cự 20P 10.5 · Cắt lỗ 9.57 · Mục tiêu 10.77 (R:R 0.94)
+- **Giá đóng cửa:** 10.1 (0.5% 1P · -1.94% 20P) | **GTGD TB 20P:** 3.27 tỷ
+- **Điểm số:** Composite **54** (Trung tính) — KT 32 · CB 92.5 · Tổ chức 49.4
+- **Kế hoạch ATR:** Hỗ trợ 20P 9.9 · Kháng cự 20P 10.5 · Cắt lỗ 9.65 · Mục tiêu 10.78 (R:R 0.89)
 - **Cơ bản:** P/E 4.15 · P/B 0.72 · ROE 16.59% · EPS 2422.6 · Vốn hóa 1407.0 tỷ
-- **Tổ chức:** Ngoại 1P 0.57 tỷ · 5P -0.1 tỷ · 20P 0.72 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.17 tỷ · 20P 0.37 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 
 ## Ghi chú cá nhân

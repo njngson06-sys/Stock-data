@@ -1,37 +1,37 @@
 ---
 ticker: "KSF"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HNX"
 sector: "Khác"
 company_name: "Công ty cổ phần Tập đoàn Sunshine"
-close: 67.7
-pct_1d: 0.89
-pct_5d: -8.88
-pct_20d: -0.29
-avg_val_20d: 4.81
-vol_ratio: 1.29
-rsi_14: 48.0
-mfi_14: 41.6
-cmf_20: -0.404
-adx_14: 34.3
-rs_20d: 2.9
-pe: 5.13
-pb: 2.82
+close: 68.5
+pct_1d: 1.18
+pct_5d: -3.52
+pct_20d: 1.48
+avg_val_20d: 4.56
+vol_ratio: 0.05
+rsi_14: 50.4
+mfi_14: 38.6
+cmf_20: -0.407
+adx_14: 32.9
+rs_20d: 3.69
+pe: 5.18
+pb: 2.85
 eps: 13081.9
 roe: 58.59
 roa: 10.38
-market_cap: 60375.7
+market_cap: 60915.6
 dividend_yield: 0.0
-foreign_net_bn: 0.87
-foreign_net_5d_bn: 0.75
-foreign_net_20d_bn: 1.1
+foreign_net_bn: 0.0
+foreign_net_5d_bn: 1.15
+foreign_net_20d_bn: 1.12
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 41
+quant_score: 45
 fundamental_score: 82.1
-inst_flow_score: 53.5
-composite_score: 56
+inst_flow_score: 55.3
+composite_score: 58
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, ksf]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, ksf]
 
 # KSF — Công ty cổ phần Tập đoàn Sunshine
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HNX** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HNX** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-KSF (HNX · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 41.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 48.0 (trung tính), ADX 34.3 (xu hướng tăng), CMF -0.404. Định giá: P/E 5.1x, P/B 2.82x, ROE 58.6% (điểm CB 82). Tổ chức: Ngoại phiên +0.9 tỷ, 5P +0.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 61.20 | KC 77.10 | SL 62.44.
+KSF (HNX · Khác) — Trung tính (Tổng hợp 58.0/100 | KT 45.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 50.4 (trung tính), ADX 32.9 (xu hướng tăng), CMF -0.407. Định giá: P/E 5.2x, P/B 2.85x, ROE 58.6% (điểm CB 82). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +1.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 61.20 | KC 77.10 | SL 63.50.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 67.7 (0.89% 1P · -0.29% 20P) | **GTGD TB 20P:** 4.81 tỷ
-- **Điểm số:** Composite **56** (Trung tính) — KT 41 · CB 82.1 · Tổ chức 53.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 61.2 · Kháng cự 20P 77.1 · Cắt lỗ 62.44 · Mục tiêu 75.59 (R:R 1.79)
-- **Cơ bản:** P/E 5.13 · P/B 2.82 · ROE 58.59% · EPS 13081.9 · Vốn hóa 60375.7 tỷ
-- **Tổ chức:** Ngoại 1P 0.87 tỷ · 5P 0.75 tỷ · 20P 1.1 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 68.5 (1.18% 1P · 1.48% 20P) | **GTGD TB 20P:** 4.56 tỷ
+- **Điểm số:** Composite **58** (Trung tính) — KT 45 · CB 82.1 · Tổ chức 55.3
+- **Kế hoạch ATR:** Hỗ trợ 20P 61.2 · Kháng cự 20P 77.1 · Cắt lỗ 63.5 · Mục tiêu 76.0 (R:R 1.72)
+- **Cơ bản:** P/E 5.18 · P/B 2.85 · ROE 58.59% · EPS 13081.9 · Vốn hóa 60915.6 tỷ
+- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 1.15 tỷ · 20P 1.12 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

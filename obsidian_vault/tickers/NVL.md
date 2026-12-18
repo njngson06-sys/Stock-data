@@ -1,37 +1,37 @@
 ---
 ticker: "NVL"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty cổ phần Tập đoàn Đầu tư Địa ốc No Va"
-close: 10.0
-pct_1d: 0.7
-pct_5d: -0.5
-pct_20d: -3.38
-avg_val_20d: 104.76
-vol_ratio: 0.89
-rsi_14: 47.5
-mfi_14: 55.3
-cmf_20: 0.174
-adx_14: 20.7
-rs_20d: -0.19
-pe: 3.85
+close: 9.99
+pct_1d: -0.1
+pct_5d: 0.1
+pct_20d: -3.01
+avg_val_20d: 98.88
+vol_ratio: 0.04
+rsi_14: 47.3
+mfi_14: 51.5
+cmf_20: 0.183
+adx_14: 20.0
+rs_20d: -0.8
+pe: 3.87
 pb: 0.37
 eps: 1940.4
 roe: 10.32
 roa: 2.47
-market_cap: 23897.4
+market_cap: 24065.8
 dividend_yield: 0.0
-foreign_net_bn: 2.16
-foreign_net_5d_bn: -4.03
-foreign_net_20d_bn: -2.65
+foreign_net_bn: 0.25
+foreign_net_5d_bn: -7.3
+foreign_net_20d_bn: 1.39
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 56
+quant_score: 53
 fundamental_score: 65.7
-inst_flow_score: 49.2
-composite_score: 58
+inst_flow_score: 48.7
+composite_score: 56
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, nvl]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, nvl]
 
 # NVL — Công ty cổ phần Tập đoàn Đầu tư Địa ốc No Va
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-NVL (HOSE · Khác) — Trung tính (Tổng hợp 58.0/100 | KT 56.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 47.5 (trung tính), ADX 20.7 (xu hướng yếu), CMF +0.174. Định giá: P/E 3.8x, P/B 0.37x, ROE 10.3% (điểm CB 66). Tổ chức: Ngoại phiên +2.2 tỷ, 5P -4.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.70 | KC 10.40 | SL 9.38.
+NVL (HOSE · Khác) — Trung tính (Tổng hợp 56.0/100 | KT 53.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 47.3 (trung tính), ADX 20.0 (đi ngang), CMF +0.183. Định giá: P/E 3.9x, P/B 0.37x, ROE 10.3% (điểm CB 66). Tổ chức: Ngoại phiên +0.2 tỷ, 5P -7.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.70 | KC 10.30 | SL 9.42.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.0 (0.7% 1P · -3.38% 20P) | **GTGD TB 20P:** 104.76 tỷ
-- **Điểm số:** Composite **58** (Trung tính) — KT 56 · CB 65.7 · Tổ chức 49.2
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.7 · Kháng cự 20P 10.4 · Cắt lỗ 9.38 · Mục tiêu 10.92 (R:R 0.65)
-- **Cơ bản:** P/E 3.85 · P/B 0.37 · ROE 10.32% · EPS 1940.4 · Vốn hóa 23897.4 tỷ
-- **Tổ chức:** Ngoại 1P 2.16 tỷ · 5P -4.03 tỷ · 20P -2.65 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 9.99 (-0.1% 1P · -3.01% 20P) | **GTGD TB 20P:** 98.88 tỷ
+- **Điểm số:** Composite **56** (Trung tính) — KT 53 · CB 65.7 · Tổ chức 48.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.7 · Kháng cự 20P 10.3 · Cắt lỗ 9.42 · Mục tiêu 10.85 (R:R 0.54)
+- **Cơ bản:** P/E 3.87 · P/B 0.37 · ROE 10.32% · EPS 1940.4 · Vốn hóa 24065.8 tỷ
+- **Tổ chức:** Ngoại 1P 0.25 tỷ · 5P -7.3 tỷ · 20P 1.39 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

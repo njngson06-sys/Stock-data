@@ -1,57 +1,57 @@
 ---
 ticker: "SAB"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
-company_name: ""
-close: 43.45
-pct_1d: -0.11
-pct_5d: -1.03
-pct_20d: 1.05
-avg_val_20d: 25.61
-vol_ratio: 0.47
-rsi_14: 48.7
-mfi_14: 51.6
-cmf_20: -0.144
-adx_14: 13.6
-rs_20d: 4.24
-pe: 12.01
-pb: 2.69
+company_name: "Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn"
+close: 43.5
+pct_1d: 0.12
+pct_5d: -0.91
+pct_20d: 1.75
+avg_val_20d: 25.04
+vol_ratio: 0.01
+rsi_14: 49.4
+mfi_14: 41.5
+cmf_20: -0.124
+adx_14: 12.8
+rs_20d: 3.96
+pe: 11.99
+pb: 2.68
 eps: 3622.6
 roe: 20.05
 roa: 14.85
-market_cap: 55791.5
-dividend_yield: 11.49
-foreign_net_bn: -1.96
-foreign_net_5d_bn: -17.82
-foreign_net_20d_bn: 50.37
+market_cap: 55727.3
+dividend_yield: 11.51
+foreign_net_bn: -0.12
+foreign_net_5d_bn: -18.87
+foreign_net_20d_bn: 52.53
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 45
+quant_score: 46
 fundamental_score: 83.6
-inst_flow_score: 43.4
-composite_score: 56
+inst_flow_score: 42.7
+composite_score: 57
 composite_badge: "Trung tính"
 patterns: "Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, sab]
 ---
 
-# SAB — Thực phẩm & Nông nghiệp
+# SAB — Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Sài Gòn
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 
 ## Nhận định tự động
 
-SAB (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 56.0/100 | KT 45.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 48.7 (trung tính), ADX 13.6 (đi ngang), CMF -0.144. Định giá: P/E 12.0x, P/B 2.69x, ROE 20.1% (điểm CB 84). Tổ chức: Ngoại phiên -2.0 tỷ, 5P -17.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 42.25 | KC 45.10 | SL 42.13. Mẫu hình: Ngoại xả mạnh.
+SAB (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 57.0/100 | KT 46.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 49.4 (trung tính), ADX 12.8 (đi ngang), CMF -0.124. Định giá: P/E 12.0x, P/B 2.68x, ROE 20.1% (điểm CB 84). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -18.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 42.25 | KC 45.10 | SL 42.27. Mẫu hình: Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 43.45 (-0.11% 1P · 1.05% 20P) | **GTGD TB 20P:** 25.61 tỷ
-- **Điểm số:** Composite **56** (Trung tính) — KT 45 · CB 83.6 · Tổ chức 43.4
-- **Kế hoạch ATR:** Hỗ trợ 20P 42.25 · Kháng cự 20P 45.1 · Cắt lỗ 42.13 · Mục tiêu 45.43 (R:R 1.25)
-- **Cơ bản:** P/E 12.01 · P/B 2.69 · ROE 20.05% · EPS 3622.6 · Vốn hóa 55791.5 tỷ
-- **Tổ chức:** Ngoại 1P -1.96 tỷ · 5P -17.82 tỷ · 20P 50.37 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 43.5 (0.12% 1P · 1.75% 20P) | **GTGD TB 20P:** 25.04 tỷ
+- **Điểm số:** Composite **57** (Trung tính) — KT 46 · CB 83.6 · Tổ chức 42.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 42.25 · Kháng cự 20P 45.1 · Cắt lỗ 42.27 · Mục tiêu 45.35 (R:R 1.3)
+- **Cơ bản:** P/E 11.99 · P/B 2.68 · ROE 20.05% · EPS 3622.6 · Vốn hóa 55727.3 tỷ
+- **Tổ chức:** Ngoại 1P -0.12 tỷ · 5P -18.87 tỷ · 20P 52.53 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Ngoại xả mạnh
 
 ## Ghi chú cá nhân

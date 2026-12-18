@@ -1,21 +1,21 @@
 ---
 ticker: "SZC"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: ""
+company_name: "Công ty cổ phần Sonadezi Châu Đức"
 close: 19.15
 pct_1d: 0.0
-pct_5d: -1.54
+pct_5d: 1.86
 pct_20d: 0.26
-avg_val_20d: 11.02
-vol_ratio: 0.55
+avg_val_20d: 10.53
+vol_ratio: 0.0
 rsi_14: 53.4
-mfi_14: 64.7
-cmf_20: -0.08
-adx_14: 13.2
-rs_20d: 3.45
+mfi_14: 62.4
+cmf_20: -0.038
+adx_14: 12.4
+rs_20d: 2.47
 pe: 21.49
 pb: 1.13
 eps: 891.2
@@ -23,35 +23,35 @@ roe: 5.07
 roa: 1.92
 market_cap: 3446.7
 dividend_yield: 5.21
-foreign_net_bn: -0.53
-foreign_net_5d_bn: -0.05
-foreign_net_20d_bn: 2.92
+foreign_net_bn: -0.01
+foreign_net_5d_bn: -0.24
+foreign_net_20d_bn: 2.57
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 63
+quant_score: 67
 fundamental_score: 50.7
-inst_flow_score: 50.7
-composite_score: 57
+inst_flow_score: 50.3
+composite_score: 59
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, szc]
 ---
 
-# SZC — KCN & Cao su
+# SZC — Công ty cổ phần Sonadezi Châu Đức
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 
 ## Nhận định tự động
 
-SZC (HOSE · KCN & Cao su) — Trung tính (Tổng hợp 57.0/100 | KT 63.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 53.4 (trung tính), ADX 13.2 (đi ngang), CMF -0.080. Định giá: P/E 21.5x, P/B 1.13x, ROE 5.1% (điểm CB 51). Tổ chức: Ngoại phiên -0.5 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.35 | KC 19.75 | SL 17.76.
+SZC (HOSE · KCN & Cao su) — Trung tính (Tổng hợp 59.0/100 | KT 67.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 53.4 (trung tính), ADX 12.4 (đi ngang), CMF -0.038. Định giá: P/E 21.5x, P/B 1.13x, ROE 5.1% (điểm CB 51). Tổ chức: Ngoại phiên -0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.35 | KC 19.75 | SL 17.84.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 19.15 (0.0% 1P · 0.26% 20P) | **GTGD TB 20P:** 11.02 tỷ
-- **Điểm số:** Composite **57** (Trung tính) — KT 63 · CB 50.7 · Tổ chức 50.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.35 · Kháng cự 20P 19.75 · Cắt lỗ 17.76 · Mục tiêu 21.24 (R:R 0.43)
+- **Giá đóng cửa:** 19.15 (0.0% 1P · 0.26% 20P) | **GTGD TB 20P:** 10.53 tỷ
+- **Điểm số:** Composite **59** (Trung tính) — KT 67 · CB 50.7 · Tổ chức 50.3
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.35 · Kháng cự 20P 19.75 · Cắt lỗ 17.84 · Mục tiêu 21.12 (R:R 0.46)
 - **Cơ bản:** P/E 21.49 · P/B 1.13 · ROE 5.07% · EPS 891.2 · Vốn hóa 3446.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.53 tỷ · 5P -0.05 tỷ · 20P 2.92 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -0.01 tỷ · 5P -0.24 tỷ · 20P 2.57 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

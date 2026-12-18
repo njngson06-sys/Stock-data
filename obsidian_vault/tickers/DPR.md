@@ -1,37 +1,37 @@
 ---
 ticker: "DPR"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Cao su Đồng Phú"
-close: 16.8
-pct_1d: -1.18
-pct_5d: -2.33
-pct_20d: 0.3
-avg_val_20d: 4.37
-vol_ratio: 0.64
-rsi_14: 44.8
-mfi_14: 76.7
-cmf_20: -0.052
-adx_14: 25.2
-rs_20d: 3.49
-pe: 7.05
-pb: 1.02
+close: 16.95
+pct_1d: 0.89
+pct_5d: -3.14
+pct_20d: 2.73
+avg_val_20d: 4.05
+vol_ratio: 0.0
+rsi_14: 47.7
+mfi_14: 75.4
+cmf_20: -0.007
+adx_14: 25.0
+rs_20d: 4.93
+pe: 6.97
+pb: 1.01
 eps: 4821.8
 roe: 12.0
 roa: 8.66
-market_cap: 2954.1
-dividend_yield: 0.19
-foreign_net_bn: 0.03
-foreign_net_5d_bn: -0.63
-foreign_net_20d_bn: 8.88
+market_cap: 2919.4
+dividend_yield: 0.2
+foreign_net_bn: 0.0
+foreign_net_5d_bn: -1.37
+foreign_net_20d_bn: 9.15
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 44
+quant_score: 52
 fundamental_score: 74.6
-inst_flow_score: 53.5
-composite_score: 55
+inst_flow_score: 50.7
+composite_score: 59
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, dpr]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, dpr]
 
 # DPR — Công ty Cổ phần Cao su Đồng Phú
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-DPR (HOSE · Khác) — Trung tính (Tổng hợp 55.0/100 | KT 44.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 44.8 (trung tính), ADX 25.2 (xu hướng giảm), CMF -0.052. Định giá: P/E 7.1x, P/B 1.02x, ROE 12.0% (điểm CB 75). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 15.55 | KC 17.50 | SL 15.98.
+DPR (HOSE · Khác) — Trung tính (Tổng hợp 59.0/100 | KT 52.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 47.7 (trung tính), ADX 25.0 (xu hướng yếu), CMF -0.007. Định giá: P/E 7.0x, P/B 1.01x, ROE 12.0% (điểm CB 75). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -1.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 15.55 | KC 17.50 | SL 16.17.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 16.8 (-1.18% 1P · 0.3% 20P) | **GTGD TB 20P:** 4.37 tỷ
-- **Điểm số:** Composite **55** (Trung tính) — KT 44 · CB 74.6 · Tổ chức 53.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 15.55 · Kháng cự 20P 17.5 · Cắt lỗ 15.98 · Mục tiêu 18.02 (R:R 0.86)
-- **Cơ bản:** P/E 7.05 · P/B 1.02 · ROE 12.0% · EPS 4821.8 · Vốn hóa 2954.1 tỷ
-- **Tổ chức:** Ngoại 1P 0.03 tỷ · 5P -0.63 tỷ · 20P 8.88 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 16.95 (0.89% 1P · 2.73% 20P) | **GTGD TB 20P:** 4.05 tỷ
+- **Điểm số:** Composite **59** (Trung tính) — KT 52 · CB 74.6 · Tổ chức 50.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 15.55 · Kháng cự 20P 17.5 · Cắt lỗ 16.17 · Mục tiêu 18.12 (R:R 0.71)
+- **Cơ bản:** P/E 6.97 · P/B 1.01 · ROE 12.0% · EPS 4821.8 · Vốn hóa 2919.4 tỷ
+- **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -1.37 tỷ · 20P 9.15 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

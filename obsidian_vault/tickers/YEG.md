@@ -1,57 +1,57 @@
 ---
 ticker: "YEG"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty cổ phần Tập đoàn Yeah1"
-close: 6.42
-pct_1d: -1.38
-pct_5d: -2.73
-pct_20d: -10.08
-avg_val_20d: 2.71
-vol_ratio: 0.81
-rsi_14: 34.9
-mfi_14: 43.6
-cmf_20: -0.3
-adx_14: 20.2
-rs_20d: -6.89
-pe: 34.7
-pb: 0.69
+close: 6.45
+pct_1d: 0.47
+pct_5d: -0.77
+pct_20d: -8.38
+avg_val_20d: 2.42
+vol_ratio: 0.01
+rsi_14: 36.4
+mfi_14: 39.2
+cmf_20: -0.257
+adx_14: 18.8
+rs_20d: -6.17
+pe: 34.22
+pb: 0.68
 eps: 203.2
 roe: 1.94
 roa: 1.43
-market_cap: 1446.7
+market_cap: 1426.7
 dividend_yield: 0.0
-foreign_net_bn: -0.07
-foreign_net_5d_bn: -0.6
-foreign_net_20d_bn: -1.11
+foreign_net_bn: -0.0
+foreign_net_5d_bn: -0.16
+foreign_net_20d_bn: -1.35
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 23
+quant_score: 26
 fundamental_score: 23.9
-inst_flow_score: 44.8
-composite_score: 28
-composite_badge: "Tiêu cực"
+inst_flow_score: 47.1
+composite_score: 30
+composite_badge: "Thận trọng"
 patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, yeg]
 ---
 
 # YEG — Công ty cổ phần Tập đoàn Yeah1
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-YEG (HOSE · Khác) — Tiêu cực (Tổng hợp 28.0/100 | KT 23.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 34.9 (trung tính), ADX 20.2 (xu hướng yếu), CMF -0.300. Định giá: P/E 34.7x, P/B 0.69x, ROE 1.9% (điểm CB 24). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -0.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 6.39 | KC 7.29 | SL 5.99. Mẫu hình: Phân kỳ dương RSI.
+YEG (HOSE · Khác) — Thận trọng (Tổng hợp 30.0/100 | KT 26.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 36.4 (trung tính), ADX 18.8 (đi ngang), CMF -0.257. Định giá: P/E 34.2x, P/B 0.68x, ROE 1.9% (điểm CB 24). Tổ chức: Ngoại phiên -0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 6.39 | KC 7.09 | SL 6.04. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 6.42 (-1.38% 1P · -10.08% 20P) | **GTGD TB 20P:** 2.71 tỷ
-- **Điểm số:** Composite **28** (Tiêu cực) — KT 23 · CB 23.9 · Tổ chức 44.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 6.39 · Kháng cự 20P 7.29 · Cắt lỗ 5.99 · Mục tiêu 7.07 (R:R 2.02)
-- **Cơ bản:** P/E 34.7 · P/B 0.69 · ROE 1.94% · EPS 203.2 · Vốn hóa 1446.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.07 tỷ · 5P -0.6 tỷ · 20P -1.11 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 6.45 (0.47% 1P · -8.38% 20P) | **GTGD TB 20P:** 2.42 tỷ
+- **Điểm số:** Composite **30** (Thận trọng) — KT 26 · CB 23.9 · Tổ chức 47.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 6.39 · Kháng cự 20P 7.09 · Cắt lỗ 6.04 · Mục tiêu 7.06 (R:R 1.58)
+- **Cơ bản:** P/E 34.22 · P/B 0.68 · ROE 1.94% · EPS 203.2 · Vốn hóa 1426.7 tỷ
+- **Tổ chức:** Ngoại 1P -0.0 tỷ · 5P -0.16 tỷ · 20P -1.35 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ dương RSI
 
 ## Ghi chú cá nhân

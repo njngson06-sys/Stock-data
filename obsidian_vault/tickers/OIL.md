@@ -1,58 +1,58 @@
 ---
 ticker: "OIL"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Tổng Công ty Dầu Việt Nam – Công ty cổ phần"
-close: 10.7
-pct_1d: 0.0
-pct_5d: -4.46
-pct_20d: -9.32
-avg_val_20d: 8.78
-vol_ratio: 0.59
-rsi_14: 25.5
-mfi_14: 24.1
-cmf_20: -0.012
-adx_14: 27.0
-rs_20d: -6.13
-pe: 9.22
-pb: 0.98
+close: 11.0
+pct_1d: 2.8
+pct_5d: -0.9
+pct_20d: -6.78
+avg_val_20d: 8.41
+vol_ratio: 0.11
+rsi_14: 36.3
+mfi_14: 19.5
+cmf_20: -0.007
+adx_14: 27.1
+rs_20d: -4.57
+pe: 9.29
+pb: 0.99
 eps: 1162.6
 roe: 10.03
 roa: 2.35
-market_cap: 11081.8
+market_cap: 11172.8
 dividend_yield: 1.89
 foreign_net_bn: 0.0
 foreign_net_5d_bn: 2.79
 foreign_net_20d_bn: 7.76
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 24
+quant_score: 25
 fundamental_score: 68.7
-inst_flow_score: 58.4
-composite_score: 44
-composite_badge: "Thận trọng"
-patterns: "Quá bán RSI"
+inst_flow_score: 58.7
+composite_score: 45
+composite_badge: "Trung tính"
+patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, oil]
 ---
 
 # OIL — Tổng Công ty Dầu Việt Nam – Công ty cổ phần
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **UPCOM** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **UPCOM** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-OIL (UPCOM · Khác) — Thận trọng (Tổng hợp 44.0/100 | KT 24.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 25.5 (quá bán), ADX 27.0 (xu hướng giảm), CMF -0.012. Định giá: P/E 9.2x, P/B 0.98x, ROE 10.0% (điểm CB 69). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +2.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.40 | KC 12.30 | SL 9.88. Mẫu hình: Quá bán RSI.
+OIL (UPCOM · Khác) — Trung tính (Tổng hợp 45.0/100 | KT 25.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 36.3 (trung tính), ADX 27.1 (xu hướng giảm), CMF -0.007. Định giá: P/E 9.3x, P/B 0.99x, ROE 10.0% (điểm CB 69). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +2.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.40 | KC 12.30 | SL 10.20. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.7 (0.0% 1P · -9.32% 20P) | **GTGD TB 20P:** 8.78 tỷ
-- **Điểm số:** Composite **44** (Thận trọng) — KT 24 · CB 68.7 · Tổ chức 58.4
-- **Kế hoạch ATR:** Hỗ trợ 20P 10.4 · Kháng cự 20P 12.3 · Cắt lỗ 9.88 · Mục tiêu 11.93 (R:R 1.95)
-- **Cơ bản:** P/E 9.22 · P/B 0.98 · ROE 10.03% · EPS 1162.6 · Vốn hóa 11081.8 tỷ
+- **Giá đóng cửa:** 11.0 (2.8% 1P · -6.78% 20P) | **GTGD TB 20P:** 8.41 tỷ
+- **Điểm số:** Composite **45** (Trung tính) — KT 25 · CB 68.7 · Tổ chức 58.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 10.4 · Kháng cự 20P 12.3 · Cắt lỗ 10.2 · Mục tiêu 12.21 (R:R 1.62)
+- **Cơ bản:** P/E 9.29 · P/B 0.99 · ROE 10.03% · EPS 1162.6 · Vốn hóa 11172.8 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 2.79 tỷ · 20P 7.76 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Quá bán RSI
+- **Mẫu hình:** Phân kỳ dương RSI
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

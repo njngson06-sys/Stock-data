@@ -1,57 +1,57 @@
 ---
 ticker: "LPB"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Ngân hàng"
-company_name: ""
-close: 34.0
-pct_1d: -0.29
-pct_5d: 1.8
-pct_20d: -2.86
-avg_val_20d: 54.97
-vol_ratio: 1.29
-rsi_14: 45.9
-mfi_14: 64.3
-cmf_20: -0.075
-adx_14: 26.9
-rs_20d: 0.34
-pe: 8.42
-pb: 2.19
+company_name: "Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam"
+close: 34.8
+pct_1d: 2.35
+pct_5d: 5.78
+pct_20d: 1.75
+avg_val_20d: 51.29
+vol_ratio: 0.06
+rsi_14: 51.2
+mfi_14: 60.3
+cmf_20: -0.009
+adx_14: 25.2
+rs_20d: 3.96
+pe: 8.4
+pb: 2.18
 eps: 4047.8
 roe: 26.32
 roa: 1.99
-market_cap: 101866.3
-dividend_yield: 8.8
-foreign_net_bn: -25.71
-foreign_net_5d_bn: -9.12
-foreign_net_20d_bn: -1.25
+market_cap: 101567.6
+dividend_yield: 8.82
+foreign_net_bn: -0.97
+foreign_net_5d_bn: -9.5
+foreign_net_20d_bn: 23.0
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 40
+quant_score: 51
 fundamental_score: 86.6
-inst_flow_score: 46.9
-composite_score: 55
-composite_badge: "Trung tính"
+inst_flow_score: 48.0
+composite_score: 61
+composite_badge: "Tích cực"
 patterns: "Nén BB"
 tags: [chung-khoan, quantpulse, lpb]
 ---
 
-# LPB — Ngân hàng
+# LPB — Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 
 ## Nhận định tự động
 
-LPB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 55.0/100 | KT 40.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 45.9 (trung tính), ADX 26.9 (xu hướng giảm), CMF -0.075. Định giá: P/E 8.4x, P/B 2.19x, ROE 26.3% (điểm CB 87). Tổ chức: Ngoại phiên -25.7 tỷ, 5P -9.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 32.00 | KC 35.35 | SL 31.75. Mẫu hình: Nén BB.
+LPB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 61.0/100 | KT 51.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 51.2 (trung tính), ADX 25.2 (xu hướng giảm), CMF -0.009. Định giá: P/E 8.4x, P/B 2.18x, ROE 26.3% (điểm CB 87). Tổ chức: Ngoại phiên -1.0 tỷ, 5P -9.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 32.00 | KC 35.20 | SL 32.60. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 34.0 (-0.29% 1P · -2.86% 20P) | **GTGD TB 20P:** 54.97 tỷ
-- **Điểm số:** Composite **55** (Trung tính) — KT 40 · CB 86.6 · Tổ chức 46.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 32.0 · Kháng cự 20P 35.35 · Cắt lỗ 31.75 · Mục tiêu 37.37 (R:R 0.6)
-- **Cơ bản:** P/E 8.42 · P/B 2.19 · ROE 26.32% · EPS 4047.8 · Vốn hóa 101866.3 tỷ
-- **Tổ chức:** Ngoại 1P -25.71 tỷ · 5P -9.12 tỷ · 20P -1.25 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 34.8 (2.35% 1P · 1.75% 20P) | **GTGD TB 20P:** 51.29 tỷ
+- **Điểm số:** Composite **61** (Tích cực) — KT 51 · CB 86.6 · Tổ chức 48.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 32.0 · Kháng cự 20P 35.2 · Cắt lỗ 32.6 · Mục tiêu 38.1 (R:R 0.18)
+- **Cơ bản:** P/E 8.4 · P/B 2.18 · ROE 26.32% · EPS 4047.8 · Vốn hóa 101567.6 tỷ
+- **Tổ chức:** Ngoại 1P -0.97 tỷ · 5P -9.5 tỷ · 20P 23.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 
 ## Tin tức gần đây

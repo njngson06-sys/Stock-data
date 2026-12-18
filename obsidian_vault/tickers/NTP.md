@@ -1,58 +1,58 @@
 ---
 ticker: "NTP"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HNX"
 sector: "Khác"
 company_name: "Công ty Cổ phần Nhựa Thiếu niên Tiền Phong"
-close: 55.2
-pct_1d: 0.36
-pct_5d: -1.6
-pct_20d: 5.14
-avg_val_20d: 6.96
-vol_ratio: 1.02
-rsi_14: 59.2
-mfi_14: 66.8
-cmf_20: 0.116
-adx_14: 17.2
-rs_20d: 8.34
-pe: 9.22
-pb: 2.43
+close: 55.8
+pct_1d: 1.09
+pct_5d: 0.72
+pct_20d: 5.48
+avg_val_20d: 6.73
+vol_ratio: 0.11
+rsi_14: 62.7
+mfi_14: 65.8
+cmf_20: 0.12
+adx_14: 18.2
+rs_20d: 7.69
+pe: 9.25
+pb: 2.44
 eps: 5965.7
 roe: 28.49
 roa: 16.85
-market_cap: 11288.5
-dividend_yield: 4.55
-foreign_net_bn: 1.17
-foreign_net_5d_bn: 1.09
-foreign_net_20d_bn: 2.42
+market_cap: 11329.5
+dividend_yield: 4.53
+foreign_net_bn: -0.11
+foreign_net_5d_bn: 4.1
+foreign_net_20d_bn: 4.35
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 82
+quant_score: 86
 fundamental_score: 88.1
-inst_flow_score: 53.9
-composite_score: 78
+inst_flow_score: 62.9
+composite_score: 82
 composite_badge: "Tích cực mạnh"
-patterns: ""
+patterns: "Golden Cross"
 tags: [chung-khoan, quantpulse, ntp]
 ---
 
 # NTP — Công ty Cổ phần Nhựa Thiếu niên Tiền Phong
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HNX** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HNX** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-NTP (HNX · Khác) — Tích cực mạnh (Tổng hợp 78.0/100 | KT 82.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 59.2 (trung tính), ADX 17.2 (đi ngang), CMF +0.116. Định giá: P/E 9.2x, P/B 2.43x, ROE 28.5% (điểm CB 88). Tổ chức: Ngoại phiên +1.2 tỷ, 5P +1.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 52.20 | KC 56.50 | SL 52.96.
+NTP (HNX · Khác) — Tích cực mạnh (Tổng hợp 82.0/100 | KT 86.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 62.7 (trung tính), ADX 18.2 (đi ngang), CMF +0.120. Định giá: P/E 9.3x, P/B 2.44x, ROE 28.5% (điểm CB 88). Tổ chức: Ngoại phiên -0.1 tỷ, 5P +4.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 52.20 | KC 56.60 | SL 53.52. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 55.2 (0.36% 1P · 5.14% 20P) | **GTGD TB 20P:** 6.96 tỷ
-- **Điểm số:** Composite **78** (Tích cực mạnh) — KT 82 · CB 88.1 · Tổ chức 53.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 52.2 · Kháng cự 20P 56.5 · Cắt lỗ 52.96 · Mục tiêu 58.56 (R:R 0.58)
-- **Cơ bản:** P/E 9.22 · P/B 2.43 · ROE 28.49% · EPS 5965.7 · Vốn hóa 11288.5 tỷ
-- **Tổ chức:** Ngoại 1P 1.17 tỷ · 5P 1.09 tỷ · 20P 2.42 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Không có
+- **Giá đóng cửa:** 55.8 (1.09% 1P · 5.48% 20P) | **GTGD TB 20P:** 6.73 tỷ
+- **Điểm số:** Composite **82** (Tích cực mạnh) — KT 86 · CB 88.1 · Tổ chức 62.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 52.2 · Kháng cự 20P 56.6 · Cắt lỗ 53.52 · Mục tiêu 59.22 (R:R 0.35)
+- **Cơ bản:** P/E 9.25 · P/B 2.44 · ROE 28.49% · EPS 5965.7 · Vốn hóa 11329.5 tỷ
+- **Tổ chức:** Ngoại 1P -0.11 tỷ · 5P 4.1 tỷ · 20P 4.35 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Golden Cross
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

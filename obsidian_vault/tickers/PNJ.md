@@ -1,58 +1,58 @@
 ---
 ticker: "PNJ"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "Bán lẻ"
-company_name: ""
-close: 14.8
-pct_1d: 1.72
-pct_5d: 32.14
-pct_20d: 8.03
-avg_val_20d: 114.37
-vol_ratio: 2.34
-rsi_14: 59.1
-mfi_14: 79.5
-cmf_20: 0.046
-adx_14: 50.5
-rs_20d: 11.22
-pe: 4.41
-pb: 0.56
+company_name: "Công ty Cổ phần Vàng bạc đá quý Phú Nhuận"
+close: 14.4
+pct_1d: -2.7
+pct_5d: 20.5
+pct_20d: 4.35
+avg_val_20d: 111.01
+vol_ratio: 0.05
+rsi_14: 55.4
+mfi_14: 78.1
+cmf_20: 0.06
+adx_14: 48.0
+rs_20d: 6.55
+pe: 4.48
+pb: 0.57
 eps: 3302.1
 roe: 12.74
 roa: 8.57
-market_cap: 7445.6
-dividend_yield: 10.9
-foreign_net_bn: -33.58
-foreign_net_5d_bn: -110.53
-foreign_net_20d_bn: -142.82
+market_cap: 7573.5
+dividend_yield: 10.72
+foreign_net_bn: 0.09
+foreign_net_5d_bn: -30.4
+foreign_net_20d_bn: -144.83
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 58
+quant_score: 59
 fundamental_score: 83.6
-inst_flow_score: 28.9
-composite_score: 60
+inst_flow_score: 41.2
+composite_score: 63
 composite_badge: "Tích cực"
-patterns: "Breakout KL, Ngoại xả mạnh"
+patterns: ""
 tags: [chung-khoan, quantpulse, pnj]
 ---
 
-# PNJ — Bán lẻ
+# PNJ — Công ty Cổ phần Vàng bạc đá quý Phú Nhuận
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
 
 ## Nhận định tự động
 
-PNJ (HOSE · Bán lẻ) — Tích cực (Tổng hợp 60.0/100 | KT 58.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 59.1 (trung tính), ADX 50.5 (xu hướng tăng), CMF +0.046. Định giá: P/E 4.4x, P/B 0.56x, ROE 12.7% (điểm CB 84). Tổ chức: Ngoại phiên -33.6 tỷ, 5P -110.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.70 | KC 15.40 | SL 13.28. Mẫu hình: Breakout KL, Ngoại xả mạnh.
+PNJ (HOSE · Bán lẻ) — Tích cực (Tổng hợp 63.0/100 | KT 59.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 55.4 (trung tính), ADX 48.0 (xu hướng tăng), CMF +0.060. Định giá: P/E 4.5x, P/B 0.57x, ROE 12.7% (điểm CB 84). Tổ chức: Ngoại phiên +0.1 tỷ, 5P -30.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.70 | KC 15.40 | SL 12.91.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 14.8 (1.72% 1P · 8.03% 20P) | **GTGD TB 20P:** 114.37 tỷ
-- **Điểm số:** Composite **60** (Tích cực) — KT 58 · CB 83.6 · Tổ chức 28.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 10.7 · Kháng cự 20P 15.4 · Cắt lỗ 13.28 · Mục tiêu 17.08 (R:R 0.4)
-- **Cơ bản:** P/E 4.41 · P/B 0.56 · ROE 12.74% · EPS 3302.1 · Vốn hóa 7445.6 tỷ
-- **Tổ chức:** Ngoại 1P -33.58 tỷ · 5P -110.53 tỷ · 20P -142.82 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Breakout KL, Ngoại xả mạnh
+- **Giá đóng cửa:** 14.4 (-2.7% 1P · 4.35% 20P) | **GTGD TB 20P:** 111.01 tỷ
+- **Điểm số:** Composite **63** (Tích cực) — KT 59 · CB 83.6 · Tổ chức 41.2
+- **Kế hoạch ATR:** Hỗ trợ 20P 10.7 · Kháng cự 20P 15.4 · Cắt lỗ 12.91 · Mục tiêu 16.63 (R:R 0.67)
+- **Cơ bản:** P/E 4.48 · P/B 0.57 · ROE 12.74% · EPS 3302.1 · Vốn hóa 7573.5 tỷ
+- **Tổ chức:** Ngoại 1P 0.09 tỷ · 5P -30.4 tỷ · 20P -144.83 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Không có
 
 ## Tin tức gần đây
 

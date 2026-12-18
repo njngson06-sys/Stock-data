@@ -1,37 +1,37 @@
 ---
 ticker: "PHP"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần Cảng Hải Phòng"
-close: 41.4
-pct_1d: -1.43
-pct_5d: -3.04
-pct_20d: -6.55
-avg_val_20d: 8.18
-vol_ratio: 0.65
-rsi_14: 36.9
+close: 41.3
+pct_1d: -0.24
+pct_5d: -1.9
+pct_20d: -8.22
+avg_val_20d: 7.39
+vol_ratio: 0.01
+rsi_14: 36.4
 mfi_14: 9.3
-cmf_20: 0.126
-adx_14: 20.3
-rs_20d: -3.35
-pe: 10.02
-pb: 2.04
+cmf_20: 0.072
+adx_14: 21.1
+rs_20d: -6.02
+pe: 9.91
+pb: 2.01
 eps: 4185.3
 roe: 19.35
 roa: 13.49
-market_cap: 13713.0
-dividend_yield: 3.58
-foreign_net_bn: 0.37
-foreign_net_5d_bn: 0.77
-foreign_net_20d_bn: 1.61
+market_cap: 13564.6
+dividend_yield: 3.61
+foreign_net_bn: 0.01
+foreign_net_5d_bn: 0.66
+foreign_net_20d_bn: 1.5
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 36
-fundamental_score: 77.6
-inst_flow_score: 52.3
-composite_score: 52
+quant_score: 35
+fundamental_score: 85.1
+inst_flow_score: 52.2
+composite_score: 53
 composite_badge: "Trung tính"
 patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, php]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, php]
 
 # PHP — Công ty Cổ phần Cảng Hải Phòng
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **UPCOM** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **UPCOM** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-PHP (UPCOM · Khác) — Trung tính (Tổng hợp 52.0/100 | KT 36.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 36.9 (trung tính), ADX 20.3 (xu hướng yếu), CMF +0.126. Định giá: P/E 10.0x, P/B 2.04x, ROE 19.3% (điểm CB 78). Tổ chức: Ngoại phiên +0.4 tỷ, 5P +0.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.90 | KC 45.80 | SL 39.19. Mẫu hình: Phân kỳ dương RSI.
+PHP (UPCOM · Khác) — Trung tính (Tổng hợp 53.0/100 | KT 35.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 36.4 (trung tính), ADX 21.1 (xu hướng yếu), CMF +0.072. Định giá: P/E 9.9x, P/B 2.01x, ROE 19.3% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.90 | KC 45.80 | SL 39.22. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 41.4 (-1.43% 1P · -6.55% 20P) | **GTGD TB 20P:** 8.18 tỷ
-- **Điểm số:** Composite **52** (Trung tính) — KT 36 · CB 77.6 · Tổ chức 52.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 40.9 · Kháng cự 20P 45.8 · Cắt lỗ 39.19 · Mục tiêu 44.71 (R:R 1.99)
-- **Cơ bản:** P/E 10.02 · P/B 2.04 · ROE 19.35% · EPS 4185.3 · Vốn hóa 13713.0 tỷ
-- **Tổ chức:** Ngoại 1P 0.37 tỷ · 5P 0.77 tỷ · 20P 1.61 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 41.3 (-0.24% 1P · -8.22% 20P) | **GTGD TB 20P:** 7.39 tỷ
+- **Điểm số:** Composite **53** (Trung tính) — KT 35 · CB 85.1 · Tổ chức 52.2
+- **Kế hoạch ATR:** Hỗ trợ 20P 40.9 · Kháng cự 20P 45.8 · Cắt lỗ 39.22 · Mục tiêu 44.42 (R:R 2.17)
+- **Cơ bản:** P/E 9.91 · P/B 2.01 · ROE 19.35% · EPS 4185.3 · Vốn hóa 13564.6 tỷ
+- **Tổ chức:** Ngoại 1P 0.01 tỷ · 5P 0.66 tỷ · 20P 1.5 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ dương RSI
 
 ## Ghi chú cá nhân

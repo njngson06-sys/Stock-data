@@ -1,57 +1,57 @@
 ---
 ticker: "VGC"
 type: stock-note
-date: "2026-12-17"
+date: "2026-12-18"
 exchange: "HOSE"
 sector: "KCN & Cao su"
-company_name: ""
-close: 39.25
-pct_1d: -0.25
-pct_5d: -0.13
-pct_20d: 5.23
-avg_val_20d: 8.45
-vol_ratio: 0.52
-rsi_14: 49.5
-mfi_14: 84.2
-cmf_20: 0.153
-adx_14: 15.7
-rs_20d: 8.42
-pe: 9.83
-pb: 1.99
+company_name: "Tổng Công ty Viglacera - CTCP"
+close: 39.4
+pct_1d: 0.38
+pct_5d: 0.9
+pct_20d: 3.41
+avg_val_20d: 7.92
+vol_ratio: 0.0
+rsi_14: 50.7
+mfi_14: 83.6
+cmf_20: 0.138
+adx_14: 15.0
+rs_20d: 5.62
+pe: 9.81
+pb: 1.98
 eps: 4002.9
 roe: 15.37
 roa: 6.74
-market_cap: 17642.6
-dividend_yield: 11.18
-foreign_net_bn: -0.26
-foreign_net_5d_bn: 0.08
-foreign_net_20d_bn: 33.2
+market_cap: 17597.7
+dividend_yield: 11.21
+foreign_net_bn: -0.08
+foreign_net_5d_bn: 0.3
+foreign_net_20d_bn: 31.67
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 60
+quant_score: 59
 fundamental_score: 83.6
-inst_flow_score: 62.0
+inst_flow_score: 62.7
 composite_score: 67
 composite_badge: "Tích cực"
 patterns: ""
 tags: [chung-khoan, quantpulse, vgc]
 ---
 
-# VGC — KCN & Cao su
+# VGC — Tổng Công ty Viglacera - CTCP
 
-> Liên kết báo cáo ngày: [[2026-12-17]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
+> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 
 ## Nhận định tự động
 
-VGC (HOSE · KCN & Cao su) — Tích cực (Tổng hợp 67.0/100 | KT 60.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.5 (trung tính), ADX 15.7 (đi ngang), CMF +0.153. Định giá: P/E 9.8x, P/B 1.99x, ROE 15.4% (điểm CB 84). Tổ chức: Ngoại phiên -0.3 tỷ, 5P +0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 36.00 | KC 39.95 | SL 37.31.
+VGC (HOSE · KCN & Cao su) — Tích cực (Tổng hợp 67.0/100 | KT 59.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 50.7 (trung tính), ADX 15.0 (đi ngang), CMF +0.138. Định giá: P/E 9.8x, P/B 1.98x, ROE 15.4% (điểm CB 84). Tổ chức: Ngoại phiên -0.1 tỷ, 5P +0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 36.00 | KC 39.95 | SL 37.57.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 39.25 (-0.25% 1P · 5.23% 20P) | **GTGD TB 20P:** 8.45 tỷ
-- **Điểm số:** Composite **67** (Tích cực) — KT 60 · CB 83.6 · Tổ chức 62.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 36.0 · Kháng cự 20P 39.95 · Cắt lỗ 37.31 · Mục tiêu 42.17 (R:R 0.36)
-- **Cơ bản:** P/E 9.83 · P/B 1.99 · ROE 15.37% · EPS 4002.9 · Vốn hóa 17642.6 tỷ
-- **Tổ chức:** Ngoại 1P -0.26 tỷ · 5P 0.08 tỷ · 20P 33.2 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 39.4 (0.38% 1P · 3.41% 20P) | **GTGD TB 20P:** 7.92 tỷ
+- **Điểm số:** Composite **67** (Tích cực) — KT 59 · CB 83.6 · Tổ chức 62.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 36.0 · Kháng cự 20P 39.95 · Cắt lỗ 37.57 · Mục tiêu 42.14 (R:R 0.3)
+- **Cơ bản:** P/E 9.81 · P/B 1.98 · ROE 15.37% · EPS 4002.9 · Vốn hóa 17597.7 tỷ
+- **Tổ chức:** Ngoại 1P -0.08 tỷ · 5P 0.3 tỷ · 20P 31.67 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân
