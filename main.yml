@@ -1,0 +1,180 @@
+name: Daily Stock Scraper V4.0
+
+on:
+  schedule:
+    - cron: '15 10 * * 1-5'   # 17:15 giờ VN (UTC+7), Thứ 2 - Thứ 6
+  push:
+    branches: [main, master]
+    paths:
+      - '*.py'
+      - 'scripts/*.py'
+      - 'requirements.txt'
+      - '.github/workflows/main.yml'
+  workflow_dispatch:
+    inputs:
+      market_scope:
+        description: 'Phạm vi thị trường (ALL hoặc TOP100)'
+        required: false
+        default: 'ALL'
+        type: choice
+        options:
+          - ALL
+          - TOP100
+      force_full_sync:
+        description: 'Ép đồng bộ toàn bộ lịch sử giá (1 = có, 0 = tăng dần)'
+        required: false
+        default: '0'
+        type: choice
+        options:
+          - '0'
+          - '1'
+
+concurrency:
+  group: daily-run-v4
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    env:
+      NEON_DATABASE_URL: ${{ secrets.NEON_DATABASE_URL || secrets.DATABASE_URL }}
+      DATABASE_URL: ${{ secrets.DATABASE_URL || secrets.NEON_DATABASE_URL }}
+      MARKET_SCOPE: ${{ github.event.inputs.market_scope || 'ALL' }}
+      FORCE_FULL_SYNC: ${{ github.event.inputs.force_full_sync || '0' }}
+      INDICATORS_KEEP_SESSIONS: '180'
+      INLINE_CHART_LIMIT: '30'
+      OBSIDIAN_TICKER_LIMIT: '200'
+
+    steps:
+      - name: Tai code tu repo
+        uses: actions/checkout@v4
+
+      - name: Cai dat Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Kiem tra cau truc repo, phien ban V4.0 & Secret DB (Preflight)
+        id: preflight
+        shell: bash
+        run: |
+          python - <<'PYEOF'
+          import os, sys, pathlib
+          errors = []
+          root = pathlib.Path(".")
+          required = ["config.py", "scraper.py", "indicators.py", "charts.py", "notify.py", "test_pipeline.py", "requirements.txt"]
+          print("Files at repo root:", sorted(p.name for p in root.iterdir() if not p.name.startswith(".git")))
+          for fn in required:
+              if not (root / fn).is_file():
+                  found = [str(p) for p in root.rglob(fn) if ".git" not in p.parts]
+                  if found:
+                      errors.append(f"Thieu {fn} o thu muc goc (dang nam sai trong thu muc con: {found}). Hay dua toan bo file ra root repo!")
+                  else:
+                      errors.append(f"Thieu file {fn} o thu muc goc repo! Hay giai nen zip V4.0 va upload du 12 file.")
+
+          for fn in ["config.py", "indicators.py", "charts.py"]:
+              p = root / fn
+              if p.is_file():
+                  txt = p.read_text(encoding="utf-8", errors="ignore")
+                  if "[V2.1]" in txt or "[V3.0]" in txt:
+                      errors.append(f"File {fn} van la ban cu (V2.1/V3.0)! Hay ghi de bang ban V4.0 tu file zip.")
+                  elif fn == "config.py" and 'VERSION = "V4.0"' not in txt:
+                      errors.append("File config.py khong phai ban V4.0 (thieu VERSION = \"V4.0\").")
+
+          neon_url = os.environ.get("NEON_DATABASE_URL", "").strip().strip("'\"")
+          db_url = os.environ.get("DATABASE_URL", "").strip().strip("'\"")
+          active_url = neon_url or db_url
+          if not active_url:
+              errors.append(
+                  "Chua nhan duoc Secret NEON_DATABASE_URL hoac DATABASE_URL! "
+                  "Kiem tra Settings -> Secrets and variables -> Actions -> Repository secrets "
+                  "(khong dat o tab Variables, va dam bao dung ten NEON_DATABASE_URL hoac DATABASE_URL)."
+              )
+          elif not active_url.startswith(("postgres://", "postgresql://")):
+              print("::warning::Chuoi ket noi DB khong bat dau bang postgres:// hoac postgresql://. Kiem tra lai gia tri tu Neon Console.")
+          else:
+              src_name = "NEON_DATABASE_URL" if neon_url else "DATABASE_URL"
+              print(f"[OK] Da nhan {src_name} (do dai {len(active_url)} ky tu).")
+
+          if errors:
+              for e in errors:
+                  print(f"::error::{e}")
+              sys.exit(1)
+          print("[OK] Preflight V4.0 dat 100% — san sang chay test & pipeline!")
+          PYEOF
+
+      - name: Cai thu vien tu requirements.txt
+        if: ${{ steps.preflight.outcome == 'success' }}
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Kiem thu nhanh pipeline [V4.0]
+        id: tests
+        if: ${{ steps.preflight.outcome == 'success' }}
+        run: PYTHONPATH=. python -m unittest test_pipeline.py -v
+
+      - name: Tram 1 [V4.0] - Lay gia toan thi truong, BCTC, dong tien & tin tuc vao Neon
+        if: ${{ !cancelled() && steps.preflight.outcome == 'success' && steps.tests.outcome == 'success' }}
+        run: python scraper.py
+
+      - name: Tram 2 [V4.0] - Tinh chi bao, Composite Score & Backtest
+        if: ${{ !cancelled() && steps.preflight.outcome == 'success' && steps.tests.outcome == 'success' }}
+        run: python indicators.py
+
+      - name: Tram 3 [V4.0] - Xuat Dashboard Shards, CSV & Obsidian Vault
+        id: charts
+        if: ${{ !cancelled() && steps.preflight.outcome == 'success' && steps.tests.outcome == 'success' }}
+        run: python charts.py
+
+      - name: Dong goi thu muc site
+        uses: actions/upload-pages-artifact@v4
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+        with:
+          path: site
+
+      - name: Dang len GitHub Pages
+        uses: actions/deploy-pages@v4
+        id: deployment
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+
+      - name: Luu obsidian_vault ve repo (tuy chon cho Obsidian Git)
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+        run: |
+          if [ -d obsidian_vault ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add obsidian_vault/
+            git diff --cached --quiet || (git commit -m "chore(obsidian): cap nhat vault ngay $(date -u +%F)" && git push) || echo "::warning::Khong push duoc obsidian_vault (kiem tra quyen Workflow permissions)."
+          fi
+
+      - name: Tram 4 [V4.0] - Gui canh bao Telegram (tuy chon)
+        if: ${{ !cancelled() && steps.charts.outcome == 'success' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DASHBOARD_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          python - <<'PYEOF'
+          import os, re, requests
+          t = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+          c = os.environ.get("TELEGRAM_CHAT_ID", "")
+          print("TOKEN len:", len(t), "| has_bot_prefix:", t.startswith("bot"), "| has_quote:", ('"' in t or "'" in t), "| has_space:", t != t.strip())
+          print("CHAT_ID len:", len(c), "| digits_only:", bool(re.fullmatch(r"-?\d+", c)), "| starts_minus:", c.startswith("-"), "| has_quote:", ('"' in c or "'" in c), "| has_space:", c != c.strip())
+          try:
+              r = requests.get(f"https://api.telegram.org/bot{t.strip()}/getMe", timeout=10).json()
+              print("BOT username:", r.get("result", {}).get("username") if r.get("ok") else r.get("description"))
+          except Exception as e:
+              print("getMe err:", e)
+          PYEOF
+          python notify.py
