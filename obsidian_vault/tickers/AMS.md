@@ -9,13 +9,13 @@ close: 9.2
 pct_1d: 0.0
 pct_5d: -6.12
 pct_20d: -4.17
-avg_val_20d: 2.59
-vol_ratio: 0.01
+avg_val_20d: 2.61
+vol_ratio: 0.16
 rsi_14: 51.1
-mfi_14: 49.3
-cmf_20: 0.223
+mfi_14: 49.8
+cmf_20: 0.222
 adx_14: 33.3
-rs_20d: -2.19
+rs_20d: -2.15
 pe: 3.66
 pb: 0.56
 eps: 2477.2
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, ams]
 
 ## Nhận định tự động
 
-AMS (UPCOM · Khác) — Tích cực (Tổng hợp 65.0/100 | KT 65.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 51.1 (trung tính), ADX 33.3 (xu hướng tăng), CMF +0.223. Định giá: P/E 3.7x, P/B 0.56x, ROE 16.6% (điểm CB 75). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.20 | KC 10.30 | SL 8.16.
+AMS (UPCOM · Khác) — Tích cực (Tổng hợp 65.0/100 | KT 65.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 51.1 (trung tính), ADX 33.3 (xu hướng tăng), CMF +0.222. Định giá: P/E 3.7x, P/B 0.56x, ROE 16.6% (điểm CB 75). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.20 | KC 10.30 | SL 8.15.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 9.2 (0.0% 1P · -4.17% 20P) | **GTGD TB 20P:** 2.59 tỷ
+- **Giá đóng cửa:** 9.2 (0.0% 1P · -4.17% 20P) | **GTGD TB 20P:** 2.61 tỷ
 - **Điểm số:** Composite **65** (Tích cực) — KT 65 · CB 74.6 · Tổ chức 50.1
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.2 · Kháng cự 20P 10.3 · Cắt lỗ 8.16 · Mục tiêu 10.76 (R:R 1.06)
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.2 · Kháng cự 20P 10.3 · Cắt lỗ 8.15 · Mục tiêu 10.78 (R:R 1.05)
 - **Cơ bản:** P/E 3.66 · P/B 0.56 · ROE 16.59% · EPS 2477.2 · Vốn hóa 544.6 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.09 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

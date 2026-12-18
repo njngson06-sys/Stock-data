@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Hóa chất & VLXD"
 company_name: ""
-close: 12.85
-pct_1d: -1.15
-pct_5d: 3.63
-pct_20d: 4.47
-avg_val_20d: 2.66
-vol_ratio: 0.37
-rsi_14: 55.4
-mfi_14: 71.2
-cmf_20: 0.334
+close: 12.8
+pct_1d: -1.54
+pct_5d: 3.23
+pct_20d: 4.07
+avg_val_20d: 2.7
+vol_ratio: 0.72
+rsi_14: 54.2
+mfi_14: 72.1
+cmf_20: 0.315
 adx_14: 13.4
-rs_20d: 6.44
+rs_20d: 6.08
 pe: 12.39
 pb: 0.97
 eps: 1049.2
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, ht1]
 
 ## Nhận định tự động
 
-HT1 (HOSE · Hóa chất & VLXD) — Tích cực (Tổng hợp 66.0/100 | KT 80.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 55.4 (trung tính), ADX 13.4 (đi ngang), CMF +0.334. Định giá: P/E 12.4x, P/B 0.97x, ROE 7.8% (điểm CB 55). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.90 | KC 13.20 | SL 12.13. Mẫu hình: Nén BB.
+HT1 (HOSE · Hóa chất & VLXD) — Tích cực (Tổng hợp 66.0/100 | KT 80.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 54.2 (trung tính), ADX 13.4 (đi ngang), CMF +0.315. Định giá: P/E 12.4x, P/B 0.97x, ROE 7.8% (điểm CB 55). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.90 | KC 13.20 | SL 12.07. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 12.85 (-1.15% 1P · 4.47% 20P) | **GTGD TB 20P:** 2.66 tỷ
+- **Giá đóng cửa:** 12.8 (-1.54% 1P · 4.07% 20P) | **GTGD TB 20P:** 2.7 tỷ
 - **Điểm số:** Composite **66** (Tích cực) — KT 80 · CB 55.2 · Tổ chức 47.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 11.9 · Kháng cự 20P 13.2 · Cắt lỗ 12.13 · Mục tiêu 13.93 (R:R 0.49)
+- **Kế hoạch ATR:** Hỗ trợ 20P 11.9 · Kháng cự 20P 13.2 · Cắt lỗ 12.07 · Mục tiêu 13.89 (R:R 0.55)
 - **Cơ bản:** P/E 12.39 · P/B 0.97 · ROE 7.84% · EPS 1049.2 · Vốn hóa 4960.7 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P -1.89 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB

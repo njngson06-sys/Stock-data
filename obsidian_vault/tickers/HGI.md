@@ -15,7 +15,7 @@ rsi_14: 85.2
 mfi_14: 21.0
 cmf_20: 0.369
 adx_14: 88.6
-rs_20d: 0.91
+rs_20d: 0.95
 pe: null
 pb: 3.05
 eps: null

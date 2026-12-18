@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Ngân hàng TMCP Bản Việt"
-close: 11.55
-pct_1d: 3.13
-pct_5d: 11.06
-pct_20d: 13.79
-avg_val_20d: 12.6
-vol_ratio: 2.37
-rsi_14: 76.5
-mfi_14: 78.3
-cmf_20: 0.562
+close: 11.4
+pct_1d: 1.79
+pct_5d: 9.62
+pct_20d: 12.32
+avg_val_20d: 12.85
+vol_ratio: 2.73
+rsi_14: 74.7
+mfi_14: 78.9
+cmf_20: 0.479
 adx_14: 15.9
-rs_20d: 15.77
+rs_20d: 14.33
 pe: 14.97
 pb: 0.96
 eps: 756.4
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, bvb]
 
 ## Nhận định tự động
 
-BVB (HOSE · Khác) — Tích cực (Tổng hợp 65.0/100 | KT 80.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 76.5 (quá mua), ADX 15.9 (đi ngang), CMF +0.562. Định giá: P/E 15.0x, P/B 0.96x, ROE 9.4% (điểm CB 48). Tổ chức: Ngoại phiên -0.1 tỷ, 5P +1.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.85 | KC 11.90 | SL 10.99. Mẫu hình: Breakout KL, Golden Cross.
+BVB (HOSE · Khác) — Tích cực (Tổng hợp 65.0/100 | KT 80.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 74.7 (quá mua), ADX 15.9 (đi ngang), CMF +0.479. Định giá: P/E 15.0x, P/B 0.96x, ROE 9.4% (điểm CB 48). Tổ chức: Ngoại phiên -0.1 tỷ, 5P +1.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.85 | KC 11.90 | SL 10.84. Mẫu hình: Breakout KL, Golden Cross.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 11.55 (3.13% 1P · 13.79% 20P) | **GTGD TB 20P:** 12.6 tỷ
+- **Giá đóng cửa:** 11.4 (1.79% 1P · 12.32% 20P) | **GTGD TB 20P:** 12.85 tỷ
 - **Điểm số:** Composite **65** (Tích cực) — KT 80 · CB 47.8 · Tổ chức 52.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 9.85 · Kháng cự 20P 11.9 · Cắt lỗ 10.99 · Mục tiêu 12.39 (R:R 0.63)
+- **Kế hoạch ATR:** Hỗ trợ 20P 9.85 · Kháng cự 20P 11.9 · Cắt lỗ 10.84 · Mục tiêu 12.24 (R:R 0.89)
 - **Cơ bản:** P/E 14.97 · P/B 0.96 · ROE 9.43% · EPS 756.4 · Vốn hóa 10885.3 tỷ
 - **Tổ chức:** Ngoại 1P -0.1 tỷ · 5P 1.0 tỷ · 20P 3.66 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Breakout KL, Golden Cross

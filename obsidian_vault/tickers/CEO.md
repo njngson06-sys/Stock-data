@@ -9,13 +9,13 @@ close: 10.4
 pct_1d: -0.95
 pct_5d: -0.95
 pct_20d: -11.86
-avg_val_20d: 59.09
-vol_ratio: 0.14
+avg_val_20d: 59.35
+vol_ratio: 0.23
 rsi_14: 40.5
-mfi_14: 52.8
-cmf_20: -0.267
+mfi_14: 52.4
+cmf_20: -0.27
 adx_14: 32.5
-rs_20d: -9.89
+rs_20d: -9.85
 pe: 33.8
 pb: 0.99
 eps: 310.7
@@ -43,11 +43,11 @@ tags: [chung-khoan, quantpulse, ceo]
 
 ## Nhận định tự động
 
-CEO (HNX · Khác) — Tiêu cực (Tổng hợp 27.0/100 | KT 19.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.5 (trung tính), ADX 32.5 (xu hướng giảm), CMF -0.267. Định giá: P/E 33.8x, P/B 0.99x, ROE 2.8% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +2.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.20 | KC 11.90 | SL 9.50. Mẫu hình: Nén BB.
+CEO (HNX · Khác) — Tiêu cực (Tổng hợp 27.0/100 | KT 19.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.5 (trung tính), ADX 32.5 (xu hướng giảm), CMF -0.270. Định giá: P/E 33.8x, P/B 0.99x, ROE 2.8% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +2.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.20 | KC 11.90 | SL 9.50. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.4 (-0.95% 1P · -11.86% 20P) | **GTGD TB 20P:** 59.09 tỷ
+- **Giá đóng cửa:** 10.4 (-0.95% 1P · -11.86% 20P) | **GTGD TB 20P:** 59.35 tỷ
 - **Điểm số:** Composite **27** (Tiêu cực) — KT 19 · CB 23.9 · Tổ chức 53.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 10.2 · Kháng cự 20P 11.9 · Cắt lỗ 9.5 · Mục tiêu 11.75 (R:R 1.67)
 - **Cơ bản:** P/E 33.8 · P/B 0.99 · ROE 2.84% · EPS 310.7 · Vốn hóa 6255.6 tỷ

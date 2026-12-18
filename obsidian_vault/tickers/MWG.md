@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "HOSE"
 sector: "Bán lẻ"
 company_name: "Công ty Cổ phần đầu tư Thế giới di động"
-close: 69.7
-pct_1d: 0.14
-pct_5d: 0.58
-pct_20d: -3.33
-avg_val_20d: 170.72
-vol_ratio: 0.11
-rsi_14: 45.8
-mfi_14: 68.3
-cmf_20: 0.01
-adx_14: 22.7
-rs_20d: -1.36
+close: 69.5
+pct_1d: -0.14
+pct_5d: 0.29
+pct_20d: -3.61
+avg_val_20d: 172.22
+vol_ratio: 0.28
+rsi_14: 44.8
+mfi_14: 67.4
+cmf_20: 0.001
+adx_14: 22.8
+rs_20d: -1.59
 pe: 9.19
 pb: 2.25
 eps: 7576.1
@@ -28,11 +28,11 @@ foreign_net_5d_bn: 0.19
 foreign_net_20d_bn: -0.28
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 48
+quant_score: 42
 fundamental_score: 85.1
 inst_flow_score: 50.0
-composite_score: 60
-composite_badge: "Tích cực"
+composite_score: 57
+composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, mwg]
 ---
@@ -43,20 +43,20 @@ tags: [chung-khoan, quantpulse, mwg]
 
 ## Nhận định tự động
 
-MWG (HOSE · Bán lẻ) — Tích cực (Tổng hợp 60.0/100 | KT 48.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 45.8 (trung tính), ADX 22.7 (xu hướng yếu), CMF +0.010. Định giá: P/E 9.2x, P/B 2.25x, ROE 29.5% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 67.00 | KC 71.80 | SL 66.87.
+MWG (HOSE · Bán lẻ) — Trung tính (Tổng hợp 57.0/100 | KT 42.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.8 (trung tính), ADX 22.8 (xu hướng yếu), CMF +0.001. Định giá: P/E 9.2x, P/B 2.25x, ROE 29.5% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 67.00 | KC 71.80 | SL 66.66.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 69.7 (0.14% 1P · -3.33% 20P) | **GTGD TB 20P:** 170.72 tỷ
-- **Điểm số:** Composite **60** (Tích cực) — KT 48 · CB 85.1 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 67.0 · Kháng cự 20P 71.8 · Cắt lỗ 66.87 · Mục tiêu 73.94 (R:R 0.74)
+- **Giá đóng cửa:** 69.5 (-0.14% 1P · -3.61% 20P) | **GTGD TB 20P:** 172.22 tỷ
+- **Điểm số:** Composite **57** (Trung tính) — KT 42 · CB 85.1 · Tổ chức 50.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 67.0 · Kháng cự 20P 71.8 · Cắt lỗ 66.66 · Mục tiêu 73.77 (R:R 0.81)
 - **Cơ bản:** P/E 9.19 · P/B 2.25 · ROE 29.47% · EPS 7576.1 · Vốn hóa 102708.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.19 tỷ · 20P -0.28 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Tin tức gần đây
 
-- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock TT · 2026-12-17 19:01 · Trung tính)*
+- [Theo dấu dòng tiền cá mập 17/12: Tự doanh gom GEX, bán mạnh bộ đôi MWG và FRT](http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1712-tu-doanh-gom-gex-ban-manh-bo-doi-mwg-va-frt-830-1525025.htm) *(Vietstock · 2026-12-17 19:01 · Trung tính)*
 - [Cuộc đua mở rộng chuỗi bán lẻ năm 2027: MWG, FRT có gì đáng chú ý?](https://cafef.vn/cuoc-dua-mo-rong-chuoi-ban-le-nam-2027-mwg-frt-co-gi-dang-chu-y-188261216213622438.chn) *(CafeF · 2026-12-17 00:01 · Tích cực)*
 - [CDH Investments sẽ mua tối đa 10% cổ phần chuỗi điện máy tại Indonesia của MWG](https://cafef.vn/cdh-investments-se-mua-toi-da-10-co-phan-chuoi-dien-may-tai-indonesia-cua-mwg-188261216195529041.chn) *(CafeF · 2026-12-16 19:55 · Trung tính)*
 

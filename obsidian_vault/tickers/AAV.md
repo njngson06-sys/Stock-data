@@ -5,17 +5,17 @@ date: "2026-12-18"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần AAV Group"
-close: 2.3
-pct_1d: 4.55
-pct_5d: -17.86
-pct_20d: -51.06
-avg_val_20d: 3.47
-vol_ratio: 0.04
-rsi_14: 22.2
-mfi_14: 11.1
-cmf_20: 0.782
+close: 2.2
+pct_1d: 0.0
+pct_5d: -21.43
+pct_20d: -53.19
+avg_val_20d: 3.5
+vol_ratio: 0.25
+rsi_14: 18.6
+mfi_14: 17.4
+cmf_20: 0.759
 adx_14: 72.2
-rs_20d: -49.09
+rs_20d: -51.17
 pe: 16.37
 pb: 0.22
 eps: -1066.3
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, aav]
 
 ## Nhận định tự động
 
-AAV (UPCOM · Khác) — Thận trọng (Tổng hợp 39.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 22.2 (quá bán), ADX 72.2 (xu hướng giảm), CMF +0.782. Định giá: P/E 16.4x, P/B 0.22x, ROE -9.8% (điểm CB 30). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.10 | KC 4.00 | SL 1.69. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
+AAV (UPCOM · Khác) — Thận trọng (Tổng hợp 39.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 18.6 (quá bán), ADX 72.2 (xu hướng giảm), CMF +0.759. Định giá: P/E 16.4x, P/B 0.22x, ROE -9.8% (điểm CB 30). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.10 | KC 4.00 | SL 1.56. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 2.3 (4.55% 1P · -51.06% 20P) | **GTGD TB 20P:** 3.47 tỷ
+- **Giá đóng cửa:** 2.2 (0.0% 1P · -53.19% 20P) | **GTGD TB 20P:** 3.5 tỷ
 - **Điểm số:** Composite **39** (Thận trọng) — KT 40 · CB 29.9 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 2.1 · Kháng cự 20P 4.0 · Cắt lỗ 1.69 · Mục tiêu 3.22 (R:R 2.78)
+- **Kế hoạch ATR:** Hỗ trợ 20P 2.1 · Kháng cự 20P 4.0 · Cắt lỗ 1.56 · Mục tiêu 3.16 (R:R 2.81)
 - **Cơ bản:** P/E 16.37 · P/B 0.22 · ROE -9.82% · EPS -1066.3 · Vốn hóa 150.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.01 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI, Phân kỳ dương RSI
