@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Tập đoàn Đạt Phương"
-close: 27.5
-pct_1d: -2.65
-pct_5d: -2.65
-pct_20d: -14.6
-avg_val_20d: 11.39
-vol_ratio: 0.56
-rsi_14: 38.1
-mfi_14: 43.1
-cmf_20: -0.051
-adx_14: 29.0
-rs_20d: -11.07
+close: 27.35
+pct_1d: -3.19
+pct_5d: -3.19
+pct_20d: -15.06
+avg_val_20d: 11.77
+vol_ratio: 1.24
+rsi_14: 37.5
+mfi_14: 40.9
+cmf_20: -0.045
+adx_14: 29.3
+rs_20d: -10.91
 pe: 8.0
 pb: 1.09
 eps: 3530.4
@@ -23,15 +23,15 @@ roe: 12.47
 roa: 4.59
 market_cap: 3350.1
 dividend_yield: 4.56
-foreign_net_bn: -0.78
-foreign_net_5d_bn: -0.85
-foreign_net_20d_bn: 5.11
+foreign_net_bn: -0.5
+foreign_net_5d_bn: -0.56
+foreign_net_20d_bn: 5.4
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 17
+quant_score: 21
 fundamental_score: 76.1
-inst_flow_score: 50.0
-composite_score: 41
+inst_flow_score: 50.5
+composite_score: 43
 composite_badge: "Thận trọng"
 patterns: ""
 tags: [chung-khoan, quantpulse, dpg]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, dpg]
 
 ## Nhận định tự động
 
-DPG (HOSE · Khác) — Thận trọng (Tổng hợp 41.0/100 | KT 17.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 38.1 (trung tính), ADX 29.0 (xu hướng giảm), CMF -0.051. Định giá: P/E 8.0x, P/B 1.09x, ROE 12.5% (điểm CB 76). Tổ chức: Ngoại phiên -0.8 tỷ, 5P -0.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 27.30 | KC 32.20 | SL 25.41.
+DPG (HOSE · Khác) — Thận trọng (Tổng hợp 43.0/100 | KT 21.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.5 (trung tính), ADX 29.3 (xu hướng giảm), CMF -0.045. Định giá: P/E 8.0x, P/B 1.09x, ROE 12.5% (điểm CB 76). Tổ chức: Ngoại phiên -0.5 tỷ, 5P -0.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.80 | KC 32.20 | SL 25.18.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 27.5 (-2.65% 1P · -14.6% 20P) | **GTGD TB 20P:** 11.39 tỷ
-- **Điểm số:** Composite **41** (Thận trọng) — KT 17 · CB 76.1 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 27.3 · Kháng cự 20P 32.2 · Cắt lỗ 25.41 · Mục tiêu 30.64 (R:R 2.24)
+- **Giá đóng cửa:** 27.35 (-3.19% 1P · -15.06% 20P) | **GTGD TB 20P:** 11.77 tỷ
+- **Điểm số:** Composite **43** (Thận trọng) — KT 21 · CB 76.1 · Tổ chức 50.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 26.8 · Kháng cự 20P 32.2 · Cắt lỗ 25.18 · Mục tiêu 30.6 (R:R 2.24)
 - **Cơ bản:** P/E 8.0 · P/B 1.09 · ROE 12.47% · EPS 3530.4 · Vốn hóa 3350.1 tỷ
-- **Tổ chức:** Ngoại 1P -0.78 tỷ · 5P -0.85 tỷ · 20P 5.11 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -0.5 tỷ · 5P -0.56 tỷ · 20P 5.4 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

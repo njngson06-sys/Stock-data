@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Xây dựng & Hạ tầng"
 company_name: "Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh"
-close: 11.25
-pct_1d: -3.02
-pct_5d: -4.66
-pct_20d: -15.09
-avg_val_20d: 110.97
-vol_ratio: 0.64
-rsi_14: 30.9
-mfi_14: 38.2
-cmf_20: -0.348
-adx_14: 35.0
-rs_20d: -11.56
+close: 10.95
+pct_1d: -5.6
+pct_5d: -7.2
+pct_20d: -17.36
+avg_val_20d: 116.15
+vol_ratio: 1.61
+rsi_14: 28.0
+mfi_14: 35.2
+cmf_20: -0.368
+adx_14: 35.5
+rs_20d: -13.21
 pe: 73.79
 pb: 0.8
 eps: 157.2
@@ -23,17 +23,17 @@ roe: 0.84
 roa: 0.26
 market_cap: 7783.4
 dividend_yield: 0.34
-foreign_net_bn: -11.65
-foreign_net_5d_bn: -16.34
-foreign_net_20d_bn: 26.99
+foreign_net_bn: -15.6
+foreign_net_5d_bn: -20.29
+foreign_net_20d_bn: 23.04
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 11
+quant_score: 12
 fundamental_score: 20.9
-inst_flow_score: 48.1
-composite_score: 21
+inst_flow_score: 47.5
+composite_score: 22
 composite_badge: "Tiêu cực"
-patterns: ""
+patterns: "Quá bán RSI"
 tags: [chung-khoan, quantpulse, cii]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, cii]
 
 ## Nhận định tự động
 
-CII (HOSE · Xây dựng & Hạ tầng) — Tiêu cực (Tổng hợp 21.0/100 | KT 11.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 30.9 (trung tính), ADX 35.0 (xu hướng giảm), CMF -0.348. Định giá: P/E 73.8x, P/B 0.80x, ROE 0.8% (điểm CB 21). Tổ chức: Ngoại phiên -11.6 tỷ, 5P -16.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.20 | KC 13.85 | SL 10.33.
+CII (HOSE · Xây dựng & Hạ tầng) — Tiêu cực (Tổng hợp 22.0/100 | KT 12.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.0 (quá bán), ADX 35.5 (xu hướng giảm), CMF -0.368. Định giá: P/E 73.8x, P/B 0.80x, ROE 0.8% (điểm CB 21). Tổ chức: Ngoại phiên -15.6 tỷ, 5P -20.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.85 | KC 13.85 | SL 9.98. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 11.25 (-3.02% 1P · -15.09% 20P) | **GTGD TB 20P:** 110.97 tỷ
-- **Điểm số:** Composite **21** (Tiêu cực) — KT 11 · CB 20.9 · Tổ chức 48.1
-- **Kế hoạch ATR:** Hỗ trợ 20P 11.2 · Kháng cự 20P 13.85 · Cắt lỗ 10.33 · Mục tiêu 12.63 (R:R 2.83)
+- **Giá đóng cửa:** 10.95 (-5.6% 1P · -17.36% 20P) | **GTGD TB 20P:** 116.15 tỷ
+- **Điểm số:** Composite **22** (Tiêu cực) — KT 12 · CB 20.9 · Tổ chức 47.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 10.85 · Kháng cự 20P 13.85 · Cắt lỗ 9.98 · Mục tiêu 12.4 (R:R 2.99)
 - **Cơ bản:** P/E 73.79 · P/B 0.8 · ROE 0.84% · EPS 157.2 · Vốn hóa 7783.4 tỷ
-- **Tổ chức:** Ngoại 1P -11.65 tỷ · 5P -16.34 tỷ · 20P 26.99 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Không có
+- **Tổ chức:** Ngoại 1P -15.6 tỷ · 5P -20.29 tỷ · 20P 23.04 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Quá bán RSI
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

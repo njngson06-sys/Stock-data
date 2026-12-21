@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN THỰC PHẨM HỒNG HÀ"
-close: 3.33
-pct_1d: -2.35
-pct_5d: 0.91
-pct_20d: -48.61
-avg_val_20d: 2.47
-vol_ratio: 0.35
-rsi_14: 28.8
-mfi_14: 63.9
-cmf_20: 0.094
-adx_14: 45.1
-rs_20d: -45.08
+close: 3.3
+pct_1d: -3.23
+pct_5d: 0.0
+pct_20d: -49.07
+avg_val_20d: 2.55
+vol_ratio: 1.04
+rsi_14: 28.5
+mfi_14: 61.0
+cmf_20: 0.071
+adx_14: 45.2
+rs_20d: -44.92
 pe: 91.73
 pb: 0.3
 eps: -79.2
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, hsl]
 
 ## Nhận định tự động
 
-HSL (HOSE · Khác) — Thận trọng (Tổng hợp 36.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.8 (quá bán), ADX 45.1 (xu hướng giảm), CMF +0.094. Định giá: P/E 91.7x, P/B 0.30x, ROE -0.7% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.75 | KC 6.03 | SL 2.76. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
+HSL (HOSE · Khác) — Thận trọng (Tổng hợp 36.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.5 (quá bán), ADX 45.2 (xu hướng giảm), CMF +0.071. Định giá: P/E 91.7x, P/B 0.30x, ROE -0.7% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.75 | KC 6.03 | SL 2.72. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 3.33 (-2.35% 1P · -48.61% 20P) | **GTGD TB 20P:** 2.47 tỷ
+- **Giá đóng cửa:** 3.3 (-3.23% 1P · -49.07% 20P) | **GTGD TB 20P:** 2.55 tỷ
 - **Điểm số:** Composite **36** (Thận trọng) — KT 40 · CB 20.9 · Tổ chức 50.2
-- **Kế hoạch ATR:** Hỗ trợ 20P 2.75 · Kháng cự 20P 6.03 · Cắt lỗ 2.76 · Mục tiêu 4.19 (R:R 4.72)
+- **Kế hoạch ATR:** Hỗ trợ 20P 2.75 · Kháng cự 20P 6.03 · Cắt lỗ 2.72 · Mục tiêu 4.17 (R:R 4.7)
 - **Cơ bản:** P/E 91.73 · P/B 0.3 · ROE -0.68% · EPS -79.2 · Vốn hóa 131.5 tỷ
 - **Tổ chức:** Ngoại 1P 0.01 tỷ · 5P 0.02 tỷ · 20P 0.02 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI, Phân kỳ dương RSI

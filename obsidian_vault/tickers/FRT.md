@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Bán lẻ"
 company_name: "Công ty cổ phần Bán lẻ Kỹ thuật số FPT"
-close: 148.6
-pct_1d: -2.3
-pct_5d: -2.62
-pct_20d: 0.41
-avg_val_20d: 66.18
-vol_ratio: 0.48
-rsi_14: 46.2
-mfi_14: 44.9
-cmf_20: 0.342
+close: 146.8
+pct_1d: -3.48
+pct_5d: -3.8
+pct_20d: -0.81
+avg_val_20d: 67.53
+vol_ratio: 0.9
+rsi_14: 43.4
+mfi_14: 43.7
+cmf_20: 0.298
 adx_14: 13.9
-rs_20d: 3.94
+rs_20d: 3.34
 pe: 20.02
 pb: 5.19
 eps: 7598.2
@@ -23,15 +23,15 @@ roe: 25.36
 roa: 5.34
 market_cap: 27197.8
 dividend_yield: 0.0
-foreign_net_bn: -6.18
-foreign_net_5d_bn: -53.17
-foreign_net_20d_bn: 43.58
+foreign_net_bn: -6.02
+foreign_net_5d_bn: -53.01
+foreign_net_20d_bn: 43.74
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 60
+quant_score: 54
 fundamental_score: 56.7
-inst_flow_score: 37.5
-composite_score: 55
+inst_flow_score: 37.8
+composite_score: 52
 composite_badge: "Trung tính"
 patterns: "Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, frt]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, frt]
 
 ## Nhận định tự động
 
-FRT (HOSE · Bán lẻ) — Trung tính (Tổng hợp 55.0/100 | KT 60.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 46.2 (trung tính), ADX 13.9 (đi ngang), CMF +0.342. Định giá: P/E 20.0x, P/B 5.19x, ROE 25.4% (điểm CB 57). Tổ chức: Ngoại phiên -6.2 tỷ, 5P -53.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 138.00 | KC 163.80 | SL 137.75. Mẫu hình: Ngoại xả mạnh.
+FRT (HOSE · Bán lẻ) — Trung tính (Tổng hợp 52.0/100 | KT 54.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 43.4 (trung tính), ADX 13.9 (đi ngang), CMF +0.298. Định giá: P/E 20.0x, P/B 5.19x, ROE 25.4% (điểm CB 57). Tổ chức: Ngoại phiên -6.0 tỷ, 5P -53.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 138.00 | KC 163.80 | SL 135.93. Mẫu hình: Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 148.6 (-2.3% 1P · 0.41% 20P) | **GTGD TB 20P:** 66.18 tỷ
-- **Điểm số:** Composite **55** (Trung tính) — KT 60 · CB 56.7 · Tổ chức 37.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 138.0 · Kháng cự 20P 163.8 · Cắt lỗ 137.75 · Mục tiêu 164.88 (R:R 1.4)
+- **Giá đóng cửa:** 146.8 (-3.48% 1P · -0.81% 20P) | **GTGD TB 20P:** 67.53 tỷ
+- **Điểm số:** Composite **52** (Trung tính) — KT 54 · CB 56.7 · Tổ chức 37.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 138.0 · Kháng cự 20P 163.8 · Cắt lỗ 135.93 · Mục tiêu 163.1 (R:R 1.56)
 - **Cơ bản:** P/E 20.02 · P/B 5.19 · ROE 25.36% · EPS 7598.2 · Vốn hóa 27197.8 tỷ
-- **Tổ chức:** Ngoại 1P -6.18 tỷ · 5P -53.17 tỷ · 20P 43.58 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -6.02 tỷ · 5P -53.01 tỷ · 20P 43.74 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Ngoại xả mạnh
 
 ## Tin tức gần đây

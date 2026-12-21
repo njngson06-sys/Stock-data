@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VIX"
-close: 11.7
-pct_1d: -0.43
-pct_5d: -1.27
-pct_20d: -7.87
-avg_val_20d: 298.88
-vol_ratio: 0.53
-rsi_14: 42.4
-mfi_14: 48.1
-cmf_20: -0.415
-adx_14: 22.0
-rs_20d: -4.34
+close: 11.5
+pct_1d: -2.13
+pct_5d: -2.95
+pct_20d: -9.45
+avg_val_20d: 307.46
+vol_ratio: 1.1
+rsi_14: 39.3
+mfi_14: 46.0
+cmf_20: -0.444
+adx_14: 22.3
+rs_20d: -5.3
 pe: 18.05
 pb: 0.92
 eps: 651.0
@@ -23,17 +23,17 @@ roe: 6.5
 roa: 4.82
 market_cap: 30230.3
 dividend_yield: 0.0
-foreign_net_bn: -2.34
-foreign_net_5d_bn: 51.31
-foreign_net_20d_bn: -128.59
+foreign_net_bn: 3.79
+foreign_net_5d_bn: 57.44
+foreign_net_20d_bn: -122.46
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 27
+quant_score: 15
 fundamental_score: 46.3
-inst_flow_score: 51.8
-composite_score: 38
+inst_flow_score: 52.2
+composite_score: 32
 composite_badge: "Thận trọng"
-patterns: "Nén BB"
+patterns: "MACD cắt xuống, Nén BB"
 tags: [chung-khoan, quantpulse, vix]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, vix]
 
 ## Nhận định tự động
 
-VIX (HOSE · Khác) — Thận trọng (Tổng hợp 38.0/100 | KT 27.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.4 (trung tính), ADX 22.0 (xu hướng yếu), CMF -0.415. Định giá: P/E 18.1x, P/B 0.92x, ROE 6.5% (điểm CB 46). Tổ chức: Ngoại phiên -2.3 tỷ, 5P +51.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.25 | KC 12.85 | SL 10.92. Mẫu hình: Nén BB.
+VIX (HOSE · Khác) — Thận trọng (Tổng hợp 32.0/100 | KT 15.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 39.3 (trung tính), ADX 22.3 (xu hướng yếu), CMF -0.444. Định giá: P/E 18.1x, P/B 0.92x, ROE 6.5% (điểm CB 46). Tổ chức: Ngoại phiên +3.8 tỷ, 5P +57.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.25 | KC 12.85 | SL 10.71. Mẫu hình: MACD cắt xuống, Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 11.7 (-0.43% 1P · -7.87% 20P) | **GTGD TB 20P:** 298.88 tỷ
-- **Điểm số:** Composite **38** (Thận trọng) — KT 27 · CB 46.3 · Tổ chức 51.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 11.25 · Kháng cự 20P 12.85 · Cắt lỗ 10.92 · Mục tiêu 12.86 (R:R 1.48)
+- **Giá đóng cửa:** 11.5 (-2.13% 1P · -9.45% 20P) | **GTGD TB 20P:** 307.46 tỷ
+- **Điểm số:** Composite **32** (Thận trọng) — KT 15 · CB 46.3 · Tổ chức 52.2
+- **Kế hoạch ATR:** Hỗ trợ 20P 11.25 · Kháng cự 20P 12.85 · Cắt lỗ 10.71 · Mục tiêu 12.69 (R:R 1.71)
 - **Cơ bản:** P/E 18.05 · P/B 0.92 · ROE 6.5% · EPS 651.0 · Vốn hóa 30230.3 tỷ
-- **Tổ chức:** Ngoại 1P -2.34 tỷ · 5P 51.31 tỷ · 20P -128.59 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Nén BB
+- **Tổ chức:** Ngoại 1P 3.79 tỷ · 5P 57.44 tỷ · 20P -122.46 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** MACD cắt xuống, Nén BB
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

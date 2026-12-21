@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Ngân hàng"
 company_name: "Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam"
-close: 33.6
-pct_1d: -1.75
-pct_5d: 0.3
-pct_20d: -1.9
-avg_val_20d: 55.1
-vol_ratio: 0.66
-rsi_14: 43.6
-mfi_14: 58.8
-cmf_20: -0.11
-adx_14: 23.8
-rs_20d: 1.63
+close: 33.0
+pct_1d: -3.51
+pct_5d: -1.49
+pct_20d: -3.65
+avg_val_20d: 56.79
+vol_ratio: 1.26
+rsi_14: 40.4
+mfi_14: 56.1
+cmf_20: -0.15
+adx_14: 24.2
+rs_20d: 0.5
 pe: 8.45
 pb: 2.19
 eps: 4047.8
@@ -23,16 +23,16 @@ roe: 26.32
 roa: 1.99
 market_cap: 102165.0
 dividend_yield: 8.77
-foreign_net_bn: -16.32
-foreign_net_5d_bn: -50.85
-foreign_net_20d_bn: -6.11
+foreign_net_bn: -26.5
+foreign_net_5d_bn: -61.03
+foreign_net_20d_bn: -16.29
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 31
+quant_score: 24
 fundamental_score: 86.6
-inst_flow_score: 33.1
-composite_score: 48
-composite_badge: "Trung tính"
+inst_flow_score: 29.8
+composite_score: 44
+composite_badge: "Thận trọng"
 patterns: "Nén BB, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, lpb]
 ---
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, lpb]
 
 ## Nhận định tự động
 
-LPB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 48.0/100 | KT 31.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 43.6 (trung tính), ADX 23.8 (xu hướng yếu), CMF -0.110. Định giá: P/E 8.4x, P/B 2.19x, ROE 26.3% (điểm CB 87). Tổ chức: Ngoại phiên -16.3 tỷ, 5P -50.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 32.00 | KC 35.30 | SL 31.38. Mẫu hình: Nén BB, Ngoại xả mạnh.
+LPB (HOSE · Ngân hàng) — Thận trọng (Tổng hợp 44.0/100 | KT 24.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.4 (trung tính), ADX 24.2 (xu hướng yếu), CMF -0.150. Định giá: P/E 8.4x, P/B 2.19x, ROE 26.3% (điểm CB 87). Tổ chức: Ngoại phiên -26.5 tỷ, 5P -61.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 32.00 | KC 35.30 | SL 30.72. Mẫu hình: Nén BB, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 33.6 (-1.75% 1P · -1.9% 20P) | **GTGD TB 20P:** 55.1 tỷ
-- **Điểm số:** Composite **48** (Trung tính) — KT 31 · CB 86.6 · Tổ chức 33.1
-- **Kế hoạch ATR:** Hỗ trợ 20P 32.0 · Kháng cự 20P 35.3 · Cắt lỗ 31.38 · Mục tiêu 36.92 (R:R 0.77)
+- **Giá đóng cửa:** 33.0 (-3.51% 1P · -3.65% 20P) | **GTGD TB 20P:** 56.79 tỷ
+- **Điểm số:** Composite **44** (Thận trọng) — KT 24 · CB 86.6 · Tổ chức 29.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 32.0 · Kháng cự 20P 35.3 · Cắt lỗ 30.72 · Mục tiêu 36.42 (R:R 1.01)
 - **Cơ bản:** P/E 8.45 · P/B 2.19 · ROE 26.32% · EPS 4047.8 · Vốn hóa 102165.0 tỷ
-- **Tổ chức:** Ngoại 1P -16.32 tỷ · 5P -50.85 tỷ · 20P -6.11 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -26.5 tỷ · 5P -61.03 tỷ · 20P -16.29 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB, Ngoại xả mạnh
 
 ## Tin tức gần đây

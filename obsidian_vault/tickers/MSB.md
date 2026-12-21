@@ -9,13 +9,13 @@ close: 15.95
 pct_1d: 0.31
 pct_5d: 0.95
 pct_20d: 4.1
-avg_val_20d: 121.33
-vol_ratio: 0.47
+avg_val_20d: 123.61
+vol_ratio: 0.81
 rsi_14: 68.7
-mfi_14: 53.6
-cmf_20: 0.664
+mfi_14: 54.9
+cmf_20: 0.656
 adx_14: 24.6
-rs_20d: 7.63
+rs_20d: 8.25
 pe: 11.88
 pb: 1.59
 eps: 1673.4
@@ -23,15 +23,15 @@ roe: 14.3
 roa: 1.52
 market_cap: 74412.0
 dividend_yield: 0.0
-foreign_net_bn: -12.13
-foreign_net_5d_bn: -126.4
-foreign_net_20d_bn: -303.08
+foreign_net_bn: -23.51
+foreign_net_5d_bn: -137.79
+foreign_net_20d_bn: -314.46
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 85
+quant_score: 86
 fundamental_score: 53.7
-inst_flow_score: 23.8
-composite_score: 63
+inst_flow_score: 22.3
+composite_score: 64
 composite_badge: "Tích cực"
 patterns: "Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, msb]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, msb]
 
 ## Nhận định tự động
 
-MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 63.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 68.7 (trung tính), ADX 24.6 (xu hướng yếu), CMF +0.664. Định giá: P/E 11.9x, P/B 1.59x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên -12.1 tỷ, 5P -126.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 16.05 | SL 15.32. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
+MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 64.0/100 | KT 86.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 68.7 (trung tính), ADX 24.6 (xu hướng yếu), CMF +0.656. Định giá: P/E 11.9x, P/B 1.59x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên -23.5 tỷ, 5P -137.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 16.05 | SL 15.32. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 15.95 (0.31% 1P · 4.1% 20P) | **GTGD TB 20P:** 121.33 tỷ
-- **Điểm số:** Composite **63** (Tích cực) — KT 85 · CB 53.7 · Tổ chức 23.8
+- **Giá đóng cửa:** 15.95 (0.31% 1P · 4.1% 20P) | **GTGD TB 20P:** 123.61 tỷ
+- **Điểm số:** Composite **64** (Tích cực) — KT 86 · CB 53.7 · Tổ chức 22.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 16.05 · Cắt lỗ 15.32 · Mục tiêu 16.9 (R:R 1.5)
 - **Cơ bản:** P/E 11.88 · P/B 1.59 · ROE 14.3% · EPS 1673.4 · Vốn hóa 74412.0 tỷ
-- **Tổ chức:** Ngoại 1P -12.13 tỷ · 5P -126.4 tỷ · 20P -303.08 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -23.51 tỷ · 5P -137.79 tỷ · 20P -314.46 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh
 
 ## Tin tức gần đây

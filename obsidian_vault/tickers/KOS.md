@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Bất động sản"
 company_name: "Công ty cổ phần Kosy"
-close: 2.69
-pct_1d: -6.27
-pct_5d: 13.5
-pct_20d: -5.94
-avg_val_20d: 8.73
-vol_ratio: 0.71
-rsi_14: 33.5
-mfi_14: 56.5
-cmf_20: -0.091
+close: 2.67
+pct_1d: -6.97
+pct_5d: 12.66
+pct_20d: -6.64
+avg_val_20d: 8.86
+vol_ratio: 0.98
+rsi_14: 33.2
+mfi_14: 55.3
+cmf_20: -0.11
 adx_14: 63.5
-rs_20d: -2.41
+rs_20d: -2.49
 pe: 37.21
 pb: 0.26
 eps: 77.1
@@ -23,14 +23,14 @@ roe: 0.71
 roa: 0.34
 market_cap: 621.3
 dividend_yield: 0.0
-foreign_net_bn: -1.67
-foreign_net_5d_bn: -1.88
-foreign_net_20d_bn: -2.45
+foreign_net_bn: -1.77
+foreign_net_5d_bn: -1.98
+foreign_net_20d_bn: -2.55
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 31
 fundamental_score: 20.9
-inst_flow_score: 45.3
+inst_flow_score: 45.1
 composite_score: 31
 composite_badge: "Thận trọng"
 patterns: ""
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, kos]
 
 ## Nhận định tự động
 
-KOS (HOSE · Bất động sản) — Thận trọng (Tổng hợp 31.0/100 | KT 31.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 33.5 (trung tính), ADX 63.5 (xu hướng giảm), CMF -0.091. Định giá: P/E 37.2x, P/B 0.26x, ROE 0.7% (điểm CB 21). Tổ chức: Ngoại phiên -1.7 tỷ, 5P -1.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.23 | KC 2.92 | SL 2.26.
+KOS (HOSE · Bất động sản) — Thận trọng (Tổng hợp 31.0/100 | KT 31.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 33.2 (trung tính), ADX 63.5 (xu hướng giảm), CMF -0.110. Định giá: P/E 37.2x, P/B 0.26x, ROE 0.7% (điểm CB 21). Tổ chức: Ngoại phiên -1.8 tỷ, 5P -2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.23 | KC 2.92 | SL 2.24.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 2.69 (-6.27% 1P · -5.94% 20P) | **GTGD TB 20P:** 8.73 tỷ
-- **Điểm số:** Composite **31** (Thận trọng) — KT 31 · CB 20.9 · Tổ chức 45.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 2.23 · Kháng cự 20P 2.92 · Cắt lỗ 2.26 · Mục tiêu 3.33 (R:R 0.54)
+- **Giá đóng cửa:** 2.67 (-6.97% 1P · -6.64% 20P) | **GTGD TB 20P:** 8.86 tỷ
+- **Điểm số:** Composite **31** (Thận trọng) — KT 31 · CB 20.9 · Tổ chức 45.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 2.23 · Kháng cự 20P 2.92 · Cắt lỗ 2.24 · Mục tiêu 3.31 (R:R 0.59)
 - **Cơ bản:** P/E 37.21 · P/B 0.26 · ROE 0.71% · EPS 77.1 · Vốn hóa 621.3 tỷ
-- **Tổ chức:** Ngoại 1P -1.67 tỷ · 5P -1.88 tỷ · 20P -2.45 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -1.77 tỷ · 5P -1.98 tỷ · 20P -2.55 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

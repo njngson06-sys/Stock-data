@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Nông nghiệp BAF Việt Nam"
-close: 30.5
-pct_1d: -0.65
-pct_5d: 0.0
-pct_20d: -0.97
-avg_val_20d: 25.76
-vol_ratio: 0.47
-rsi_14: 46.7
-mfi_14: 36.3
-cmf_20: 0.412
+close: 30.6
+pct_1d: -0.33
+pct_5d: 0.33
+pct_20d: -0.65
+avg_val_20d: 26.02
+vol_ratio: 0.66
+rsi_14: 48.9
+mfi_14: 35.6
+cmf_20: 0.427
 adx_14: 33.7
-rs_20d: 2.56
+rs_20d: 3.5
 pe: 136.91
 pb: 2.53
 eps: 253.4
@@ -23,15 +23,15 @@ roe: 2.16
 roa: 0.77
 market_cap: 12657.7
 dividend_yield: 0.0
-foreign_net_bn: -0.9
-foreign_net_5d_bn: -15.38
-foreign_net_20d_bn: -58.12
+foreign_net_bn: -1.15
+foreign_net_5d_bn: -15.62
+foreign_net_20d_bn: -58.37
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 59
+quant_score: 63
 fundamental_score: 11.9
 inst_flow_score: 32.5
-composite_score: 40
+composite_score: 42
 composite_badge: "Thận trọng"
 patterns: "Nén BB, Gần đỉnh 52T, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, baf]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, baf]
 
 ## Nhận định tự động
 
-BAF (HOSE · Khác) — Thận trọng (Tổng hợp 40.0/100 | KT 59.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 46.7 (trung tính), ADX 33.7 (xu hướng giảm), CMF +0.412. Định giá: P/E 136.9x, P/B 2.53x, ROE 2.2% (điểm CB 12). Tổ chức: Ngoại phiên -0.9 tỷ, 5P -15.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 29.50 | KC 31.05 | SL 29.61. Mẫu hình: Nén BB, Gần đỉnh 52T, Ngoại xả mạnh.
+BAF (HOSE · Khác) — Thận trọng (Tổng hợp 42.0/100 | KT 63.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 48.9 (trung tính), ADX 33.7 (xu hướng giảm), CMF +0.427. Định giá: P/E 136.9x, P/B 2.53x, ROE 2.2% (điểm CB 12). Tổ chức: Ngoại phiên -1.2 tỷ, 5P -15.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 29.50 | KC 31.05 | SL 29.71. Mẫu hình: Nén BB, Gần đỉnh 52T, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 30.5 (-0.65% 1P · -0.97% 20P) | **GTGD TB 20P:** 25.76 tỷ
-- **Điểm số:** Composite **40** (Thận trọng) — KT 59 · CB 11.9 · Tổ chức 32.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 29.5 · Kháng cự 20P 31.05 · Cắt lỗ 29.61 · Mục tiêu 31.84 (R:R 0.62)
+- **Giá đóng cửa:** 30.6 (-0.33% 1P · -0.65% 20P) | **GTGD TB 20P:** 26.02 tỷ
+- **Điểm số:** Composite **42** (Thận trọng) — KT 63 · CB 11.9 · Tổ chức 32.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 29.5 · Kháng cự 20P 31.05 · Cắt lỗ 29.71 · Mục tiêu 31.94 (R:R 0.5)
 - **Cơ bản:** P/E 136.91 · P/B 2.53 · ROE 2.16% · EPS 253.4 · Vốn hóa 12657.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.9 tỷ · 5P -15.38 tỷ · 20P -58.12 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -1.15 tỷ · 5P -15.62 tỷ · 20P -58.37 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB, Gần đỉnh 52T, Ngoại xả mạnh
 
 ## Ghi chú cá nhân

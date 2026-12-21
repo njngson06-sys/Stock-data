@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công Ty Cổ Phần Đường Quảng Ngãi"
-close: 49.5
-pct_1d: -0.8
-pct_5d: 0.0
-pct_20d: 3.12
-avg_val_20d: 6.71
-vol_ratio: 0.21
-rsi_14: 55.1
-mfi_14: 61.1
-cmf_20: 0.042
+close: 49.4
+pct_1d: -1.0
+pct_5d: -0.2
+pct_20d: 2.92
+avg_val_20d: 6.8
+vol_ratio: 0.49
+rsi_14: 53.6
+mfi_14: 59.6
+cmf_20: 0.029
 adx_14: 23.8
-rs_20d: 6.65
+rs_20d: 7.07
 pe: 9.12
 pb: 1.7
 eps: 5454.2
@@ -23,9 +23,9 @@ roe: 18.97
 roa: 13.3
 market_cap: 18294.2
 dividend_yield: 8.04
-foreign_net_bn: 0.43
-foreign_net_5d_bn: 9.88
-foreign_net_20d_bn: -37.21
+foreign_net_bn: 0.45
+foreign_net_5d_bn: 9.9
+foreign_net_20d_bn: -37.19
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 73
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, qns]
 
 ## Nhận định tự động
 
-QNS (UPCOM · Khác) — Tích cực mạnh (Tổng hợp 75.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 55.1 (trung tính), ADX 23.8 (xu hướng yếu), CMF +0.042. Định giá: P/E 9.1x, P/B 1.70x, ROE 19.0% (điểm CB 88). Tổ chức: Ngoại phiên +0.4 tỷ, 5P +9.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 47.20 | KC 50.10 | SL 48.35. Mẫu hình: Ngoại gom mạnh.
+QNS (UPCOM · Khác) — Tích cực mạnh (Tổng hợp 75.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 53.6 (trung tính), ADX 23.8 (xu hướng yếu), CMF +0.029. Định giá: P/E 9.1x, P/B 1.70x, ROE 19.0% (điểm CB 88). Tổ chức: Ngoại phiên +0.5 tỷ, 5P +9.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 47.20 | KC 50.10 | SL 48.25. Mẫu hình: Ngoại gom mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 49.5 (-0.8% 1P · 3.12% 20P) | **GTGD TB 20P:** 6.71 tỷ
+- **Giá đóng cửa:** 49.4 (-1.0% 1P · 2.92% 20P) | **GTGD TB 20P:** 6.8 tỷ
 - **Điểm số:** Composite **75** (Tích cực mạnh) — KT 73 · CB 88.1 · Tổ chức 60.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 47.2 · Kháng cự 20P 50.1 · Cắt lỗ 48.35 · Mục tiêu 51.22 (R:R 0.52)
+- **Kế hoạch ATR:** Hỗ trợ 20P 47.2 · Kháng cự 20P 50.1 · Cắt lỗ 48.25 · Mục tiêu 51.12 (R:R 0.61)
 - **Cơ bản:** P/E 9.12 · P/B 1.7 · ROE 18.97% · EPS 5454.2 · Vốn hóa 18294.2 tỷ
-- **Tổ chức:** Ngoại 1P 0.43 tỷ · 5P 9.88 tỷ · 20P -37.21 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 0.45 tỷ · 5P 9.9 tỷ · 20P -37.19 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Ngoại gom mạnh
 
 ## Ghi chú cá nhân

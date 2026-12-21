@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần Chứng khoán SmartInvest"
-close: 10.8
-pct_1d: -1.82
-pct_5d: 0.93
-pct_20d: 8.0
-avg_val_20d: 22.37
-vol_ratio: 0.36
-rsi_14: 53.7
-mfi_14: 78.2
-cmf_20: 0.361
-adx_14: 18.8
-rs_20d: 11.53
+close: 10.5
+pct_1d: -4.55
+pct_5d: -1.87
+pct_20d: 5.0
+avg_val_20d: 22.86
+vol_ratio: 0.8
+rsi_14: 50.8
+mfi_14: 76.2
+cmf_20: 0.329
+adx_14: 18.6
+rs_20d: 9.15
 pe: 80.35
 pb: 0.98
 eps: 142.5
@@ -28,10 +28,10 @@ foreign_net_5d_bn: -0.12
 foreign_net_20d_bn: -0.14
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 83
+quant_score: 85
 fundamental_score: 20.9
 inst_flow_score: 49.9
-composite_score: 58
+composite_score: 59
 composite_badge: "Trung tính"
 patterns: "Golden Cross"
 tags: [chung-khoan, quantpulse, aas]
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, aas]
 
 ## Nhận định tự động
 
-AAS (UPCOM · Khác) — Trung tính (Tổng hợp 58.0/100 | KT 83.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 53.7 (trung tính), ADX 18.8 (đi ngang), CMF +0.361. Định giá: P/E 80.4x, P/B 0.98x, ROE 1.2% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.60 | KC 12.80 | SL 9.09. Mẫu hình: Golden Cross.
+AAS (UPCOM · Khác) — Trung tính (Tổng hợp 59.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 50.8 (trung tính), ADX 18.6 (đi ngang), CMF +0.329. Định giá: P/E 80.4x, P/B 0.98x, ROE 1.2% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.60 | KC 12.80 | SL 8.76. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.8 (-1.82% 1P · 8.0% 20P) | **GTGD TB 20P:** 22.37 tỷ
-- **Điểm số:** Composite **58** (Trung tính) — KT 83 · CB 20.9 · Tổ chức 49.9
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.6 · Kháng cự 20P 12.8 · Cắt lỗ 9.09 · Mục tiêu 13.36 (R:R 1.17)
+- **Giá đóng cửa:** 10.5 (-4.55% 1P · 5.0% 20P) | **GTGD TB 20P:** 22.86 tỷ
+- **Điểm số:** Composite **59** (Trung tính) — KT 85 · CB 20.9 · Tổ chức 49.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.6 · Kháng cự 20P 12.8 · Cắt lỗ 8.76 · Mục tiêu 13.11 (R:R 1.32)
 - **Cơ bản:** P/E 80.35 · P/B 0.98 · ROE 1.23% · EPS 142.5 · Vốn hóa 2633.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.12 tỷ · 20P -0.14 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross

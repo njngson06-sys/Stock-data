@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần Cảng Hải Phòng"
-close: 40.3
-pct_1d: -2.66
-pct_5d: -4.28
-pct_20d: -11.23
-avg_val_20d: 7.15
-vol_ratio: 0.63
-rsi_14: 31.2
-mfi_14: 7.5
-cmf_20: 0.027
-adx_14: 22.7
-rs_20d: -7.7
+close: 40.6
+pct_1d: -1.93
+pct_5d: -3.56
+pct_20d: -10.57
+avg_val_20d: 7.41
+vol_ratio: 1.34
+rsi_14: 32.6
+mfi_14: 7.0
+cmf_20: 0.023
+adx_14: 22.8
+rs_20d: -6.42
 pe: 9.82
 pb: 2.0
 eps: 4185.3
@@ -28,10 +28,10 @@ foreign_net_5d_bn: 0.91
 foreign_net_20d_bn: 1.59
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 29
+quant_score: 31
 fundamental_score: 85.1
-inst_flow_score: 53.0
-composite_score: 51
+inst_flow_score: 52.9
+composite_score: 52
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, php]
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, php]
 
 ## Nhận định tự động
 
-PHP (UPCOM · Khác) — Trung tính (Tổng hợp 51.0/100 | KT 29.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 31.2 (trung tính), ADX 22.7 (xu hướng yếu), CMF +0.027. Định giá: P/E 9.8x, P/B 2.00x, ROE 19.3% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.30 | KC 45.50 | SL 38.09.
+PHP (UPCOM · Khác) — Trung tính (Tổng hợp 52.0/100 | KT 31.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 32.6 (trung tính), ADX 22.8 (xu hướng yếu), CMF +0.023. Định giá: P/E 9.8x, P/B 2.00x, ROE 19.3% (điểm CB 85). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 40.20 | KC 45.50 | SL 38.38.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 40.3 (-2.66% 1P · -11.23% 20P) | **GTGD TB 20P:** 7.15 tỷ
-- **Điểm số:** Composite **51** (Trung tính) — KT 29 · CB 85.1 · Tổ chức 53.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 40.3 · Kháng cự 20P 45.5 · Cắt lỗ 38.09 · Mục tiêu 43.61 (R:R 2.35)
+- **Giá đóng cửa:** 40.6 (-1.93% 1P · -10.57% 20P) | **GTGD TB 20P:** 7.41 tỷ
+- **Điểm số:** Composite **52** (Trung tính) — KT 31 · CB 85.1 · Tổ chức 52.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 40.2 · Kháng cự 20P 45.5 · Cắt lỗ 38.38 · Mục tiêu 43.94 (R:R 2.2)
 - **Cơ bản:** P/E 9.82 · P/B 2.0 · ROE 19.35% · EPS 4185.3 · Vốn hóa 13440.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.91 tỷ · 20P 1.59 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

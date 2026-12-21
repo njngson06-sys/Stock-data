@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Bán lẻ"
 company_name: "Tổng Công Ty Cổ Phần Dịch Vụ Tổng Hợp Dầu Khí"
-close: 51.0
-pct_1d: -1.92
-pct_5d: 0.59
-pct_20d: 4.51
-avg_val_20d: 17.07
-vol_ratio: 0.33
-rsi_14: 55.0
-mfi_14: 64.4
-cmf_20: 0.033
+close: 50.6
+pct_1d: -2.69
+pct_5d: -0.2
+pct_20d: 3.69
+avg_val_20d: 17.63
+vol_ratio: 0.95
+rsi_14: 53.4
+mfi_14: 62.0
+cmf_20: 0.012
 adx_14: 18.8
-rs_20d: 8.04
+rs_20d: 7.84
 pe: 28.66
 pb: 3.14
 eps: 1814.2
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, pet]
 
 ## Nhận định tự động
 
-PET (HOSE · Bán lẻ) — Trung tính (Tổng hợp 56.0/100 | KT 74.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 55.0 (trung tính), ADX 18.8 (đi ngang), CMF +0.033. Định giá: P/E 28.7x, P/B 3.14x, ROE 10.2% (điểm CB 31). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 45.50 | KC 55.00 | SL 46.93.
+PET (HOSE · Bán lẻ) — Trung tính (Tổng hợp 56.0/100 | KT 74.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 53.4 (trung tính), ADX 18.8 (đi ngang), CMF +0.012. Định giá: P/E 28.7x, P/B 3.14x, ROE 10.2% (điểm CB 31). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 45.50 | KC 55.00 | SL 46.53.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 51.0 (-1.92% 1P · 4.51% 20P) | **GTGD TB 20P:** 17.07 tỷ
+- **Giá đóng cửa:** 50.6 (-2.69% 1P · 3.69% 20P) | **GTGD TB 20P:** 17.63 tỷ
 - **Điểm số:** Composite **56** (Trung tính) — KT 74 · CB 31.3 · Tổ chức 49.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 45.5 · Kháng cự 20P 55.0 · Cắt lỗ 46.93 · Mục tiêu 57.11 (R:R 0.98)
+- **Kế hoạch ATR:** Hỗ trợ 20P 45.5 · Kháng cự 20P 55.0 · Cắt lỗ 46.53 · Mục tiêu 56.71 (R:R 1.08)
 - **Cơ bản:** P/E 28.66 · P/B 3.14 · ROE 10.24% · EPS 1814.2 · Vốn hóa 8046.7 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.12 tỷ · 20P -0.48 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

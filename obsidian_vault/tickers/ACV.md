@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Tổng công ty cảng hàng không Việt Nam - CTCP"
-close: 34.6
-pct_1d: -1.42
-pct_5d: -1.7
-pct_20d: -5.21
-avg_val_20d: 12.74
-vol_ratio: 0.48
-rsi_14: 32.7
-mfi_14: 51.8
-cmf_20: 0.068
-adx_14: 30.0
-rs_20d: -1.68
+close: 34.1
+pct_1d: -2.85
+pct_5d: -3.12
+pct_20d: -6.58
+avg_val_20d: 13.04
+vol_ratio: 0.96
+rsi_14: 29.7
+mfi_14: 49.4
+cmf_20: 0.034
+adx_14: 30.4
+rs_20d: -2.42
 pe: 11.9
 pb: 1.65
 eps: 2947.4
@@ -23,17 +23,17 @@ roe: 14.68
 roa: 11.5
 market_cap: 125592.7
 dividend_yield: 0.0
-foreign_net_bn: -0.11
-foreign_net_5d_bn: -0.2
-foreign_net_20d_bn: -22.91
+foreign_net_bn: -0.08
+foreign_net_5d_bn: -0.17
+foreign_net_20d_bn: -22.88
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 38
+quant_score: 35
 fundamental_score: 62.7
-inst_flow_score: 44.3
-composite_score: 47
+inst_flow_score: 44.5
+composite_score: 45
 composite_badge: "Trung tính"
-patterns: "Phân kỳ dương RSI"
+patterns: "Quá bán RSI, Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, acv]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, acv]
 
 ## Nhận định tự động
 
-ACV (UPCOM · Khác) — Trung tính (Tổng hợp 47.0/100 | KT 38.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 32.7 (trung tính), ADX 30.0 (xu hướng giảm), CMF +0.068. Định giá: P/E 11.9x, P/B 1.65x, ROE 14.7% (điểm CB 63). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 34.20 | KC 37.60 | SL 32.96. Mẫu hình: Phân kỳ dương RSI.
+ACV (UPCOM · Khác) — Trung tính (Tổng hợp 45.0/100 | KT 35.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 29.7 (quá bán), ADX 30.4 (xu hướng giảm), CMF +0.034. Định giá: P/E 11.9x, P/B 1.65x, ROE 14.7% (điểm CB 63). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 34.10 | KC 37.60 | SL 32.41. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 34.6 (-1.42% 1P · -5.21% 20P) | **GTGD TB 20P:** 12.74 tỷ
-- **Điểm số:** Composite **47** (Trung tính) — KT 38 · CB 62.7 · Tổ chức 44.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 34.2 · Kháng cự 20P 37.6 · Cắt lỗ 32.96 · Mục tiêu 37.06 (R:R 1.83)
+- **Giá đóng cửa:** 34.1 (-2.85% 1P · -6.58% 20P) | **GTGD TB 20P:** 13.04 tỷ
+- **Điểm số:** Composite **45** (Trung tính) — KT 35 · CB 62.7 · Tổ chức 44.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 34.1 · Kháng cự 20P 37.6 · Cắt lỗ 32.41 · Mục tiêu 36.64 (R:R 2.07)
 - **Cơ bản:** P/E 11.9 · P/B 1.65 · ROE 14.68% · EPS 2947.4 · Vốn hóa 125592.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.11 tỷ · 5P -0.2 tỷ · 20P -22.91 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Phân kỳ dương RSI
+- **Tổ chức:** Ngoại 1P -0.08 tỷ · 5P -0.17 tỷ · 20P -22.88 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Quá bán RSI, Phân kỳ dương RSI
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

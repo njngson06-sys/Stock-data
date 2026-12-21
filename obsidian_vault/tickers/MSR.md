@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "CÔNG TY CỔ PHẦN MASAN HIGH-TECH MATERIALS"
-close: 48.7
-pct_1d: -4.51
-pct_5d: -2.96
-pct_20d: 3.93
-avg_val_20d: 50.46
-vol_ratio: 0.52
-rsi_14: 38.7
-mfi_14: 45.4
-cmf_20: 0.117
-adx_14: 20.6
-rs_20d: 7.46
+close: 48.0
+pct_1d: -5.88
+pct_5d: -4.36
+pct_20d: 2.43
+avg_val_20d: 51.74
+vol_ratio: 1.05
+rsi_14: 37.2
+mfi_14: 43.5
+cmf_20: 0.087
+adx_14: 20.8
+rs_20d: 6.59
 pe: 12.23
 pb: 4.2
 eps: 4157.7
@@ -23,14 +23,14 @@ roe: 34.25
 roa: 14.41
 market_cap: 55927.4
 dividend_yield: 1.97
-foreign_net_bn: -2.42
-foreign_net_5d_bn: -7.91
-foreign_net_20d_bn: -5.75
+foreign_net_bn: -1.24
+foreign_net_5d_bn: -6.73
+foreign_net_20d_bn: -4.58
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 40
 fundamental_score: 73.1
-inst_flow_score: 46.8
+inst_flow_score: 47.4
 composite_score: 51
 composite_badge: "Trung tính"
 patterns: ""
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, msr]
 
 ## Nhận định tự động
 
-MSR (UPCOM · Khác) — Trung tính (Tổng hợp 51.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 38.7 (trung tính), ADX 20.6 (xu hướng yếu), CMF +0.117. Định giá: P/E 12.2x, P/B 4.20x, ROE 34.3% (điểm CB 73). Tổ chức: Ngoại phiên -2.4 tỷ, 5P -7.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.34 | KC 56.55 | SL 43.37.
+MSR (UPCOM · Khác) — Trung tính (Tổng hợp 51.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 37.2 (trung tính), ADX 20.8 (xu hướng yếu), CMF +0.087. Định giá: P/E 12.2x, P/B 4.20x, ROE 34.3% (điểm CB 73). Tổ chức: Ngoại phiên -1.2 tỷ, 5P -6.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 43.34 | KC 56.55 | SL 42.58.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 48.7 (-4.51% 1P · 3.93% 20P) | **GTGD TB 20P:** 50.46 tỷ
-- **Điểm số:** Composite **51** (Trung tính) — KT 40 · CB 73.1 · Tổ chức 46.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 43.34 · Kháng cự 20P 56.55 · Cắt lỗ 43.37 · Mục tiêu 56.69 (R:R 1.47)
+- **Giá đóng cửa:** 48.0 (-5.88% 1P · 2.43% 20P) | **GTGD TB 20P:** 51.74 tỷ
+- **Điểm số:** Composite **51** (Trung tính) — KT 40 · CB 73.1 · Tổ chức 47.4
+- **Kế hoạch ATR:** Hỗ trợ 20P 43.34 · Kháng cự 20P 56.55 · Cắt lỗ 42.58 · Mục tiêu 56.12 (R:R 1.58)
 - **Cơ bản:** P/E 12.23 · P/B 4.2 · ROE 34.25% · EPS 4157.7 · Vốn hóa 55927.4 tỷ
-- **Tổ chức:** Ngoại 1P -2.42 tỷ · 5P -7.91 tỷ · 20P -5.75 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -1.24 tỷ · 5P -6.73 tỷ · 20P -4.58 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

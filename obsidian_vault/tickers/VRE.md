@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Bất động sản"
 company_name: "Công ty Cổ phần Vincom Retail"
-close: 22.3
-pct_1d: -2.19
-pct_5d: -5.11
-pct_20d: -5.11
-avg_val_20d: 71.01
-vol_ratio: 0.68
-rsi_14: 35.8
-mfi_14: 39.4
-cmf_20: 0.163
-adx_14: 11.2
-rs_20d: -1.58
+close: 21.95
+pct_1d: -3.73
+pct_5d: -6.6
+pct_20d: -6.6
+avg_val_20d: 72.95
+vol_ratio: 1.24
+rsi_14: 33.1
+mfi_14: 37.7
+cmf_20: 0.137
+adx_14: 11.7
+rs_20d: -2.44
 pe: 7.01
 pb: 1.02
 eps: 3254.7
@@ -23,15 +23,15 @@ roe: 15.14
 roa: 11.98
 market_cap: 51808.9
 dividend_yield: 4.39
-foreign_net_bn: -18.41
-foreign_net_5d_bn: -27.62
-foreign_net_20d_bn: -160.14
+foreign_net_bn: -24.84
+foreign_net_5d_bn: -34.04
+foreign_net_20d_bn: -166.56
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 31
+quant_score: 28
 fundamental_score: 89.6
-inst_flow_score: 36.2
-composite_score: 50
+inst_flow_score: 34.7
+composite_score: 48
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, vre]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, vre]
 
 ## Nhận định tự động
 
-VRE (HOSE · Bất động sản) — Trung tính (Tổng hợp 50.0/100 | KT 31.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 35.8 (trung tính), ADX 11.2 (đi ngang), CMF +0.163. Định giá: P/E 7.0x, P/B 1.02x, ROE 15.1% (điểm CB 90). Tổ chức: Ngoại phiên -18.4 tỷ, 5P -27.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 22.20 | KC 24.50 | SL 21.17.
+VRE (HOSE · Bất động sản) — Trung tính (Tổng hợp 48.0/100 | KT 28.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.1 (trung tính), ADX 11.7 (đi ngang), CMF +0.137. Định giá: P/E 7.0x, P/B 1.02x, ROE 15.1% (điểm CB 90). Tổ chức: Ngoại phiên -24.8 tỷ, 5P -34.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.80 | KC 24.50 | SL 20.76.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 22.3 (-2.19% 1P · -5.11% 20P) | **GTGD TB 20P:** 71.01 tỷ
-- **Điểm số:** Composite **50** (Trung tính) — KT 31 · CB 89.6 · Tổ chức 36.2
-- **Kế hoạch ATR:** Hỗ trợ 20P 22.2 · Kháng cự 20P 24.5 · Cắt lỗ 21.17 · Mục tiêu 23.99 (R:R 1.95)
+- **Giá đóng cửa:** 21.95 (-3.73% 1P · -6.6% 20P) | **GTGD TB 20P:** 72.95 tỷ
+- **Điểm số:** Composite **48** (Trung tính) — KT 28 · CB 89.6 · Tổ chức 34.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 21.8 · Kháng cự 20P 24.5 · Cắt lỗ 20.76 · Mục tiêu 23.73 (R:R 2.15)
 - **Cơ bản:** P/E 7.01 · P/B 1.02 · ROE 15.14% · EPS 3254.7 · Vốn hóa 51808.9 tỷ
-- **Tổ chức:** Ngoại 1P -18.41 tỷ · 5P -27.62 tỷ · 20P -160.14 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -24.84 tỷ · 5P -34.04 tỷ · 20P -166.56 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

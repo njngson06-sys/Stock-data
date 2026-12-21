@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HNX"
 sector: "Khác"
 company_name: "Ngân hàng Thương mại Cổ phần Quốc Dân"
-close: 17.5
-pct_1d: -3.31
-pct_5d: 11.46
-pct_20d: 19.86
-avg_val_20d: 37.58
-vol_ratio: 1.08
-rsi_14: 61.6
-mfi_14: 66.8
-cmf_20: 0.029
-adx_14: 30.1
-rs_20d: 23.39
+close: 16.3
+pct_1d: -9.94
+pct_5d: 3.82
+pct_20d: 11.64
+avg_val_20d: 40.75
+vol_ratio: 2.64
+rsi_14: 52.9
+mfi_14: 60.4
+cmf_20: -0.062
+adx_14: 28.6
+rs_20d: 15.8
 pe: 57.42
 pb: 2.1
 eps: 315.2
@@ -23,17 +23,17 @@ roe: 6.26
 roa: 0.5
 market_cap: 52935.9
 dividend_yield: 0.0
-foreign_net_bn: -2.23
-foreign_net_5d_bn: 18.85
-foreign_net_20d_bn: 20.17
+foreign_net_bn: -1.15
+foreign_net_5d_bn: 19.94
+foreign_net_20d_bn: 21.26
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 84
+quant_score: 75
 fundamental_score: 25.4
-inst_flow_score: 60.6
-composite_score: 62
-composite_badge: "Tích cực"
-patterns: "Ngoại gom mạnh"
+inst_flow_score: 60.4
+composite_score: 57
+composite_badge: "Trung tính"
+patterns: ""
 tags: [chung-khoan, quantpulse, nvb]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, nvb]
 
 ## Nhận định tự động
 
-NVB (HNX · Khác) — Tích cực (Tổng hợp 62.0/100 | KT 84.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 61.6 (trung tính), ADX 30.1 (xu hướng tăng), CMF +0.029. Định giá: P/E 57.4x, P/B 2.10x, ROE 6.3% (điểm CB 25). Tổ chức: Ngoại phiên -2.2 tỷ, 5P +18.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.20 | KC 19.30 | SL 15.39. Mẫu hình: Ngoại gom mạnh.
+NVB (HNX · Khác) — Trung tính (Tổng hợp 57.0/100 | KT 75.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 52.9 (trung tính), ADX 28.6 (xu hướng tăng), CMF -0.062. Định giá: P/E 57.4x, P/B 2.10x, ROE 6.3% (điểm CB 25). Tổ chức: Ngoại phiên -1.1 tỷ, 5P +19.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.20 | KC 19.30 | SL 14.04.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 17.5 (-3.31% 1P · 19.86% 20P) | **GTGD TB 20P:** 37.58 tỷ
-- **Điểm số:** Composite **62** (Tích cực) — KT 84 · CB 25.4 · Tổ chức 60.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 14.2 · Kháng cự 20P 19.3 · Cắt lỗ 15.39 · Mục tiêu 20.66 (R:R 0.85)
+- **Giá đóng cửa:** 16.3 (-9.94% 1P · 11.64% 20P) | **GTGD TB 20P:** 40.75 tỷ
+- **Điểm số:** Composite **57** (Trung tính) — KT 75 · CB 25.4 · Tổ chức 60.4
+- **Kế hoạch ATR:** Hỗ trợ 20P 14.2 · Kháng cự 20P 19.3 · Cắt lỗ 14.04 · Mục tiêu 19.7 (R:R 1.33)
 - **Cơ bản:** P/E 57.42 · P/B 2.1 · ROE 6.26% · EPS 315.2 · Vốn hóa 52935.9 tỷ
-- **Tổ chức:** Ngoại 1P -2.23 tỷ · 5P 18.85 tỷ · 20P 20.17 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Ngoại gom mạnh
+- **Tổ chức:** Ngoại 1P -1.15 tỷ · 5P 19.94 tỷ · 20P 21.26 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "CTCP Tập đoàn F.I.T"
-close: 2.19
-pct_1d: -2.67
-pct_5d: 5.8
-pct_20d: -18.89
-avg_val_20d: 2.85
-vol_ratio: 0.74
-rsi_14: 36.1
-mfi_14: 29.0
-cmf_20: -0.095
+close: 2.16
+pct_1d: -4.0
+pct_5d: 4.35
+pct_20d: -20.0
+avg_val_20d: 2.9
+vol_ratio: 1.09
+rsi_14: 34.5
+mfi_14: 31.1
+cmf_20: -0.109
 adx_14: 41.9
-rs_20d: -15.36
+rs_20d: -15.85
 pe: 79.56
 pb: 0.2
 eps: -48.0
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, fit]
 
 ## Nhận định tự động
 
-FIT (HOSE · Khác) — Tiêu cực (Tổng hợp 26.0/100 | KT 20.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 36.1 (trung tính), ADX 41.9 (xu hướng giảm), CMF -0.095. Định giá: P/E 79.6x, P/B 0.20x, ROE -0.3% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.00 | KC 2.79 | SL 1.98.
+FIT (HOSE · Khác) — Tiêu cực (Tổng hợp 26.0/100 | KT 20.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 34.5 (trung tính), ADX 41.9 (xu hướng giảm), CMF -0.109. Định giá: P/E 79.6x, P/B 0.20x, ROE -0.3% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.00 | KC 2.79 | SL 1.94.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 2.19 (-2.67% 1P · -18.89% 20P) | **GTGD TB 20P:** 2.85 tỷ
+- **Giá đóng cửa:** 2.16 (-4.0% 1P · -20.0% 20P) | **GTGD TB 20P:** 2.9 tỷ
 - **Điểm số:** Composite **26** (Tiêu cực) — KT 20 · CB 20.9 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 2.0 · Kháng cự 20P 2.79 · Cắt lỗ 1.98 · Mục tiêu 2.51 (R:R 2.84)
+- **Kế hoạch ATR:** Hỗ trợ 20P 2.0 · Kháng cự 20P 2.79 · Cắt lỗ 1.94 · Mục tiêu 2.48 (R:R 2.92)
 - **Cơ bản:** P/E 79.56 · P/B 0.2 · ROE -0.27% · EPS -48.0 · Vốn hóa 764.8 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

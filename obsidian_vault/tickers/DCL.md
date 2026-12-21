@@ -15,7 +15,7 @@ rsi_14: 12.1
 mfi_14: 97.4
 cmf_20: 0.976
 adx_14: 69.1
-rs_20d: -64.88
+rs_20d: -64.25
 pe: 139.6
 pb: 0.52
 eps: -202.9
@@ -56,7 +56,7 @@ DCL (HOSE · Khác) — Thận trọng (Tổng hợp 36.0/100 | KT 40.0). Cấu 
 
 ## Tin tức gần đây
 
-- [DCL dứt chuỗi giảm sàn](http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm) *(Vietstock · 2026-12-19 20:30 · Tiêu cực)*
+- [DCL dứt chuỗi giảm sàn](http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm) *(Vietstock TT · 2026-12-19 20:30 · Tiêu cực)*
 - [Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long](https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html) *(VnExpress · 2026-12-18 15:34 · Tích cực)*
 - [Dược Cửu Long bất ngờ tím trần, khớp lệnh 16 triệu cp sau 21 phiên ‘lau sàn’](http://vietstock.vn/2026/12/duoc-cuu-long-bat-ngo-tim-tran-khop-lenh-16-trieu-cp-sau-21-phien-8216lau-san8217-830-1525229.htm) *(Vietstock · 2026-12-18 12:21 · Trung tính)*
 

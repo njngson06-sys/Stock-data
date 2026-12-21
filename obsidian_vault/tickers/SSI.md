@@ -5,17 +5,17 @@ date: "2026-12-21"
 exchange: "HOSE"
 sector: "Chứng khoán"
 company_name: "Công ty Cổ phần chứng khoán SSI"
-close: 18.15
-pct_1d: 0.28
-pct_5d: -0.55
-pct_20d: -9.25
-avg_val_20d: 251.19
-vol_ratio: 0.6
-rsi_14: 38.4
-mfi_14: 36.6
-cmf_20: -0.446
-adx_14: 32.2
-rs_20d: -5.72
+close: 17.9
+pct_1d: -1.1
+pct_5d: -1.92
+pct_20d: -10.5
+avg_val_20d: 257.05
+vol_ratio: 1.07
+rsi_14: 35.1
+mfi_14: 35.2
+cmf_20: -0.492
+adx_14: 32.3
+rs_20d: -6.35
 pe: 12.2
 pb: 1.39
 eps: 1483.2
@@ -23,17 +23,17 @@ roe: 12.16
 roa: 4.65
 market_cap: 54309.1
 dividend_yield: 8.43
-foreign_net_bn: 25.14
-foreign_net_5d_bn: 112.46
-foreign_net_20d_bn: -25.58
+foreign_net_bn: 48.36
+foreign_net_5d_bn: 135.68
+foreign_net_20d_bn: -2.36
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 18
+quant_score: 13
 fundamental_score: 67.2
-inst_flow_score: 57.8
-composite_score: 41
+inst_flow_score: 59.5
+composite_score: 39
 composite_badge: "Thận trọng"
-patterns: ""
+patterns: "Ngoại gom mạnh"
 tags: [chung-khoan, quantpulse, ssi]
 ---
 
@@ -43,16 +43,16 @@ tags: [chung-khoan, quantpulse, ssi]
 
 ## Nhận định tự động
 
-SSI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 41.0/100 | KT 18.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 38.4 (trung tính), ADX 32.2 (xu hướng giảm), CMF -0.446. Định giá: P/E 12.2x, P/B 1.39x, ROE 12.2% (điểm CB 67). Tổ chức: Ngoại phiên +25.1 tỷ, 5P +112.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.75 | KC 20.00 | SL 17.26.
+SSI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 39.0/100 | KT 13.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 35.1 (trung tính), ADX 32.3 (xu hướng giảm), CMF -0.492. Định giá: P/E 12.2x, P/B 1.39x, ROE 12.2% (điểm CB 67). Tổ chức: Ngoại phiên +48.4 tỷ, 5P +135.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.75 | KC 20.00 | SL 17.00. Mẫu hình: Ngoại gom mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 18.15 (0.28% 1P · -9.25% 20P) | **GTGD TB 20P:** 251.19 tỷ
-- **Điểm số:** Composite **41** (Thận trọng) — KT 18 · CB 67.2 · Tổ chức 57.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.75 · Kháng cự 20P 20.0 · Cắt lỗ 17.26 · Mục tiêu 19.49 (R:R 2.07)
+- **Giá đóng cửa:** 17.9 (-1.1% 1P · -10.5% 20P) | **GTGD TB 20P:** 257.05 tỷ
+- **Điểm số:** Composite **39** (Thận trọng) — KT 13 · CB 67.2 · Tổ chức 59.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.75 · Kháng cự 20P 20.0 · Cắt lỗ 17.0 · Mục tiêu 19.25 (R:R 2.34)
 - **Cơ bản:** P/E 12.2 · P/B 1.39 · ROE 12.16% · EPS 1483.2 · Vốn hóa 54309.1 tỷ
-- **Tổ chức:** Ngoại 1P 25.14 tỷ · 5P 112.46 tỷ · 20P -25.58 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Không có
+- **Tổ chức:** Ngoại 1P 48.36 tỷ · 5P 135.68 tỷ · 20P -2.36 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Ngoại gom mạnh
 
 ## Tin tức gần đây
 
