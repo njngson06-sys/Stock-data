@@ -16,12 +16,12 @@ mfi_14: 76.2
 cmf_20: 0.329
 adx_14: 18.6
 rs_20d: 9.15
-pe: 80.35
-pb: 0.98
+pe: 74.89
+pb: 0.91
 eps: 142.5
 roe: 1.23
 roa: 0.74
-market_cap: 2633.3
+market_cap: 2454.3
 dividend_yield: 0.0
 foreign_net_bn: 0.0
 foreign_net_5d_bn: -0.12
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, aas]
 
 ## Nhận định tự động
 
-AAS (UPCOM · Khác) — Trung tính (Tổng hợp 59.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 50.8 (trung tính), ADX 18.6 (đi ngang), CMF +0.329. Định giá: P/E 80.4x, P/B 0.98x, ROE 1.2% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.60 | KC 12.80 | SL 8.76. Mẫu hình: Golden Cross.
+AAS (UPCOM · Khác) — Trung tính (Tổng hợp 59.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 50.8 (trung tính), ADX 18.6 (đi ngang), CMF +0.329. Định giá: P/E 74.9x, P/B 0.91x, ROE 1.2% (điểm CB 21). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.60 | KC 12.80 | SL 8.76. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 10.5 (-4.55% 1P · 5.0% 20P) | **GTGD TB 20P:** 22.86 tỷ
 - **Điểm số:** Composite **59** (Trung tính) — KT 85 · CB 20.9 · Tổ chức 49.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 8.6 · Kháng cự 20P 12.8 · Cắt lỗ 8.76 · Mục tiêu 13.11 (R:R 1.32)
-- **Cơ bản:** P/E 80.35 · P/B 0.98 · ROE 1.23% · EPS 142.5 · Vốn hóa 2633.3 tỷ
+- **Cơ bản:** P/E 74.89 · P/B 0.91 · ROE 1.23% · EPS 142.5 · Vốn hóa 2454.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.12 tỷ · 20P -0.14 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross
 

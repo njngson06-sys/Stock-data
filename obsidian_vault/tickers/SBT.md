@@ -16,12 +16,12 @@ mfi_14: 77.1
 cmf_20: 0.704
 adx_14: 16.3
 rs_20d: 5.81
-pe: 26.17
-pb: 1.68
+pe: 25.75
+pb: 1.65
 eps: 852.4
 roe: 6.49
 roa: 2.13
-market_cap: 20846.2
+market_cap: 20511.5
 dividend_yield: 0.45
 foreign_net_bn: -6.06
 foreign_net_5d_bn: -2.53
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, sbt]
 
 ## Nhận định tự động
 
-SBT (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 54.0/100 | KT 70.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 49.0 (trung tính), ADX 16.3 (đi ngang), CMF +0.704. Định giá: P/E 26.2x, P/B 1.68x, ROE 6.5% (điểm CB 28). Tổ chức: Ngoại phiên -6.1 tỷ, 5P -2.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.80 | KC 21.80 | SL 20.85. Mẫu hình: Golden Cross.
+SBT (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 54.0/100 | KT 70.0). Giữ trên MA50, đang tích lũy quanh MA20; trên MA200. RSI 49.0 (trung tính), ADX 16.3 (đi ngang), CMF +0.704. Định giá: P/E 25.7x, P/B 1.65x, ROE 6.5% (điểm CB 28). Tổ chức: Ngoại phiên -6.1 tỷ, 5P -2.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.80 | KC 21.80 | SL 20.85. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 21.45 (-1.61% 1P · 1.66% 20P) | **GTGD TB 20P:** 24.4 tỷ
 - **Điểm số:** Composite **54** (Trung tính) — KT 70 · CB 28.4 · Tổ chức 51.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 20.8 · Kháng cự 20P 21.8 · Cắt lỗ 20.85 · Mục tiêu 22.35 (R:R 0.58)
-- **Cơ bản:** P/E 26.17 · P/B 1.68 · ROE 6.49% · EPS 852.4 · Vốn hóa 20846.2 tỷ
+- **Cơ bản:** P/E 25.75 · P/B 1.65 · ROE 6.49% · EPS 852.4 · Vốn hóa 20511.5 tỷ
 - **Tổ chức:** Ngoại 1P -6.06 tỷ · 5P -2.53 tỷ · 20P 26.12 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross
 

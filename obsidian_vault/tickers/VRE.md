@@ -16,13 +16,13 @@ mfi_14: 37.7
 cmf_20: 0.137
 adx_14: 11.7
 rs_20d: -2.44
-pe: 7.01
-pb: 1.02
+pe: 6.74
+pb: 0.98
 eps: 3254.7
 roe: 15.14
 roa: 11.98
-market_cap: 51808.9
-dividend_yield: 4.39
+market_cap: 49877.4
+dividend_yield: 4.56
 foreign_net_bn: -24.84
 foreign_net_5d_bn: -34.04
 foreign_net_20d_bn: -166.56
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, vre]
 
 ## Nhận định tự động
 
-VRE (HOSE · Bất động sản) — Trung tính (Tổng hợp 48.0/100 | KT 28.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.1 (trung tính), ADX 11.7 (đi ngang), CMF +0.137. Định giá: P/E 7.0x, P/B 1.02x, ROE 15.1% (điểm CB 90). Tổ chức: Ngoại phiên -24.8 tỷ, 5P -34.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.80 | KC 24.50 | SL 20.76.
+VRE (HOSE · Bất động sản) — Trung tính (Tổng hợp 48.0/100 | KT 28.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.1 (trung tính), ADX 11.7 (đi ngang), CMF +0.137. Định giá: P/E 6.7x, P/B 0.98x, ROE 15.1% (điểm CB 90). Tổ chức: Ngoại phiên -24.8 tỷ, 5P -34.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.80 | KC 24.50 | SL 20.76.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 21.95 (-3.73% 1P · -6.6% 20P) | **GTGD TB 20P:** 72.95 tỷ
 - **Điểm số:** Composite **48** (Trung tính) — KT 28 · CB 89.6 · Tổ chức 34.7
 - **Kế hoạch ATR:** Hỗ trợ 20P 21.8 · Kháng cự 20P 24.5 · Cắt lỗ 20.76 · Mục tiêu 23.73 (R:R 2.15)
-- **Cơ bản:** P/E 7.01 · P/B 1.02 · ROE 15.14% · EPS 3254.7 · Vốn hóa 51808.9 tỷ
+- **Cơ bản:** P/E 6.74 · P/B 0.98 · ROE 15.14% · EPS 3254.7 · Vốn hóa 49877.4 tỷ
 - **Tổ chức:** Ngoại 1P -24.84 tỷ · 5P -34.04 tỷ · 20P -166.56 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

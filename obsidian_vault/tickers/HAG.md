@@ -16,12 +16,12 @@ mfi_14: 27.2
 cmf_20: 0.7
 adx_14: 19.6
 rs_20d: 6.0
-pe: 5.23
+pe: 5.27
 pb: 1.09
 eps: 2607.5
 roe: 21.11
 roa: 12.0
-market_cap: 17300.0
+market_cap: 17426.7
 dividend_yield: 0.0
 foreign_net_bn: 8.33
 foreign_net_5d_bn: 3.28
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, hag]
 
 ## Nhận định tự động
 
-HAG (HOSE · Thực phẩm & Nông nghiệp) — Tích cực (Tổng hợp 66.0/100 | KT 58.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 48.4 (trung tính), ADX 19.6 (đi ngang), CMF +0.700. Định giá: P/E 5.2x, P/B 1.09x, ROE 21.1% (điểm CB 91). Tổ chức: Ngoại phiên +8.3 tỷ, 5P +3.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.30 | KC 14.00 | SL 13.29. Mẫu hình: Nén BB.
+HAG (HOSE · Thực phẩm & Nông nghiệp) — Tích cực (Tổng hợp 66.0/100 | KT 58.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 48.4 (trung tính), ADX 19.6 (đi ngang), CMF +0.700. Định giá: P/E 5.3x, P/B 1.09x, ROE 21.1% (điểm CB 91). Tổ chức: Ngoại phiên +8.3 tỷ, 5P +3.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 13.30 | KC 14.00 | SL 13.29. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 13.75 (0.73% 1P · 1.85% 20P) | **GTGD TB 20P:** 39.65 tỷ
 - **Điểm số:** Composite **66** (Tích cực) — KT 58 · CB 91.0 · Tổ chức 50.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 13.3 · Kháng cự 20P 14.0 · Cắt lỗ 13.29 · Mục tiêu 14.43 (R:R 0.55)
-- **Cơ bản:** P/E 5.23 · P/B 1.09 · ROE 21.11% · EPS 2607.5 · Vốn hóa 17300.0 tỷ
+- **Cơ bản:** P/E 5.27 · P/B 1.09 · ROE 21.11% · EPS 2607.5 · Vốn hóa 17426.7 tỷ
 - **Tổ chức:** Ngoại 1P 8.33 tỷ · 5P 3.28 tỷ · 20P -8.17 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 

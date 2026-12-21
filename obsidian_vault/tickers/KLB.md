@@ -16,12 +16,12 @@ mfi_14: 81.3
 cmf_20: 0.757
 adx_14: 62.5
 rs_20d: 144.35
-pe: 8.59
-pb: 1.76
+pe: 9.19
+pb: 1.89
 eps: 2665.7
 roe: 22.71
 roa: 1.85
-market_cap: 17151.8
+market_cap: 18350.2
 dividend_yield: 0.0
 foreign_net_bn: -3.31
 foreign_net_5d_bn: -20.68
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, klb]
 
 ## Nhận định tự động
 
-KLB (HOSE · Khác) — Tích cực (Tổng hợp 73.0/100 | KT 86.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 97.6 (quá mua), ADX 62.5 (xu hướng tăng), CMF +0.757. Định giá: P/E 8.6x, P/B 1.76x, ROE 22.7% (điểm CB 78). Tổ chức: Ngoại phiên -3.3 tỷ, 5P -20.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.10 | KC 24.50 | SL 22.25. Mẫu hình: Gần đỉnh 52T, Ngoại xả mạnh.
+KLB (HOSE · Khác) — Tích cực (Tổng hợp 73.0/100 | KT 86.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 97.6 (quá mua), ADX 62.5 (xu hướng tăng), CMF +0.757. Định giá: P/E 9.2x, P/B 1.89x, ROE 22.7% (điểm CB 78). Tổ chức: Ngoại phiên -3.3 tỷ, 5P -20.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.10 | KC 24.50 | SL 22.25. Mẫu hình: Gần đỉnh 52T, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 24.5 (6.99% 1P · 140.2% 20P) | **GTGD TB 20P:** 33.52 tỷ
 - **Điểm số:** Composite **73** (Tích cực) — KT 86 · CB 77.6 · Tổ chức 31.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 10.1 · Kháng cự 20P 24.5 · Cắt lỗ 22.25 · Mục tiêu 27.87 (R:R 1.5)
-- **Cơ bản:** P/E 8.59 · P/B 1.76 · ROE 22.71% · EPS 2665.7 · Vốn hóa 17151.8 tỷ
+- **Cơ bản:** P/E 9.19 · P/B 1.89 · ROE 22.71% · EPS 2665.7 · Vốn hóa 18350.2 tỷ
 - **Tổ chức:** Ngoại 1P -3.31 tỷ · 5P -20.68 tỷ · 20P -77.59 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Gần đỉnh 52T, Ngoại xả mạnh
 

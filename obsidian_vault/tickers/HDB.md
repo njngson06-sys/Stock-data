@@ -16,12 +16,12 @@ mfi_14: 24.6
 cmf_20: 0.06
 adx_14: 38.3
 rs_20d: -2.96
-pe: 6.84
+pe: 6.83
 pb: 1.47
 eps: 3856.3
 roe: 23.29
 roa: 1.98
-market_cap: 132089.2
+market_cap: 131763.9
 dividend_yield: 0.0
 foreign_net_bn: -102.32
 foreign_net_5d_bn: -154.22
@@ -50,7 +50,7 @@ HDB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 48.0/100 | KT 39.0). C�
 - **Giá đóng cửa:** 20.25 (-0.25% 1P · -7.11% 20P) | **GTGD TB 20P:** 256.0 tỷ
 - **Điểm số:** Composite **48** (Trung tính) — KT 39 · CB 77.6 · Tổ chức 24.2
 - **Kế hoạch ATR:** Hỗ trợ 20P 20.0 · Kháng cự 20P 21.9 · Cắt lỗ 19.3 · Mục tiêu 21.67 (R:R 1.74)
-- **Cơ bản:** P/E 6.84 · P/B 1.47 · ROE 23.29% · EPS 3856.3 · Vốn hóa 132089.2 tỷ
+- **Cơ bản:** P/E 6.83 · P/B 1.47 · ROE 23.29% · EPS 3856.3 · Vốn hóa 131763.9 tỷ
 - **Tổ chức:** Ngoại 1P -102.32 tỷ · 5P -154.22 tỷ · 20P -2728.41 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI, Ngoại xả mạnh
 

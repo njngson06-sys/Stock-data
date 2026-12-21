@@ -16,12 +16,12 @@ mfi_14: 43.7
 cmf_20: -0.411
 adx_14: 40.4
 rs_20d: -4.73
-pe: 9.9
-pb: 1.36
+pe: 9.5
+pb: 1.31
 eps: 3024.1
 roe: 12.99
 roa: 3.99
-market_cap: 38040.0
+market_cap: 36487.4
 dividend_yield: 3.67
 foreign_net_bn: -3.56
 foreign_net_5d_bn: -4.98
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, plx]
 
 ## Nhận định tự động
 
-PLX (HOSE · Dầu khí) — Thận trọng (Tổng hợp 42.0/100 | KT 24.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 27.5 (quá bán), ADX 40.4 (xu hướng giảm), CMF -0.411. Định giá: P/E 9.9x, P/B 1.36x, ROE 13.0% (điểm CB 67). Tổ chức: Ngoại phiên -3.6 tỷ, 5P -5.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 27.60 | KC 31.40 | SL 26.44. Mẫu hình: Nén BB, Quá bán RSI, Phân kỳ dương RSI.
+PLX (HOSE · Dầu khí) — Thận trọng (Tổng hợp 42.0/100 | KT 24.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 27.5 (quá bán), ADX 40.4 (xu hướng giảm), CMF -0.411. Định giá: P/E 9.5x, P/B 1.31x, ROE 13.0% (điểm CB 67). Tổ chức: Ngoại phiên -3.6 tỷ, 5P -5.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 27.60 | KC 31.40 | SL 26.44. Mẫu hình: Nén BB, Quá bán RSI, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 28.2 (-4.08% 1P · -8.89% 20P) | **GTGD TB 20P:** 39.21 tỷ
 - **Điểm số:** Composite **42** (Thận trọng) — KT 24 · CB 67.2 · Tổ chức 50.7
 - **Kế hoạch ATR:** Hỗ trợ 20P 27.6 · Kháng cự 20P 31.4 · Cắt lỗ 26.44 · Mục tiêu 30.84 (R:R 1.82)
-- **Cơ bản:** P/E 9.9 · P/B 1.36 · ROE 12.99% · EPS 3024.1 · Vốn hóa 38040.0 tỷ
+- **Cơ bản:** P/E 9.5 · P/B 1.31 · ROE 12.99% · EPS 3024.1 · Vốn hóa 36487.4 tỷ
 - **Tổ chức:** Ngoại 1P -3.56 tỷ · 5P -4.98 tỷ · 20P 38.76 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB, Quá bán RSI, Phân kỳ dương RSI
 

@@ -16,12 +16,12 @@ mfi_14: 60.4
 cmf_20: 0.439
 adx_14: 19.5
 rs_20d: 11.56
-pe: 7.44
+pe: 7.4
 pb: 1.19
 eps: 2704.6
 roe: 12.37
 roa: 4.57
-market_cap: 8277.0
+market_cap: 8229.7
 dividend_yield: 0.0
 foreign_net_bn: -0.13
 foreign_net_5d_bn: -10.3
@@ -50,7 +50,7 @@ PC1 (HOSE · Điện & Tiện ích) — Tích cực (Tổng hợp 67.0/100 | KT 
 - **Giá đóng cửa:** 17.4 (-0.57% 1P · 7.41% 20P) | **GTGD TB 20P:** 25.5 tỷ
 - **Điểm số:** Composite **67** (Tích cực) — KT 76 · CB 70.1 · Tổ chức 39.6
 - **Kế hoạch ATR:** Hỗ trợ 20P 15.3 · Kháng cự 20P 18.3 · Cắt lỗ 16.38 · Mục tiêu 18.93 (R:R 0.88)
-- **Cơ bản:** P/E 7.44 · P/B 1.19 · ROE 12.37% · EPS 2704.6 · Vốn hóa 8277.0 tỷ
+- **Cơ bản:** P/E 7.4 · P/B 1.19 · ROE 12.37% · EPS 2704.6 · Vốn hóa 8229.7 tỷ
 - **Tổ chức:** Ngoại 1P -0.13 tỷ · 5P -10.3 tỷ · 20P -26.86 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

@@ -16,12 +16,12 @@ mfi_14: 62.4
 cmf_20: 0.176
 adx_14: 39.4
 rs_20d: 23.04
-pe: 5.92
-pb: 0.78
+pe: 5.52
+pb: 0.73
 eps: 2009.4
 roe: 13.98
 roa: 0.67
-market_cap: 10709.1
+market_cap: 9977.4
 dividend_yield: 0.0
 foreign_net_bn: 2.18
 foreign_net_5d_bn: 4.0
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, pcb]
 
 ## Nhận định tự động
 
-PCB (UPCOM · Khác) — Tích cực (Tổng hợp 68.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20. RSI 50.6 (trung tính), ADX 39.4 (xu hướng tăng), CMF +0.176. Định giá: P/E 5.9x, P/B 0.78x, ROE 14.0% (điểm CB 63). Tổ chức: Ngoại phiên +2.2 tỷ, 5P +4.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.80 | KC 12.70 | SL 9.16. Mẫu hình: MACD cắt xuống.
+PCB (UPCOM · Khác) — Tích cực (Tổng hợp 68.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20. RSI 50.6 (trung tính), ADX 39.4 (xu hướng tăng), CMF +0.176. Định giá: P/E 5.5x, P/B 0.73x, ROE 14.0% (điểm CB 63). Tổ chức: Ngoại phiên +2.2 tỷ, 5P +4.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.80 | KC 12.70 | SL 9.16. Mẫu hình: MACD cắt xuống.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 10.7 (-7.76% 1P · 18.89% 20P) | **GTGD TB 20P:** 11.54 tỷ
 - **Điểm số:** Composite **68** (Tích cực) — KT 73 · CB 62.7 · Tổ chức 64.6
 - **Kế hoạch ATR:** Hỗ trợ 20P 8.8 · Kháng cự 20P 12.7 · Cắt lỗ 9.16 · Mục tiêu 13.01 (R:R 1.3)
-- **Cơ bản:** P/E 5.92 · P/B 0.78 · ROE 13.98% · EPS 2009.4 · Vốn hóa 10709.1 tỷ
+- **Cơ bản:** P/E 5.52 · P/B 0.73 · ROE 13.98% · EPS 2009.4 · Vốn hóa 9977.4 tỷ
 - **Tổ chức:** Ngoại 1P 2.18 tỷ · 5P 4.0 tỷ · 20P 32.23 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống
 

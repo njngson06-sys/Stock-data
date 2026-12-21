@@ -16,13 +16,13 @@ mfi_14: 5.2
 cmf_20: -0.019
 adx_14: 30.9
 rs_20d: -54.25
-pe: 42.12
-pb: 5.9
+pe: 37.93
+pb: 5.31
 eps: 1645.3
 roe: 14.2
 roa: 11.63
-market_cap: 385.7
-dividend_yield: 0.66
+market_cap: 347.3
+dividend_yield: 0.73
 foreign_net_bn: 0.0
 foreign_net_5d_bn: 0.01
 foreign_net_20d_bn: 0.01
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, car]
 
 ## Nhận định tự động
 
-CAR (HNX · Khác) — Thận trọng (Tổng hợp 39.0/100 | KT 37.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 30.0 (quá bán), ADX 30.9 (xu hướng giảm), CMF -0.019. Định giá: P/E 42.1x, P/B 5.90x, ROE 14.2% (điểm CB 36). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 62.40 | KC 135.10 | SL 46.92. Mẫu hình: Quá bán RSI.
+CAR (HNX · Khác) — Thận trọng (Tổng hợp 39.0/100 | KT 37.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 30.0 (quá bán), ADX 30.9 (xu hướng giảm), CMF -0.019. Định giá: P/E 37.9x, P/B 5.31x, ROE 14.2% (điểm CB 36). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 62.40 | KC 135.10 | SL 46.92. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 62.4 (-9.96% 1P · -58.4% 20P) | **GTGD TB 20P:** 2.9 tỷ
 - **Điểm số:** Composite **39** (Thận trọng) — KT 37 · CB 35.8 · Tổ chức 50.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 62.4 · Kháng cự 20P 135.1 · Cắt lỗ 46.92 · Mục tiêu 85.62 (R:R 4.7)
-- **Cơ bản:** P/E 42.12 · P/B 5.9 · ROE 14.2% · EPS 1645.3 · Vốn hóa 385.7 tỷ
+- **Cơ bản:** P/E 37.93 · P/B 5.31 · ROE 14.2% · EPS 1645.3 · Vốn hóa 347.3 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.01 tỷ · 20P 0.01 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI
 

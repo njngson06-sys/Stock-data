@@ -16,13 +16,13 @@ mfi_14: 36.1
 cmf_20: -0.232
 adx_14: 21.4
 rs_20d: -3.29
-pe: 5.13
+pe: 5.12
 pb: 1.85
 eps: 5591.6
 roe: 26.35
 roa: 13.13
-market_cap: 3229.4
-dividend_yield: 17.28
+market_cap: 3223.7
+dividend_yield: 17.31
 foreign_net_bn: 0.1
 foreign_net_5d_bn: 1.26
 foreign_net_20d_bn: -1.74
@@ -50,7 +50,7 @@ MSH (HOSE · Khác) — Trung tính (Tổng hợp 55.0/100 | KT 30.0). Cấu tr�
 - **Giá đóng cửa:** 28.65 (-0.17% 1P · -7.44% 20P) | **GTGD TB 20P:** 3.86 tỷ
 - **Điểm số:** Composite **55** (Trung tính) — KT 30 · CB 95.5 · Tổ chức 54.5
 - **Kế hoạch ATR:** Hỗ trợ 20P 28.0 · Kháng cự 20P 31.1 · Cắt lỗ 26.92 · Mục tiêu 31.24 (R:R 1.42)
-- **Cơ bản:** P/E 5.13 · P/B 1.85 · ROE 26.35% · EPS 5591.6 · Vốn hóa 3229.4 tỷ
+- **Cơ bản:** P/E 5.12 · P/B 1.85 · ROE 26.35% · EPS 5591.6 · Vốn hóa 3223.7 tỷ
 - **Tổ chức:** Ngoại 1P 0.1 tỷ · 5P 1.26 tỷ · 20P -1.74 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống
 

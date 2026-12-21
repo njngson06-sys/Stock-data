@@ -16,12 +16,12 @@ mfi_14: 13.2
 cmf_20: 0.585
 adx_14: 37.6
 rs_20d: -6.16
-pe: 18.96
-pb: 0.81
+pe: 18.59
+pb: 0.79
 eps: 538.1
 roe: 4.32
 roa: 1.85
-market_cap: 10177.7
+market_cap: 9978.1
 dividend_yield: 0.0
 foreign_net_bn: -0.25
 foreign_net_5d_bn: -3.5
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, pdr]
 
 ## Nhận định tự động
 
-PDR (HOSE · Bất động sản) — Thận trọng (Tổng hợp 34.0/100 | KT 30.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 19.5 (quá bán), ADX 37.6 (xu hướng giảm), CMF +0.585. Định giá: P/E 19.0x, P/B 0.81x, ROE 4.3% (điểm CB 33). Tổ chức: Ngoại phiên -0.2 tỷ, 5P -3.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.76 | KC 11.30 | SL 9.37. Mẫu hình: Quá bán RSI.
+PDR (HOSE · Bất động sản) — Thận trọng (Tổng hợp 34.0/100 | KT 30.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 19.5 (quá bán), ADX 37.6 (xu hướng giảm), CMF +0.585. Định giá: P/E 18.6x, P/B 0.79x, ROE 4.3% (điểm CB 33). Tổ chức: Ngoại phiên -0.2 tỷ, 5P -3.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.76 | KC 11.30 | SL 9.37. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 10.0 (-1.96% 1P · -10.31% 20P) | **GTGD TB 20P:** 56.96 tỷ
 - **Điểm số:** Composite **34** (Thận trọng) — KT 30 · CB 32.8 · Tổ chức 48.2
 - **Kế hoạch ATR:** Hỗ trợ 20P 9.76 · Kháng cự 20P 11.3 · Cắt lỗ 9.37 · Mục tiêu 10.94 (R:R 2.07)
-- **Cơ bản:** P/E 18.96 · P/B 0.81 · ROE 4.32% · EPS 538.1 · Vốn hóa 10177.7 tỷ
+- **Cơ bản:** P/E 18.59 · P/B 0.79 · ROE 4.32% · EPS 538.1 · Vốn hóa 9978.1 tỷ
 - **Tổ chức:** Ngoại 1P -0.25 tỷ · 5P -3.5 tỷ · 20P -12.24 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI
 

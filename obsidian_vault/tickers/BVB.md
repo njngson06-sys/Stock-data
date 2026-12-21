@@ -16,12 +16,12 @@ mfi_14: 65.6
 cmf_20: 0.274
 adx_14: 16.0
 rs_20d: 9.1
-pe: 15.04
-pb: 0.96
+pe: 14.17
+pb: 0.91
 eps: 756.4
 roe: 9.43
 roa: 0.53
-market_cap: 10933.9
+market_cap: 10302.1
 dividend_yield: 0.0
 foreign_net_bn: -0.15
 foreign_net_5d_bn: 1.25
@@ -29,9 +29,9 @@ foreign_net_20d_bn: 3.55
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 76
-fundamental_score: 38.8
+fundamental_score: 47.8
 inst_flow_score: 52.2
-composite_score: 60
+composite_score: 63
 composite_badge: "Tích cực"
 patterns: "Golden Cross"
 tags: [chung-khoan, quantpulse, bvb]
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, bvb]
 
 ## Nhận định tự động
 
-BVB (HOSE · Khác) — Tích cực (Tổng hợp 60.0/100 | KT 76.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 51.9 (trung tính), ADX 16.0 (đi ngang), CMF +0.274. Định giá: P/E 15.0x, P/B 0.96x, ROE 9.4% (điểm CB 39). Tổ chức: Ngoại phiên -0.1 tỷ, 5P +1.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.85 | KC 11.90 | SL 9.96. Mẫu hình: Golden Cross.
+BVB (HOSE · Khác) — Tích cực (Tổng hợp 63.0/100 | KT 76.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 51.9 (trung tính), ADX 16.0 (đi ngang), CMF +0.274. Định giá: P/E 14.2x, P/B 0.91x, ROE 9.4% (điểm CB 48). Tổ chức: Ngoại phiên -0.1 tỷ, 5P +1.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.85 | KC 11.90 | SL 9.96. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 10.6 (-5.78% 1P · 4.95% 20P) | **GTGD TB 20P:** 15.07 tỷ
-- **Điểm số:** Composite **60** (Tích cực) — KT 76 · CB 38.8 · Tổ chức 52.2
+- **Điểm số:** Composite **63** (Tích cực) — KT 76 · CB 47.8 · Tổ chức 52.2
 - **Kế hoạch ATR:** Hỗ trợ 20P 9.85 · Kháng cự 20P 11.9 · Cắt lỗ 9.96 · Mục tiêu 11.56 (R:R 2.03)
-- **Cơ bản:** P/E 15.04 · P/B 0.96 · ROE 9.43% · EPS 756.4 · Vốn hóa 10933.9 tỷ
+- **Cơ bản:** P/E 14.17 · P/B 0.91 · ROE 9.43% · EPS 756.4 · Vốn hóa 10302.1 tỷ
 - **Tổ chức:** Ngoại 1P -0.15 tỷ · 5P 1.25 tỷ · 20P 3.55 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross
 

@@ -16,12 +16,12 @@ mfi_14: 51.0
 cmf_20: -0.026
 adx_14: 18.5
 rs_20d: 13.99
-pe: 5.83
+pe: 5.84
 pb: 1.13
 eps: 2961.3
 roe: 21.07
 roa: 12.83
-market_cap: 4592.9
+market_cap: 4606.2
 dividend_yield: 6.39
 foreign_net_bn: -2.08
 foreign_net_5d_bn: 3.7
@@ -50,7 +50,7 @@ ANV (HOSE · Thủy sản & Dệt may) — Tích cực mạnh (Tổng hợp 75.0
 - **Giá đóng cửa:** 17.3 (0.29% 1P · 9.84% 20P) | **GTGD TB 20P:** 16.78 tỷ
 - **Điểm số:** Composite **75** (Tích cực mạnh) — KT 69 · CB 100.0 · Tổ chức 54.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.9 · Kháng cự 20P 18.4 · Cắt lỗ 15.99 · Mục tiêu 19.27 (R:R 0.84)
-- **Cơ bản:** P/E 5.83 · P/B 1.13 · ROE 21.07% · EPS 2961.3 · Vốn hóa 4592.9 tỷ
+- **Cơ bản:** P/E 5.84 · P/B 1.13 · ROE 21.07% · EPS 2961.3 · Vốn hóa 4606.2 tỷ
 - **Tổ chức:** Ngoại 1P -2.08 tỷ · 5P 3.7 tỷ · 20P 5.29 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

@@ -16,13 +16,13 @@ mfi_14: 23.2
 cmf_20: -0.396
 adx_14: 41.2
 rs_20d: -7.61
-pe: 14.06
-pb: 1.16
+pe: 13.56
+pb: 1.12
 eps: 1216.5
 roe: 8.54
 roa: 3.83
-market_cap: 19703.2
-dividend_yield: 3.24
+market_cap: 19011.8
+dividend_yield: 3.35
 foreign_net_bn: -6.63
 foreign_net_5d_bn: -10.65
 foreign_net_20d_bn: -0.78
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, vci]
 
 ## Nhận định tự động
 
-VCI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 33.0/100 | KT 13.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.5 (quá bán), ADX 41.2 (xu hướng giảm), CMF -0.396. Định giá: P/E 14.1x, P/B 1.16x, ROE 8.5% (điểm CB 57). Tổ chức: Ngoại phiên -6.6 tỷ, 5P -10.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 16.50 | KC 19.10 | SL 15.44. Mẫu hình: Quá bán RSI.
+VCI (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 33.0/100 | KT 13.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.5 (quá bán), ADX 41.2 (xu hướng giảm), CMF -0.396. Định giá: P/E 13.6x, P/B 1.12x, ROE 8.5% (điểm CB 57). Tổ chức: Ngoại phiên -6.6 tỷ, 5P -10.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 16.50 | KC 19.10 | SL 15.44. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 16.5 (-3.51% 1P · -11.76% 20P) | **GTGD TB 20P:** 114.18 tỷ
 - **Điểm số:** Composite **33** (Thận trọng) — KT 13 · CB 56.7 · Tổ chức 48.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 16.5 · Kháng cự 20P 19.1 · Cắt lỗ 15.44 · Mục tiêu 18.09 (R:R 2.45)
-- **Cơ bản:** P/E 14.06 · P/B 1.16 · ROE 8.54% · EPS 1216.5 · Vốn hóa 19703.2 tỷ
+- **Cơ bản:** P/E 13.56 · P/B 1.12 · ROE 8.54% · EPS 1216.5 · Vốn hóa 19011.8 tỷ
 - **Tổ chức:** Ngoại 1P -6.63 tỷ · 5P -10.65 tỷ · 20P -0.78 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI
 

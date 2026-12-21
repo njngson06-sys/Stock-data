@@ -16,12 +16,12 @@ mfi_14: 49.0
 cmf_20: 0.149
 adx_14: 22.2
 rs_20d: 2.14
-pe: 15.92
-pb: 1.2
+pe: 15.55
+pb: 1.17
 eps: 939.2
 roe: 7.85
 roa: 0.8
-market_cap: 51858.6
+market_cap: 50644.5
 dividend_yield: 0.0
 foreign_net_bn: 0.87
 foreign_net_5d_bn: 0.49
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, ssb]
 
 ## Nhận định tự động
 
-SSB (HOSE · Ngân hàng) — Thận trọng (Tổng hợp 40.0/100 | KT 37.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.9 (trung tính), ADX 22.2 (xu hướng yếu), CMF +0.149. Định giá: P/E 15.9x, P/B 1.20x, ROE 7.8% (điểm CB 39). Tổ chức: Ngoại phiên +0.9 tỷ, 5P +0.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.00 | KC 16.60 | SL 13.47.
+SSB (HOSE · Ngân hàng) — Thận trọng (Tổng hợp 40.0/100 | KT 37.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 42.9 (trung tính), ADX 22.2 (xu hướng yếu), CMF +0.149. Định giá: P/E 15.5x, P/B 1.17x, ROE 7.8% (điểm CB 39). Tổ chức: Ngoại phiên +0.9 tỷ, 5P +0.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.00 | KC 16.60 | SL 13.47.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 14.6 (-2.34% 1P · -2.01% 20P) | **GTGD TB 20P:** 39.72 tỷ
 - **Điểm số:** Composite **40** (Thận trọng) — KT 37 · CB 38.8 · Tổ chức 50.0
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.0 · Kháng cự 20P 16.6 · Cắt lỗ 13.47 · Mục tiêu 16.29 (R:R 1.78)
-- **Cơ bản:** P/E 15.92 · P/B 1.2 · ROE 7.85% · EPS 939.2 · Vốn hóa 51858.6 tỷ
+- **Cơ bản:** P/E 15.55 · P/B 1.17 · ROE 7.85% · EPS 939.2 · Vốn hóa 50644.5 tỷ
 - **Tổ chức:** Ngoại 1P 0.87 tỷ · 5P 0.49 tỷ · 20P -3.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

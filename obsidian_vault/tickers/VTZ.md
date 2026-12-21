@@ -16,12 +16,12 @@ mfi_14: 44.7
 cmf_20: -0.039
 adx_14: 24.1
 rs_20d: 3.23
-pe: 22.35
-pb: 1.65
+pe: 22.51
+pb: 1.66
 eps: 899.3
 roe: 7.67
 roa: 2.0
-market_cap: 1530.8
+market_cap: 1541.5
 dividend_yield: 0.0
 foreign_net_bn: -0.84
 foreign_net_5d_bn: -3.86
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, vtz]
 
 ## Nhận định tự động
 
-VTZ (HNX · Khác) — Thận trọng (Tổng hợp 38.0/100 | KT 43.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 49.9 (trung tính), ADX 24.1 (xu hướng yếu), CMF -0.039. Định giá: P/E 22.4x, P/B 1.65x, ROE 7.7% (điểm CB 28). Tổ chức: Ngoại phiên -0.8 tỷ, 5P -3.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.48 | KC 20.12 | SL 17.58. Mẫu hình: Death Cross.
+VTZ (HNX · Khác) — Thận trọng (Tổng hợp 38.0/100 | KT 43.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 49.9 (trung tính), ADX 24.1 (xu hướng yếu), CMF -0.039. Định giá: P/E 22.5x, P/B 1.66x, ROE 7.7% (điểm CB 28). Tổ chức: Ngoại phiên -0.8 tỷ, 5P -3.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.48 | KC 20.12 | SL 17.58. Mẫu hình: Death Cross.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 18.4 (0.55% 1P · -0.93% 20P) | **GTGD TB 20P:** 10.65 tỷ
 - **Điểm số:** Composite **38** (Thận trọng) — KT 43 · CB 28.4 · Tổ chức 42.0
 - **Kế hoạch ATR:** Hỗ trợ 20P 17.48 · Kháng cự 20P 20.12 · Cắt lỗ 17.58 · Mục tiêu 19.63 (R:R 2.1)
-- **Cơ bản:** P/E 22.35 · P/B 1.65 · ROE 7.67% · EPS 899.3 · Vốn hóa 1530.8 tỷ
+- **Cơ bản:** P/E 22.51 · P/B 1.66 · ROE 7.67% · EPS 899.3 · Vốn hóa 1541.5 tỷ
 - **Tổ chức:** Ngoại 1P -0.84 tỷ · 5P -3.86 tỷ · 20P -5.22 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Death Cross
 

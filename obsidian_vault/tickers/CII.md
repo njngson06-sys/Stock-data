@@ -16,13 +16,13 @@ mfi_14: 35.2
 cmf_20: -0.368
 adx_14: 35.5
 rs_20d: -13.21
-pe: 73.79
-pb: 0.8
+pe: 69.66
+pb: 0.76
 eps: 157.2
 roe: 0.84
 roa: 0.26
-market_cap: 7783.4
-dividend_yield: 0.34
+market_cap: 7347.3
+dividend_yield: 0.36
 foreign_net_bn: -15.6
 foreign_net_5d_bn: -20.29
 foreign_net_20d_bn: 23.04
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, cii]
 
 ## Nhận định tự động
 
-CII (HOSE · Xây dựng & Hạ tầng) — Tiêu cực (Tổng hợp 22.0/100 | KT 12.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.0 (quá bán), ADX 35.5 (xu hướng giảm), CMF -0.368. Định giá: P/E 73.8x, P/B 0.80x, ROE 0.8% (điểm CB 21). Tổ chức: Ngoại phiên -15.6 tỷ, 5P -20.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.85 | KC 13.85 | SL 9.98. Mẫu hình: Quá bán RSI.
+CII (HOSE · Xây dựng & Hạ tầng) — Tiêu cực (Tổng hợp 22.0/100 | KT 12.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.0 (quá bán), ADX 35.5 (xu hướng giảm), CMF -0.368. Định giá: P/E 69.7x, P/B 0.76x, ROE 0.8% (điểm CB 21). Tổ chức: Ngoại phiên -15.6 tỷ, 5P -20.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 10.85 | KC 13.85 | SL 9.98. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 10.95 (-5.6% 1P · -17.36% 20P) | **GTGD TB 20P:** 116.15 tỷ
 - **Điểm số:** Composite **22** (Tiêu cực) — KT 12 · CB 20.9 · Tổ chức 47.5
 - **Kế hoạch ATR:** Hỗ trợ 20P 10.85 · Kháng cự 20P 13.85 · Cắt lỗ 9.98 · Mục tiêu 12.4 (R:R 2.99)
-- **Cơ bản:** P/E 73.79 · P/B 0.8 · ROE 0.84% · EPS 157.2 · Vốn hóa 7783.4 tỷ
+- **Cơ bản:** P/E 69.66 · P/B 0.76 · ROE 0.84% · EPS 157.2 · Vốn hóa 7347.3 tỷ
 - **Tổ chức:** Ngoại 1P -15.6 tỷ · 5P -20.29 tỷ · 20P 23.04 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI
 

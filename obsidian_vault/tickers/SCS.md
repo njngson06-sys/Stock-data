@@ -16,13 +16,13 @@ mfi_14: 31.0
 cmf_20: -0.019
 adx_14: 24.3
 rs_20d: 1.99
-pe: 5.34
+pe: 5.32
 pb: 2.18
 eps: 7216.0
 roe: 44.44
 roa: 34.28
-market_cap: 3969.3
-dividend_yield: 12.96
+market_cap: 3959.0
+dividend_yield: 12.99
 foreign_net_bn: -0.33
 foreign_net_5d_bn: -0.05
 foreign_net_20d_bn: -14.55
@@ -50,7 +50,7 @@ SCS (HOSE · Cảng & Vận tải) — Trung tính (Tổng hợp 52.0/100 | KT 3
 - **Giá đóng cửa:** 38.4 (-0.26% 1P · -2.17% 20P) | **GTGD TB 20P:** 3.17 tỷ
 - **Điểm số:** Composite **52** (Trung tính) — KT 33 · CB 95.5 · Tổ chức 35.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 37.9 · Kháng cự 20P 39.45 · Cắt lỗ 37.49 · Mục tiêu 39.76 (R:R 1.16)
-- **Cơ bản:** P/E 5.34 · P/B 2.18 · ROE 44.44% · EPS 7216.0 · Vốn hóa 3969.3 tỷ
+- **Cơ bản:** P/E 5.32 · P/B 2.18 · ROE 44.44% · EPS 7216.0 · Vốn hóa 3959.0 tỷ
 - **Tổ chức:** Ngoại 1P -0.33 tỷ · 5P -0.05 tỷ · 20P -14.55 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 

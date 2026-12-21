@@ -16,13 +16,13 @@ mfi_14: 58.0
 cmf_20: 0.084
 adx_14: 17.3
 rs_20d: 6.61
-pe: 10.73
-pb: 2.07
+pe: 10.66
+pb: 2.05
 eps: 5086.7
 roe: 19.5
 roa: 13.33
-market_cap: 5270.4
-dividend_yield: 8.08
+market_cap: 5231.8
+dividend_yield: 8.13
 foreign_net_bn: -2.13
 foreign_net_5d_bn: -0.39
 foreign_net_20d_bn: 22.53
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, tlg]
 
 ## Nhận định tự động
 
-TLG (HOSE · Khác) — Tích cực (Tổng hợp 63.0/100 | KT 56.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 48.7 (trung tính), ADX 17.3 (đi ngang), CMF +0.084. Định giá: P/E 10.7x, P/B 2.07x, ROE 19.5% (điểm CB 81). Tổ chức: Ngoại phiên -2.1 tỷ, 5P -0.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 51.20 | KC 58.90 | SL 51.55. Mẫu hình: Golden Cross, MACD cắt xuống.
+TLG (HOSE · Khác) — Tích cực (Tổng hợp 63.0/100 | KT 56.0). Cần theo dõi lấy lại MA20/MA50; trên MA200. RSI 48.7 (trung tính), ADX 17.3 (đi ngang), CMF +0.084. Định giá: P/E 10.7x, P/B 2.05x, ROE 19.5% (điểm CB 81). Tổ chức: Ngoại phiên -2.1 tỷ, 5P -0.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 51.20 | KC 58.90 | SL 51.55. Mẫu hình: Golden Cross, MACD cắt xuống.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 54.2 (-0.73% 1P · 2.46% 20P) | **GTGD TB 20P:** 21.93 tỷ
 - **Điểm số:** Composite **63** (Tích cực) — KT 56 · CB 80.6 · Tổ chức 52.8
 - **Kế hoạch ATR:** Hỗ trợ 20P 51.2 · Kháng cự 20P 58.9 · Cắt lỗ 51.55 · Mục tiêu 58.17 (R:R 1.78)
-- **Cơ bản:** P/E 10.73 · P/B 2.07 · ROE 19.5% · EPS 5086.7 · Vốn hóa 5270.4 tỷ
+- **Cơ bản:** P/E 10.66 · P/B 2.05 · ROE 19.5% · EPS 5086.7 · Vốn hóa 5231.8 tỷ
 - **Tổ chức:** Ngoại 1P -2.13 tỷ · 5P -0.39 tỷ · 20P 22.53 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross, MACD cắt xuống
 

@@ -16,12 +16,12 @@ mfi_14: 61.7
 cmf_20: 0.169
 adx_14: 20.0
 rs_20d: 12.79
-pe: 23.02
-pb: 0.86
+pe: 22.61
+pb: 0.85
 eps: 397.0
 roe: 3.69
 roa: 2.04
-market_cap: 405.8
+market_cap: 398.6
 dividend_yield: 0.01
 foreign_net_bn: 0.0
 foreign_net_5d_bn: 0.0
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, hnm]
 
 ## Nhận định tự động
 
-HNM (UPCOM · Khác) — Trung tính (Tổng hợp 57.0/100 | KT 80.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 57.0 (trung tính), ADX 20.0 (đi ngang), CMF +0.169. Định giá: P/E 23.0x, P/B 0.86x, ROE 3.7% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 7.80 | KC 9.40 | SL 8.15.
+HNM (UPCOM · Khác) — Trung tính (Tổng hợp 57.0/100 | KT 80.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 57.0 (trung tính), ADX 20.0 (đi ngang), CMF +0.169. Định giá: P/E 22.6x, P/B 0.85x, ROE 3.7% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 7.80 | KC 9.40 | SL 8.15.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 8.8 (-3.3% 1P · 8.64% 20P) | **GTGD TB 20P:** 3.22 tỷ
 - **Điểm số:** Composite **57** (Trung tính) — KT 80 · CB 23.9 · Tổ chức 50.0
 - **Kế hoạch ATR:** Hỗ trợ 20P 7.8 · Kháng cự 20P 9.4 · Cắt lỗ 8.15 · Mục tiêu 9.78 (R:R 0.92)
-- **Cơ bản:** P/E 23.02 · P/B 0.86 · ROE 3.69% · EPS 397.0 · Vốn hóa 405.8 tỷ
+- **Cơ bản:** P/E 22.61 · P/B 0.85 · ROE 3.69% · EPS 397.0 · Vốn hóa 398.6 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

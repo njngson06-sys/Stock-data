@@ -9,20 +9,20 @@ close: 88.1
 pct_1d: -5.78
 pct_5d: -8.23
 pct_20d: -8.89
-avg_val_20d: 2.46
-vol_ratio: 3.9
+avg_val_20d: 2.47
+vol_ratio: 3.91
 rsi_14: 28.3
-mfi_14: 19.7
+mfi_14: 19.6
 cmf_20: -0.078
 adx_14: 12.4
 rs_20d: -4.74
-pe: 5.26
-pb: 4.19
+pe: 4.96
+pb: 3.95
 eps: 17779.6
 roe: 84.05
 roa: 46.59
-market_cap: 28050.0
-dividend_yield: 0.07
+market_cap: 26430.0
+dividend_yield: 0.08
 foreign_net_bn: 0.0
 foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: 0.0
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, ksv]
 
 ## Nhận định tự động
 
-KSV (HNX · Khác) — Thận trọng (Tổng hợp 43.0/100 | KT 20.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.3 (quá bán), ADX 12.4 (đi ngang), CMF -0.078. Định giá: P/E 5.3x, P/B 4.19x, ROE 84.1% (điểm CB 78). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 87.00 | KC 104.30 | SL 81.77. Mẫu hình: MACD cắt xuống, Quá bán RSI.
+KSV (HNX · Khác) — Thận trọng (Tổng hợp 43.0/100 | KT 20.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 28.3 (quá bán), ADX 12.4 (đi ngang), CMF -0.078. Định giá: P/E 5.0x, P/B 3.95x, ROE 84.1% (điểm CB 78). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 87.00 | KC 104.30 | SL 81.77. Mẫu hình: MACD cắt xuống, Quá bán RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 88.1 (-5.78% 1P · -8.89% 20P) | **GTGD TB 20P:** 2.46 tỷ
+- **Giá đóng cửa:** 88.1 (-5.78% 1P · -8.89% 20P) | **GTGD TB 20P:** 2.47 tỷ
 - **Điểm số:** Composite **43** (Thận trọng) — KT 20 · CB 77.6 · Tổ chức 50.0
 - **Kế hoạch ATR:** Hỗ trợ 20P 87.0 · Kháng cự 20P 104.3 · Cắt lỗ 81.77 · Mục tiêu 97.59 (R:R 2.56)
-- **Cơ bản:** P/E 5.26 · P/B 4.19 · ROE 84.05% · EPS 17779.6 · Vốn hóa 28050.0 tỷ
+- **Cơ bản:** P/E 4.96 · P/B 3.95 · ROE 84.05% · EPS 17779.6 · Vốn hóa 26430.0 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống, Quá bán RSI
 

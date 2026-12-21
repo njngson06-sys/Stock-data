@@ -16,12 +16,12 @@ mfi_14: 54.9
 cmf_20: 0.656
 adx_14: 24.6
 rs_20d: 8.25
-pe: 11.88
+pe: 11.91
 pb: 1.59
 eps: 1673.4
 roe: 14.3
 roa: 1.52
-market_cap: 74412.0
+market_cap: 74646.0
 dividend_yield: 0.0
 foreign_net_bn: -23.51
 foreign_net_5d_bn: -137.79
@@ -50,7 +50,7 @@ MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 64.0/100 | KT 86.0). C�
 - **Giá đóng cửa:** 15.95 (0.31% 1P · 4.1% 20P) | **GTGD TB 20P:** 123.61 tỷ
 - **Điểm số:** Composite **64** (Tích cực) — KT 86 · CB 53.7 · Tổ chức 22.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 16.05 · Cắt lỗ 15.32 · Mục tiêu 16.9 (R:R 1.5)
-- **Cơ bản:** P/E 11.88 · P/B 1.59 · ROE 14.3% · EPS 1673.4 · Vốn hóa 74412.0 tỷ
+- **Cơ bản:** P/E 11.91 · P/B 1.59 · ROE 14.3% · EPS 1673.4 · Vốn hóa 74646.0 tỷ
 - **Tổ chức:** Ngoại 1P -23.51 tỷ · 5P -137.79 tỷ · 20P -314.46 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh
 

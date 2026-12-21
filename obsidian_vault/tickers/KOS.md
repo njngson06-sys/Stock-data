@@ -16,12 +16,12 @@ mfi_14: 55.3
 cmf_20: -0.11
 adx_14: 63.5
 rs_20d: -2.49
-pe: 37.21
-pb: 0.26
+pe: 34.62
+pb: 0.25
 eps: 77.1
 roe: 0.71
 roa: 0.34
-market_cap: 621.3
+market_cap: 578.0
 dividend_yield: 0.0
 foreign_net_bn: -1.77
 foreign_net_5d_bn: -1.98
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, kos]
 
 ## Nhận định tự động
 
-KOS (HOSE · Bất động sản) — Thận trọng (Tổng hợp 31.0/100 | KT 31.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 33.2 (trung tính), ADX 63.5 (xu hướng giảm), CMF -0.110. Định giá: P/E 37.2x, P/B 0.26x, ROE 0.7% (điểm CB 21). Tổ chức: Ngoại phiên -1.8 tỷ, 5P -2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.23 | KC 2.92 | SL 2.24.
+KOS (HOSE · Bất động sản) — Thận trọng (Tổng hợp 31.0/100 | KT 31.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 33.2 (trung tính), ADX 63.5 (xu hướng giảm), CMF -0.110. Định giá: P/E 34.6x, P/B 0.25x, ROE 0.7% (điểm CB 21). Tổ chức: Ngoại phiên -1.8 tỷ, 5P -2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.23 | KC 2.92 | SL 2.24.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 2.67 (-6.97% 1P · -6.64% 20P) | **GTGD TB 20P:** 8.86 tỷ
 - **Điểm số:** Composite **31** (Thận trọng) — KT 31 · CB 20.9 · Tổ chức 45.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 2.23 · Kháng cự 20P 2.92 · Cắt lỗ 2.24 · Mục tiêu 3.31 (R:R 0.59)
-- **Cơ bản:** P/E 37.21 · P/B 0.26 · ROE 0.71% · EPS 77.1 · Vốn hóa 621.3 tỷ
+- **Cơ bản:** P/E 34.62 · P/B 0.25 · ROE 0.71% · EPS 77.1 · Vốn hóa 578.0 tỷ
 - **Tổ chức:** Ngoại 1P -1.77 tỷ · 5P -1.98 tỷ · 20P -2.55 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

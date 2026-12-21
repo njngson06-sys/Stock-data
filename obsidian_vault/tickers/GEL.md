@@ -16,12 +16,12 @@ mfi_14: 62.8
 cmf_20: -0.071
 adx_14: 21.0
 rs_20d: -1.68
-pe: 180.39
-pb: 1.67
+pe: 172.74
+pb: 1.6
 eps: 130.8
 roe: 0.56
 roa: 0.22
-market_cap: 21004.0
+market_cap: 20114.0
 dividend_yield: 0.0
 foreign_net_bn: -1.61
 foreign_net_5d_bn: -9.02
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, gel]
 
 ## Nhận định tự động
 
-GEL (HOSE · Khác) — Tiêu cực (Tổng hợp 27.0/100 | KT 26.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.8 (trung tính), ADX 21.0 (xu hướng yếu), CMF -0.071. Định giá: P/E 180.4x, P/B 1.67x, ROE 0.6% (điểm CB 16). Tổ chức: Ngoại phiên -1.6 tỷ, 5P -9.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.95 | KC 24.45 | SL 20.72. Mẫu hình: Nén BB.
+GEL (HOSE · Khác) — Tiêu cực (Tổng hợp 27.0/100 | KT 26.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.8 (trung tính), ADX 21.0 (xu hướng yếu), CMF -0.071. Định giá: P/E 172.7x, P/B 1.60x, ROE 0.6% (điểm CB 16). Tổ chức: Ngoại phiên -1.6 tỷ, 5P -9.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 21.95 | KC 24.45 | SL 20.72. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 22.6 (-4.24% 1P · -5.83% 20P) | **GTGD TB 20P:** 23.76 tỷ
 - **Điểm số:** Composite **27** (Tiêu cực) — KT 26 · CB 16.4 · Tổ chức 45.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 21.95 · Kháng cự 20P 24.45 · Cắt lỗ 20.72 · Mục tiêu 25.42 (R:R 0.98)
-- **Cơ bản:** P/E 180.39 · P/B 1.67 · ROE 0.56% · EPS 130.8 · Vốn hóa 21004.0 tỷ
+- **Cơ bản:** P/E 172.74 · P/B 1.6 · ROE 0.56% · EPS 130.8 · Vốn hóa 20114.0 tỷ
 - **Tổ chức:** Ngoại 1P -1.61 tỷ · 5P -9.02 tỷ · 20P 15.59 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 

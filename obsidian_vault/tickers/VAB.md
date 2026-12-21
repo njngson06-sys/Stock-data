@@ -16,12 +16,12 @@ mfi_14: 61.0
 cmf_20: -0.122
 adx_14: 22.6
 rs_20d: 9.15
-pe: 5.95
+pe: 5.94
 pb: 0.77
 eps: 1591.7
 roe: 13.72
 roa: 0.99
-market_cap: 8542.7
+market_cap: 8524.6
 dividend_yield: 0.0
 foreign_net_bn: 5.3
 foreign_net_5d_bn: 5.36
@@ -50,7 +50,7 @@ VAB (HOSE · Khác) — Tích cực (Tổng hợp 72.0/100 | KT 80.0). Cấu tr�
 - **Giá đóng cửa:** 9.45 (-0.21% 1P · 5.0% 20P) | **GTGD TB 20P:** 7.7 tỷ
 - **Điểm số:** Composite **72** (Tích cực) — KT 80 · CB 62.7 · Tổ chức 67.3
 - **Kế hoạch ATR:** Hỗ trợ 20P 8.93 · Kháng cự 20P 9.82 · Cắt lỗ 8.99 · Mục tiêu 10.14 (R:R 0.8)
-- **Cơ bản:** P/E 5.95 · P/B 0.77 · ROE 13.72% · EPS 1591.7 · Vốn hóa 8542.7 tỷ
+- **Cơ bản:** P/E 5.94 · P/B 0.77 · ROE 13.72% · EPS 1591.7 · Vốn hóa 8524.6 tỷ
 - **Tổ chức:** Ngoại 1P 5.3 tỷ · 5P 5.36 tỷ · 20P 12.4 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt lên, Ngoại gom mạnh
 

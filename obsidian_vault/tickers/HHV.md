@@ -16,12 +16,12 @@ mfi_14: 38.3
 cmf_20: -0.329
 adx_14: 17.9
 rs_20d: -1.4
-pe: 7.45
-pb: 0.44
+pe: 7.27
+pb: 0.43
 eps: 1194.4
 roe: 5.42
 roa: 1.68
-market_cap: 5113.2
+market_cap: 4986.8
 dividend_yield: 0.0
 foreign_net_bn: -1.33
 foreign_net_5d_bn: -3.61
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, hhv]
 
 ## Nhận định tự động
 
-HHV (HOSE · Xây dựng & Hạ tầng) — Thận trọng (Tổng hợp 41.0/100 | KT 30.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 36.7 (trung tính), ADX 17.9 (đi ngang), CMF -0.329. Định giá: P/E 7.5x, P/B 0.44x, ROE 5.4% (điểm CB 58). Tổ chức: Ngoại phiên -1.3 tỷ, 5P -3.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.62 | KC 9.28 | SL 8.30. Mẫu hình: Phân kỳ dương RSI.
+HHV (HOSE · Xây dựng & Hạ tầng) — Thận trọng (Tổng hợp 41.0/100 | KT 30.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 36.7 (trung tính), ADX 17.9 (đi ngang), CMF -0.329. Định giá: P/E 7.3x, P/B 0.43x, ROE 5.4% (điểm CB 58). Tổ chức: Ngoại phiên -1.3 tỷ, 5P -3.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.62 | KC 9.28 | SL 8.30. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 8.68 (-2.47% 1P · -5.55% 20P) | **GTGD TB 20P:** 15.34 tỷ
 - **Điểm số:** Composite **41** (Thận trọng) — KT 30 · CB 58.2 · Tổ chức 44.5
 - **Kế hoạch ATR:** Hỗ trợ 20P 8.62 · Kháng cự 20P 9.28 · Cắt lỗ 8.3 · Mục tiêu 9.24 (R:R 1.59)
-- **Cơ bản:** P/E 7.45 · P/B 0.44 · ROE 5.42% · EPS 1194.4 · Vốn hóa 5113.2 tỷ
+- **Cơ bản:** P/E 7.27 · P/B 0.43 · ROE 5.42% · EPS 1194.4 · Vốn hóa 4986.8 tỷ
 - **Tổ chức:** Ngoại 1P -1.33 tỷ · 5P -3.61 tỷ · 20P -6.47 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ dương RSI
 

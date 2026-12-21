@@ -16,12 +16,12 @@ mfi_14: 70.5
 cmf_20: 0.201
 adx_14: 29.4
 rs_20d: 17.15
-pe: 27.45
-pb: 1.37
+pe: 26.74
+pb: 1.33
 eps: 633.9
 roe: 6.71
 roa: 2.84
-market_cap: 24510.8
+market_cap: 23876.9
 dividend_yield: 0.0
 foreign_net_bn: 1.04
 foreign_net_5d_bn: 3.02
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, lps]
 
 ## Nhận định tự động
 
-LPS (HOSE · Khác) — Trung tính (Tổng hợp 57.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20. RSI 59.4 (trung tính), ADX 29.4 (xu hướng tăng), CMF +0.201. Định giá: P/E 27.4x, P/B 1.37x, ROE 6.7% (điểm CB 28). Tổ chức: Ngoại phiên +1.0 tỷ, 5P +3.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.30 | KC 17.60 | SL 15.63.
+LPS (HOSE · Khác) — Trung tính (Tổng hợp 57.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20. RSI 59.4 (trung tính), ADX 29.4 (xu hướng tăng), CMF +0.201. Định giá: P/E 26.7x, P/B 1.33x, ROE 6.7% (điểm CB 28). Tổ chức: Ngoại phiên +1.0 tỷ, 5P +3.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.30 | KC 17.60 | SL 15.63.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 16.95 (-2.59% 1P · 13.0% 20P) | **GTGD TB 20P:** 11.48 tỷ
 - **Điểm số:** Composite **57** (Trung tính) — KT 73 · CB 28.4 · Tổ chức 57.5
 - **Kế hoạch ATR:** Hỗ trợ 20P 14.3 · Kháng cự 20P 17.6 · Cắt lỗ 15.63 · Mục tiêu 18.93 (R:R 0.49)
-- **Cơ bản:** P/E 27.45 · P/B 1.37 · ROE 6.71% · EPS 633.9 · Vốn hóa 24510.8 tỷ
+- **Cơ bản:** P/E 26.74 · P/B 1.33 · ROE 6.71% · EPS 633.9 · Vốn hóa 23876.9 tỷ
 - **Tổ chức:** Ngoại 1P 1.04 tỷ · 5P 3.02 tỷ · 20P 10.71 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 

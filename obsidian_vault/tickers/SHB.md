@@ -16,12 +16,12 @@ mfi_14: 51.5
 cmf_20: 0.207
 adx_14: 17.9
 rs_20d: 2.72
-pe: 3.99
+pe: 4.03
 pb: 0.69
 eps: 2796.2
 roe: 18.96
 roa: 1.47
-market_cap: 54505.8
+market_cap: 55040.1
 dividend_yield: 0.0
 foreign_net_bn: -0.1
 foreign_net_5d_bn: -58.42
@@ -50,7 +50,7 @@ SHB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 62.0/100 | KT 61.0). C�
 - **Giá đóng cửa:** 10.3 (0.98% 1P · -1.44% 20P) | **GTGD TB 20P:** 244.13 tỷ
 - **Điểm số:** Composite **62** (Tích cực) — KT 61 · CB 74.6 · Tổ chức 45.1
 - **Kế hoạch ATR:** Hỗ trợ 20P 10.0 · Kháng cự 20P 10.5 · Cắt lỗ 9.93 · Mục tiêu 10.86 (R:R 0.54)
-- **Cơ bản:** P/E 3.99 · P/B 0.69 · ROE 18.96% · EPS 2796.2 · Vốn hóa 54505.8 tỷ
+- **Cơ bản:** P/E 4.03 · P/B 0.69 · ROE 18.96% · EPS 2796.2 · Vốn hóa 55040.1 tỷ
 - **Tổ chức:** Ngoại 1P -0.1 tỷ · 5P -58.42 tỷ · 20P -49.26 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB
 

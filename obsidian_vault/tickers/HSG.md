@@ -16,12 +16,12 @@ mfi_14: 59.9
 cmf_20: -0.154
 adx_14: 22.4
 rs_20d: 3.66
-pe: 12.82
-pb: 0.67
+pe: 13.08
+pb: 0.69
 eps: 772.1
 roe: 5.37
 roa: 2.88
-market_cap: 7991.9
+market_cap: 8153.4
 dividend_yield: 0.0
 foreign_net_bn: 6.66
 foreign_net_5d_bn: -38.41
@@ -43,14 +43,14 @@ tags: [chung-khoan, quantpulse, hsg]
 
 ## Nhận định tự động
 
-HSG (HOSE · Thép & Kim loại) — Trung tính (Tổng hợp 48.0/100 | KT 54.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.1 (trung tính), ADX 22.4 (xu hướng yếu), CMF -0.154. Định giá: P/E 12.8x, P/B 0.67x, ROE 5.4% (điểm CB 51). Tổ chức: Ngoại phiên +6.7 tỷ, 5P -38.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.01 | KC 10.70 | SL 9.51. Mẫu hình: Ngoại xả mạnh.
+HSG (HOSE · Thép & Kim loại) — Trung tính (Tổng hợp 48.0/100 | KT 54.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 49.1 (trung tính), ADX 22.4 (xu hướng yếu), CMF -0.154. Định giá: P/E 13.1x, P/B 0.69x, ROE 5.4% (điểm CB 51). Tổ chức: Ngoại phiên +6.7 tỷ, 5P -38.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 9.01 | KC 10.70 | SL 9.51. Mẫu hình: Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
 - **Giá đóng cửa:** 10.1 (2.02% 1P · -0.49% 20P) | **GTGD TB 20P:** 36.21 tỷ
 - **Điểm số:** Composite **48** (Trung tính) — KT 54 · CB 50.7 · Tổ chức 26.9
 - **Kế hoạch ATR:** Hỗ trợ 20P 9.01 · Kháng cự 20P 10.7 · Cắt lỗ 9.51 · Mục tiêu 10.99 (R:R 1.01)
-- **Cơ bản:** P/E 12.82 · P/B 0.67 · ROE 5.37% · EPS 772.1 · Vốn hóa 7991.9 tỷ
+- **Cơ bản:** P/E 13.08 · P/B 0.69 · ROE 5.37% · EPS 772.1 · Vốn hóa 8153.4 tỷ
 - **Tổ chức:** Ngoại 1P 6.66 tỷ · 5P -38.41 tỷ · 20P -48.54 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Ngoại xả mạnh
 
