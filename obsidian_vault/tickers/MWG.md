@@ -1,37 +1,37 @@
 ---
 ticker: "MWG"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "Bán lẻ"
 company_name: "Công ty Cổ phần đầu tư Thế giới di động"
-close: 69.3
-pct_1d: -0.43
-pct_5d: 0.0
-pct_20d: -3.88
-avg_val_20d: 176.25
-vol_ratio: 0.73
-rsi_14: 44.0
-mfi_14: 65.0
-cmf_20: 0.003
-adx_14: 23.4
-rs_20d: -1.14
-pe: 9.19
-pb: 2.25
+close: 68.0
+pct_1d: -1.88
+pct_5d: -3.0
+pct_20d: -5.16
+avg_val_20d: 168.69
+vol_ratio: 0.47
+rsi_14: 38.9
+mfi_14: 67.7
+cmf_20: -0.071
+adx_14: 23.7
+rs_20d: -1.63
+pe: 9.15
+pb: 2.24
 eps: 7576.1
 roe: 29.47
 roa: 12.14
-market_cap: 102708.3
+market_cap: 102265.6
 dividend_yield: 1.44
-foreign_net_bn: -0.0
-foreign_net_5d_bn: 0.19
-foreign_net_20d_bn: -0.28
+foreign_net_bn: -0.06
+foreign_net_5d_bn: -1.26
+foreign_net_20d_bn: 1.29
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 42
+quant_score: 33
 fundamental_score: 85.1
-inst_flow_score: 50.0
-composite_score: 57
+inst_flow_score: 49.9
+composite_score: 52
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, mwg]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, mwg]
 
 # MWG — Công ty Cổ phần đầu tư Thế giới di động
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Bán lẻ**
 
 ## Nhận định tự động
 
-MWG (HOSE · Bán lẻ) — Trung tính (Tổng hợp 57.0/100 | KT 42.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.0 (trung tính), ADX 23.4 (xu hướng yếu), CMF +0.003. Định giá: P/E 9.2x, P/B 2.25x, ROE 29.5% (điểm CB 85). Tổ chức: Ngoại phiên -0.0 tỷ, 5P +0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 67.00 | KC 71.80 | SL 66.36.
+MWG (HOSE · Bán lẻ) — Trung tính (Tổng hợp 52.0/100 | KT 33.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 38.9 (trung tính), ADX 23.7 (xu hướng yếu), CMF -0.071. Định giá: P/E 9.1x, P/B 2.24x, ROE 29.5% (điểm CB 85). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -1.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 67.00 | KC 71.60 | SL 64.99.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 69.3 (-0.43% 1P · -3.88% 20P) | **GTGD TB 20P:** 176.25 tỷ
-- **Điểm số:** Composite **57** (Trung tính) — KT 42 · CB 85.1 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 67.0 · Kháng cự 20P 71.8 · Cắt lỗ 66.36 · Mục tiêu 73.72 (R:R 0.85)
-- **Cơ bản:** P/E 9.19 · P/B 2.25 · ROE 29.47% · EPS 7576.1 · Vốn hóa 102708.3 tỷ
-- **Tổ chức:** Ngoại 1P -0.0 tỷ · 5P 0.19 tỷ · 20P -0.28 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 68.0 (-1.88% 1P · -5.16% 20P) | **GTGD TB 20P:** 168.69 tỷ
+- **Điểm số:** Composite **52** (Trung tính) — KT 33 · CB 85.1 · Tổ chức 49.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 67.0 · Kháng cự 20P 71.6 · Cắt lỗ 64.99 · Mục tiêu 72.51 (R:R 1.2)
+- **Cơ bản:** P/E 9.15 · P/B 2.24 · ROE 29.47% · EPS 7576.1 · Vốn hóa 102265.6 tỷ
+- **Tổ chức:** Ngoại 1P -0.06 tỷ · 5P -1.26 tỷ · 20P 1.29 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Tin tức gần đây

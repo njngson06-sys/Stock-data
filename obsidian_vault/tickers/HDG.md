@@ -1,58 +1,58 @@
 ---
 ticker: "HDG"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "Bất động sản"
 company_name: "Công ty Cổ phần Tập đoàn Hà Đô"
-close: 15.95
-pct_1d: -3.04
-pct_5d: -2.74
-pct_20d: -4.2
-avg_val_20d: 32.1
-vol_ratio: 1.25
-rsi_14: 48.2
-mfi_14: 60.3
-cmf_20: -0.243
-adx_14: 15.6
-rs_20d: -1.46
-pe: 8.23
-pb: 0.94
+close: 16.2
+pct_1d: 1.57
+pct_5d: -2.41
+pct_20d: 0.62
+avg_val_20d: 31.75
+vol_ratio: 1.05
+rsi_14: 51.3
+mfi_14: 58.3
+cmf_20: -0.199
+adx_14: 15.1
+rs_20d: 4.15
+pe: 7.98
+pb: 0.91
 eps: 1999.1
 roe: 9.68
 roa: 5.61
-market_cap: 6694.4
-dividend_yield: 2.76
-foreign_net_bn: -3.96
-foreign_net_5d_bn: -17.62
-foreign_net_20d_bn: 26.94
+market_cap: 6491.0
+dividend_yield: 2.85
+foreign_net_bn: 5.1
+foreign_net_5d_bn: -13.66
+foreign_net_20d_bn: 29.87
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 37
+quant_score: 53
 fundamental_score: 65.7
-inst_flow_score: 42.6
-composite_score: 47
+inst_flow_score: 45.1
+composite_score: 55
 composite_badge: "Trung tính"
-patterns: "MACD cắt xuống, Ngoại xả mạnh"
+patterns: "MACD cắt xuống"
 tags: [chung-khoan, quantpulse, hdg]
 ---
 
 # HDG — Công ty Cổ phần Tập đoàn Hà Đô
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Bất động sản**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Bất động sản**
 
 ## Nhận định tự động
 
-HDG (HOSE · Bất động sản) — Trung tính (Tổng hợp 47.0/100 | KT 37.0). Giữ trên MA50, đang tích lũy quanh MA20; dưới MA200. RSI 48.2 (trung tính), ADX 15.6 (đi ngang), CMF -0.243. Định giá: P/E 8.2x, P/B 0.94x, ROE 9.7% (điểm CB 66). Tổ chức: Ngoại phiên -4.0 tỷ, 5P -17.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.90 | KC 17.25 | SL 14.74. Mẫu hình: MACD cắt xuống, Ngoại xả mạnh.
+HDG (HOSE · Bất động sản) — Trung tính (Tổng hợp 55.0/100 | KT 53.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); dưới MA200. RSI 51.3 (trung tính), ADX 15.1 (đi ngang), CMF -0.199. Định giá: P/E 8.0x, P/B 0.91x, ROE 9.7% (điểm CB 66). Tổ chức: Ngoại phiên +5.1 tỷ, 5P -13.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.90 | KC 17.25 | SL 14.93. Mẫu hình: MACD cắt xuống.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 15.95 (-3.04% 1P · -4.2% 20P) | **GTGD TB 20P:** 32.1 tỷ
-- **Điểm số:** Composite **47** (Trung tính) — KT 37 · CB 65.7 · Tổ chức 42.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 14.9 · Kháng cự 20P 17.25 · Cắt lỗ 14.74 · Mục tiêu 17.77 (R:R 1.07)
-- **Cơ bản:** P/E 8.23 · P/B 0.94 · ROE 9.68% · EPS 1999.1 · Vốn hóa 6694.4 tỷ
-- **Tổ chức:** Ngoại 1P -3.96 tỷ · 5P -17.62 tỷ · 20P 26.94 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** MACD cắt xuống, Ngoại xả mạnh
+- **Giá đóng cửa:** 16.2 (1.57% 1P · 0.62% 20P) | **GTGD TB 20P:** 31.75 tỷ
+- **Điểm số:** Composite **55** (Trung tính) — KT 53 · CB 65.7 · Tổ chức 45.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 14.9 · Kháng cự 20P 17.25 · Cắt lỗ 14.93 · Mục tiêu 18.11 (R:R 0.83)
+- **Cơ bản:** P/E 7.98 · P/B 0.91 · ROE 9.68% · EPS 1999.1 · Vốn hóa 6491.0 tỷ
+- **Tổ chức:** Ngoại 1P 5.1 tỷ · 5P -13.66 tỷ · 20P 29.87 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** MACD cắt xuống
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

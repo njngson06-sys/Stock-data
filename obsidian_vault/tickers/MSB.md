@@ -1,58 +1,58 @@
 ---
 ticker: "MSB"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "Ngân hàng"
 company_name: "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam"
-close: 15.9
-pct_1d: 0.95
+close: 15.95
+pct_1d: 0.31
 pct_5d: 0.95
-pct_20d: 3.77
-avg_val_20d: 121.44
-vol_ratio: 1.6
-rsi_14: 67.8
-mfi_14: 55.8
-cmf_20: 0.683
-adx_14: 24.8
-rs_20d: 6.51
-pe: 11.76
-pb: 1.57
+pct_20d: 4.1
+avg_val_20d: 121.33
+vol_ratio: 0.47
+rsi_14: 68.7
+mfi_14: 53.6
+cmf_20: 0.664
+adx_14: 24.6
+rs_20d: 7.63
+pe: 11.88
+pb: 1.59
 eps: 1673.4
 roe: 14.3
 roa: 1.52
-market_cap: 73710.0
+market_cap: 74412.0
 dividend_yield: 0.0
-foreign_net_bn: 35.74
-foreign_net_5d_bn: -119.72
-foreign_net_20d_bn: -306.88
+foreign_net_bn: -12.13
+foreign_net_5d_bn: -126.4
+foreign_net_20d_bn: -303.08
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 96
+quant_score: 85
 fundamental_score: 53.7
-inst_flow_score: 24.7
-composite_score: 69
+inst_flow_score: 23.8
+composite_score: 63
 composite_badge: "Tích cực"
-patterns: "Breakout KL, Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh"
+patterns: "Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, msb]
 ---
 
 # MSB — Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 
 ## Nhận định tự động
 
-MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 69.0/100 | KT 96.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 67.8 (trung tính), ADX 24.8 (xu hướng yếu), CMF +0.683. Định giá: P/E 11.8x, P/B 1.57x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên +35.7 tỷ, 5P -119.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 15.90 | SL 15.25. Mẫu hình: Breakout KL, Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
+MSB (HOSE · Ngân hàng) — Tích cực (Tổng hợp 63.0/100 | KT 85.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 68.7 (trung tính), ADX 24.6 (xu hướng yếu), CMF +0.664. Định giá: P/E 11.9x, P/B 1.59x, ROE 14.3% (điểm CB 54). Tổ chức: Ngoại phiên -12.1 tỷ, 5P -126.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 14.16 | KC 16.05 | SL 15.32. Mẫu hình: Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 15.9 (0.95% 1P · 3.77% 20P) | **GTGD TB 20P:** 121.44 tỷ
-- **Điểm số:** Composite **69** (Tích cực) — KT 96 · CB 53.7 · Tổ chức 24.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 15.9 · Cắt lỗ 15.25 · Mục tiêu 16.87 (R:R 1.5)
-- **Cơ bản:** P/E 11.76 · P/B 1.57 · ROE 14.3% · EPS 1673.4 · Vốn hóa 73710.0 tỷ
-- **Tổ chức:** Ngoại 1P 35.74 tỷ · 5P -119.72 tỷ · 20P -306.88 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Breakout KL, Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh
+- **Giá đóng cửa:** 15.95 (0.31% 1P · 4.1% 20P) | **GTGD TB 20P:** 121.33 tỷ
+- **Điểm số:** Composite **63** (Tích cực) — KT 85 · CB 53.7 · Tổ chức 23.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 14.16 · Kháng cự 20P 16.05 · Cắt lỗ 15.32 · Mục tiêu 16.9 (R:R 1.5)
+- **Cơ bản:** P/E 11.88 · P/B 1.59 · ROE 14.3% · EPS 1673.4 · Vốn hóa 74412.0 tỷ
+- **Tổ chức:** Ngoại 1P -12.13 tỷ · 5P -126.4 tỷ · 20P -303.08 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Phân kỳ âm RSI, Gần đỉnh 52T, Ngoại xả mạnh
 
 ## Tin tức gần đây
 

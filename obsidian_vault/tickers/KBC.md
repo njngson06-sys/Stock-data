@@ -1,58 +1,58 @@
 ---
 ticker: "KBC"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "KCN & Cao su"
 company_name: "Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP"
-close: 26.0
-pct_1d: -1.7
-pct_5d: -2.99
-pct_20d: -1.7
-avg_val_20d: 27.95
-vol_ratio: 0.84
-rsi_14: 40.7
-mfi_14: 56.0
-cmf_20: 0.417
-adx_14: 19.1
-rs_20d: 1.04
-pe: 14.23
-pb: 0.96
+close: 25.6
+pct_1d: -1.54
+pct_5d: -4.48
+pct_20d: -3.03
+avg_val_20d: 27.86
+vol_ratio: 0.57
+rsi_14: 34.5
+mfi_14: 51.8
+cmf_20: 0.379
+adx_14: 20.0
+rs_20d: 0.5
+pe: 13.98
+pb: 0.94
 eps: 1859.3
 roe: 6.5
 roa: 2.44
-market_cap: 24909.4
+market_cap: 24485.6
 dividend_yield: 0.0
-foreign_net_bn: -1.98
-foreign_net_5d_bn: -15.65
-foreign_net_20d_bn: -70.98
+foreign_net_bn: -0.43
+foreign_net_5d_bn: -12.9
+foreign_net_20d_bn: -72.15
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 41
+quant_score: 38
 fundamental_score: 50.7
-inst_flow_score: 32.3
-composite_score: 42
+inst_flow_score: 33.9
+composite_score: 41
 composite_badge: "Thận trọng"
-patterns: "MACD cắt xuống, Nén BB, Ngoại xả mạnh"
+patterns: "MACD cắt xuống, Nén BB"
 tags: [chung-khoan, quantpulse, kbc]
 ---
 
 # KBC — Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 
 ## Nhận định tự động
 
-KBC (HOSE · KCN & Cao su) — Thận trọng (Tổng hợp 42.0/100 | KT 41.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.7 (trung tính), ADX 19.1 (đi ngang), CMF +0.417. Định giá: P/E 14.2x, P/B 0.96x, ROE 6.5% (điểm CB 51). Tổ chức: Ngoại phiên -2.0 tỷ, 5P -15.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 25.00 | KC 27.00 | SL 25.03. Mẫu hình: MACD cắt xuống, Nén BB, Ngoại xả mạnh.
+KBC (HOSE · KCN & Cao su) — Thận trọng (Tổng hợp 41.0/100 | KT 38.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 34.5 (trung tính), ADX 20.0 (xu hướng yếu), CMF +0.379. Định giá: P/E 14.0x, P/B 0.94x, ROE 6.5% (điểm CB 51). Tổ chức: Ngoại phiên -0.4 tỷ, 5P -12.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 25.00 | KC 27.00 | SL 24.62. Mẫu hình: MACD cắt xuống, Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 26.0 (-1.7% 1P · -1.7% 20P) | **GTGD TB 20P:** 27.95 tỷ
-- **Điểm số:** Composite **42** (Thận trọng) — KT 41 · CB 50.7 · Tổ chức 32.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 25.0 · Kháng cự 20P 27.0 · Cắt lỗ 25.03 · Mục tiêu 27.46 (R:R 1.03)
-- **Cơ bản:** P/E 14.23 · P/B 0.96 · ROE 6.5% · EPS 1859.3 · Vốn hóa 24909.4 tỷ
-- **Tổ chức:** Ngoại 1P -1.98 tỷ · 5P -15.65 tỷ · 20P -70.98 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** MACD cắt xuống, Nén BB, Ngoại xả mạnh
+- **Giá đóng cửa:** 25.6 (-1.54% 1P · -3.03% 20P) | **GTGD TB 20P:** 27.86 tỷ
+- **Điểm số:** Composite **41** (Thận trọng) — KT 38 · CB 50.7 · Tổ chức 33.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 25.0 · Kháng cự 20P 27.0 · Cắt lỗ 24.62 · Mục tiêu 27.08 (R:R 1.42)
+- **Cơ bản:** P/E 13.98 · P/B 0.94 · ROE 6.5% · EPS 1859.3 · Vốn hóa 24485.6 tỷ
+- **Tổ chức:** Ngoại 1P -0.43 tỷ · 5P -12.9 tỷ · 20P -72.15 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** MACD cắt xuống, Nén BB
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

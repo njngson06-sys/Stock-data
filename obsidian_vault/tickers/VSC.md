@@ -1,37 +1,37 @@
 ---
 ticker: "VSC"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Container Việt Nam"
-close: 12.2
-pct_1d: -1.21
-pct_5d: 0.83
-pct_20d: -7.22
-avg_val_20d: 57.02
-vol_ratio: 1.14
-rsi_14: 44.3
-mfi_14: 54.8
-cmf_20: -0.432
-adx_14: 19.3
-rs_20d: -4.48
-pe: 18.15
-pb: 0.83
+close: 11.85
+pct_1d: -2.87
+pct_5d: -2.87
+pct_20d: -8.49
+avg_val_20d: 56.32
+vol_ratio: 1.06
+rsi_14: 38.9
+mfi_14: 47.3
+cmf_20: -0.431
+adx_14: 19.9
+rs_20d: -4.96
+pe: 17.93
+pb: 0.82
 eps: 680.6
 roe: 3.79
 roa: 1.82
-market_cap: 4623.5
+market_cap: 4567.3
 dividend_yield: 0.0
-foreign_net_bn: 0.88
-foreign_net_5d_bn: -3.75
-foreign_net_20d_bn: -6.13
+foreign_net_bn: -3.15
+foreign_net_5d_bn: -2.87
+foreign_net_20d_bn: -6.59
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 32
+quant_score: 24
 fundamental_score: 32.8
-inst_flow_score: 48.5
-composite_score: 36
+inst_flow_score: 48.7
+composite_score: 32
 composite_badge: "Thận trọng"
 patterns: ""
 tags: [chung-khoan, quantpulse, vsc]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, vsc]
 
 # VSC — Công ty Cổ phần Container Việt Nam
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-VSC (HOSE · Khác) — Thận trọng (Tổng hợp 36.0/100 | KT 32.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.3 (trung tính), ADX 19.3 (đi ngang), CMF -0.432. Định giá: P/E 18.1x, P/B 0.83x, ROE 3.8% (điểm CB 33). Tổ chức: Ngoại phiên +0.9 tỷ, 5P -3.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.60 | KC 13.35 | SL 11.38.
+VSC (HOSE · Khác) — Thận trọng (Tổng hợp 32.0/100 | KT 24.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 38.9 (trung tính), ADX 19.9 (đi ngang), CMF -0.431. Định giá: P/E 17.9x, P/B 0.82x, ROE 3.8% (điểm CB 33). Tổ chức: Ngoại phiên -3.1 tỷ, 5P -2.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 11.60 | KC 13.35 | SL 11.02.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 12.2 (-1.21% 1P · -7.22% 20P) | **GTGD TB 20P:** 57.02 tỷ
-- **Điểm số:** Composite **36** (Thận trọng) — KT 32 · CB 32.8 · Tổ chức 48.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 11.6 · Kháng cự 20P 13.35 · Cắt lỗ 11.38 · Mục tiêu 13.43 (R:R 1.4)
-- **Cơ bản:** P/E 18.15 · P/B 0.83 · ROE 3.79% · EPS 680.6 · Vốn hóa 4623.5 tỷ
-- **Tổ chức:** Ngoại 1P 0.88 tỷ · 5P -3.75 tỷ · 20P -6.13 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 11.85 (-2.87% 1P · -8.49% 20P) | **GTGD TB 20P:** 56.32 tỷ
+- **Điểm số:** Composite **32** (Thận trọng) — KT 24 · CB 32.8 · Tổ chức 48.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 11.6 · Kháng cự 20P 13.35 · Cắt lỗ 11.02 · Mục tiêu 13.09 (R:R 1.81)
+- **Cơ bản:** P/E 17.93 · P/B 0.82 · ROE 3.79% · EPS 680.6 · Vốn hóa 4567.3 tỷ
+- **Tổ chức:** Ngoại 1P -3.15 tỷ · 5P -2.87 tỷ · 20P -6.59 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân

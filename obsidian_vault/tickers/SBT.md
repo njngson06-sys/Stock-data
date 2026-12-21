@@ -1,58 +1,58 @@
 ---
 ticker: "SBT"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "Thực phẩm & Nông nghiệp"
 company_name: "Công ty Cổ phần Thành Thành Công - Biên Hòa"
-close: 21.8
-pct_1d: 1.87
-pct_5d: 0.69
-pct_20d: 3.32
-avg_val_20d: 24.33
-vol_ratio: 1.56
-rsi_14: 63.4
-mfi_14: 84.3
-cmf_20: 0.758
-adx_14: 17.1
-rs_20d: 6.06
-pe: 25.69
-pb: 1.64
+close: 21.35
+pct_1d: -2.06
+pct_5d: -1.61
+pct_20d: 1.18
+avg_val_20d: 23.85
+vol_ratio: 0.53
+rsi_14: 46.0
+mfi_14: 79.8
+cmf_20: 0.711
+adx_14: 16.3
+rs_20d: 4.71
+pe: 26.17
+pb: 1.68
 eps: 852.4
 roe: 6.49
 roa: 2.13
-market_cap: 20463.7
-dividend_yield: 0.46
-foreign_net_bn: 11.08
-foreign_net_5d_bn: 6.57
-foreign_net_20d_bn: 30.47
+market_cap: 20846.2
+dividend_yield: 0.45
+foreign_net_bn: -2.73
+foreign_net_5d_bn: 0.79
+foreign_net_20d_bn: 29.44
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 86
+quant_score: 56
 fundamental_score: 28.4
-inst_flow_score: 58.6
-composite_score: 63
-composite_badge: "Tích cực"
-patterns: "Breakout KL, Golden Cross"
+inst_flow_score: 54.3
+composite_score: 47
+composite_badge: "Trung tính"
+patterns: "Golden Cross"
 tags: [chung-khoan, quantpulse, sbt]
 ---
 
 # SBT — Công ty Cổ phần Thành Thành Công - Biên Hòa
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Thực phẩm & Nông nghiệp**
 
 ## Nhận định tự động
 
-SBT (HOSE · Thực phẩm & Nông nghiệp) — Tích cực (Tổng hợp 63.0/100 | KT 86.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 63.4 (trung tính), ADX 17.1 (đi ngang), CMF +0.758. Định giá: P/E 25.7x, P/B 1.64x, ROE 6.5% (điểm CB 28). Tổ chức: Ngoại phiên +11.1 tỷ, 5P +6.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.80 | KC 21.80 | SL 21.24. Mẫu hình: Breakout KL, Golden Cross.
+SBT (HOSE · Thực phẩm & Nông nghiệp) — Trung tính (Tổng hợp 47.0/100 | KT 56.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 46.0 (trung tính), ADX 16.3 (đi ngang), CMF +0.711. Định giá: P/E 26.2x, P/B 1.68x, ROE 6.5% (điểm CB 28). Tổ chức: Ngoại phiên -2.7 tỷ, 5P +0.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.80 | KC 21.80 | SL 20.75. Mẫu hình: Golden Cross.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 21.8 (1.87% 1P · 3.32% 20P) | **GTGD TB 20P:** 24.33 tỷ
-- **Điểm số:** Composite **63** (Tích cực) — KT 86 · CB 28.4 · Tổ chức 58.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 20.8 · Kháng cự 20P 21.8 · Cắt lỗ 21.24 · Mục tiêu 22.64 (R:R 1.5)
-- **Cơ bản:** P/E 25.69 · P/B 1.64 · ROE 6.49% · EPS 852.4 · Vốn hóa 20463.7 tỷ
-- **Tổ chức:** Ngoại 1P 11.08 tỷ · 5P 6.57 tỷ · 20P 30.47 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Breakout KL, Golden Cross
+- **Giá đóng cửa:** 21.35 (-2.06% 1P · 1.18% 20P) | **GTGD TB 20P:** 23.85 tỷ
+- **Điểm số:** Composite **47** (Trung tính) — KT 56 · CB 28.4 · Tổ chức 54.3
+- **Kế hoạch ATR:** Hỗ trợ 20P 20.8 · Kháng cự 20P 21.8 · Cắt lỗ 20.75 · Mục tiêu 22.25 (R:R 0.75)
+- **Cơ bản:** P/E 26.17 · P/B 1.68 · ROE 6.49% · EPS 852.4 · Vốn hóa 20846.2 tỷ
+- **Tổ chức:** Ngoại 1P -2.73 tỷ · 5P 0.79 tỷ · 20P 29.44 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Golden Cross
 
 ## Tin tức gần đây
 

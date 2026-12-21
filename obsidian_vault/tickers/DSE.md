@@ -1,37 +1,37 @@
 ---
 ticker: "DSE"
 type: stock-note
-date: "2026-12-18"
+date: "2026-12-21"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty cổ phần Chứng khoán DNSE"
-close: 18.5
-pct_1d: 0.54
-pct_5d: 1.09
-pct_20d: -5.61
-avg_val_20d: 6.15
-vol_ratio: 1.3
-rsi_14: 31.3
-mfi_14: 34.3
-cmf_20: 0.279
-adx_14: 55.3
-rs_20d: -2.87
-pe: 54.32
+close: 18.45
+pct_1d: -0.27
+pct_5d: 0.82
+pct_20d: -6.11
+avg_val_20d: 5.93
+vol_ratio: 0.5
+rsi_14: 30.4
+mfi_14: 36.6
+cmf_20: 0.203
+adx_14: 54.0
+rs_20d: -2.58
+pe: 54.62
 pb: 1.44
 eps: 338.7
 roe: 2.92
 roa: 0.96
-market_cap: 7879.8
-dividend_yield: 3.04
-foreign_net_bn: 1.9
-foreign_net_5d_bn: -1.66
-foreign_net_20d_bn: -20.12
+market_cap: 7922.6
+dividend_yield: 3.03
+foreign_net_bn: -0.48
+foreign_net_5d_bn: -2.03
+foreign_net_20d_bn: -18.39
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 32
+quant_score: 35
 fundamental_score: 22.4
-inst_flow_score: 35.3
-composite_score: 30
+inst_flow_score: 34.5
+composite_score: 31
 composite_badge: "Thận trọng"
 patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, dse]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, dse]
 
 # DSE — Công ty cổ phần Chứng khoán DNSE
 
-> Liên kết báo cáo ngày: [[2026-12-18]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-DSE (HOSE · Khác) — Thận trọng (Tổng hợp 30.0/100 | KT 32.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 31.3 (trung tính), ADX 55.3 (xu hướng giảm), CMF +0.279. Định giá: P/E 54.3x, P/B 1.44x, ROE 2.9% (điểm CB 22). Tổ chức: Ngoại phiên +1.9 tỷ, 5P -1.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.95 | KC 19.65 | SL 17.95. Mẫu hình: Phân kỳ dương RSI.
+DSE (HOSE · Khác) — Thận trọng (Tổng hợp 31.0/100 | KT 35.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 30.4 (trung tính), ADX 54.0 (xu hướng giảm), CMF +0.203. Định giá: P/E 54.6x, P/B 1.44x, ROE 2.9% (điểm CB 22). Tổ chức: Ngoại phiên -0.5 tỷ, 5P -2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.95 | KC 19.65 | SL 17.92. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 18.5 (0.54% 1P · -5.61% 20P) | **GTGD TB 20P:** 6.15 tỷ
-- **Điểm số:** Composite **30** (Thận trọng) — KT 32 · CB 22.4 · Tổ chức 35.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.95 · Kháng cự 20P 19.65 · Cắt lỗ 17.95 · Mục tiêu 19.33 (R:R 2.08)
-- **Cơ bản:** P/E 54.32 · P/B 1.44 · ROE 2.92% · EPS 338.7 · Vốn hóa 7879.8 tỷ
-- **Tổ chức:** Ngoại 1P 1.9 tỷ · 5P -1.66 tỷ · 20P -20.12 tỷ | Tự doanh 5P 0.0 tỷ
+- **Giá đóng cửa:** 18.45 (-0.27% 1P · -6.11% 20P) | **GTGD TB 20P:** 5.93 tỷ
+- **Điểm số:** Composite **31** (Thận trọng) — KT 35 · CB 22.4 · Tổ chức 34.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.95 · Kháng cự 20P 19.65 · Cắt lỗ 17.92 · Mục tiêu 19.25 (R:R 2.24)
+- **Cơ bản:** P/E 54.62 · P/B 1.44 · ROE 2.92% · EPS 338.7 · Vốn hóa 7922.6 tỷ
+- **Tổ chức:** Ngoại 1P -0.48 tỷ · 5P -2.03 tỷ · 20P -18.39 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ dương RSI
 
 ## Ghi chú cá nhân
