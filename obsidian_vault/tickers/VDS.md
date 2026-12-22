@@ -1,21 +1,21 @@
 ---
 ticker: "VDS"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Chứng khoán Rồng Việt (VDSC)"
-close: 7.84
-pct_1d: -3.8
-pct_5d: -6.56
-pct_20d: -15.24
-avg_val_20d: 3.01
-vol_ratio: 1.38
-rsi_14: 25.3
+close: 7.82
+pct_1d: -0.26
+pct_5d: -6.35
+pct_20d: -15.73
+avg_val_20d: 2.91
+vol_ratio: 0.33
+rsi_14: 25.0
 mfi_14: 24.8
-cmf_20: -0.405
-adx_14: 34.7
-rs_20d: -11.09
+cmf_20: -0.441
+adx_14: 36.0
+rs_20d: -10.45
 pe: 9.59
 pb: 0.85
 eps: -301.2
@@ -23,35 +23,35 @@ roe: -2.71
 roa: -1.05
 market_cap: 2345.7
 dividend_yield: 0.0
-foreign_net_bn: -0.33
-foreign_net_5d_bn: -0.21
-foreign_net_20d_bn: -1.35
+foreign_net_bn: -0.09
+foreign_net_5d_bn: -0.32
+foreign_net_20d_bn: -1.44
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 11
+quant_score: 13
 fundamental_score: 46.3
-inst_flow_score: 47.4
-composite_score: 29
-composite_badge: "Tiêu cực"
+inst_flow_score: 46.5
+composite_score: 30
+composite_badge: "Thận trọng"
 patterns: "Quá bán RSI"
 tags: [chung-khoan, quantpulse, vds]
 ---
 
 # VDS — Công ty Cổ phần Chứng khoán Rồng Việt (VDSC)
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-VDS (HOSE · Khác) — Tiêu cực (Tổng hợp 29.0/100 | KT 11.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 25.3 (quá bán), ADX 34.7 (xu hướng giảm), CMF -0.405. Định giá: P/E 9.6x, P/B 0.85x, ROE -2.7% (điểm CB 46). Tổ chức: Ngoại phiên -0.3 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 7.80 | KC 9.40 | SL 7.25. Mẫu hình: Quá bán RSI.
+VDS (HOSE · Khác) — Thận trọng (Tổng hợp 30.0/100 | KT 13.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 25.0 (quá bán), ADX 36.0 (xu hướng giảm), CMF -0.441. Định giá: P/E 9.6x, P/B 0.85x, ROE -2.7% (điểm CB 46). Tổ chức: Ngoại phiên -0.1 tỷ, 5P -0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 7.80 | KC 9.40 | SL 7.26. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 7.84 (-3.8% 1P · -15.24% 20P) | **GTGD TB 20P:** 3.01 tỷ
-- **Điểm số:** Composite **29** (Tiêu cực) — KT 11 · CB 46.3 · Tổ chức 47.4
-- **Kế hoạch ATR:** Hỗ trợ 20P 7.8 · Kháng cự 20P 9.4 · Cắt lỗ 7.25 · Mục tiêu 8.72 (R:R 2.66)
+- **Giá đóng cửa:** 7.82 (-0.26% 1P · -15.73% 20P) | **GTGD TB 20P:** 2.91 tỷ
+- **Điểm số:** Composite **30** (Thận trọng) — KT 13 · CB 46.3 · Tổ chức 46.5
+- **Kế hoạch ATR:** Hỗ trợ 20P 7.8 · Kháng cự 20P 9.4 · Cắt lỗ 7.26 · Mục tiêu 8.66 (R:R 2.83)
 - **Cơ bản:** P/E 9.59 · P/B 0.85 · ROE -2.71% · EPS -301.2 · Vốn hóa 2345.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.33 tỷ · 5P -0.21 tỷ · 20P -1.35 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -0.09 tỷ · 5P -0.32 tỷ · 20P -1.44 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI
 
 ## Tin tức gần đây

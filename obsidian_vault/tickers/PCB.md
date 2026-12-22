@@ -1,21 +1,21 @@
 ---
 ticker: "PCB"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Ngân hàng Thương mại Cổ phần Đại Chúng Việt Nam"
 close: 10.7
-pct_1d: -7.76
-pct_5d: -6.96
+pct_1d: 0.0
+pct_5d: -5.31
 pct_20d: 18.89
-avg_val_20d: 11.54
-vol_ratio: 1.3
+avg_val_20d: 11.67
+vol_ratio: 0.33
 rsi_14: 50.6
-mfi_14: 62.4
-cmf_20: 0.176
-adx_14: 39.4
-rs_20d: 23.04
+mfi_14: 56.8
+cmf_20: 0.159
+adx_14: 38.3
+rs_20d: 24.17
 pe: 5.52
 pb: 0.73
 eps: 2009.4
@@ -23,15 +23,15 @@ roe: 13.98
 roa: 0.67
 market_cap: 9977.4
 dividend_yield: 0.0
-foreign_net_bn: 2.18
-foreign_net_5d_bn: 4.0
-foreign_net_20d_bn: 32.23
+foreign_net_bn: 1.6
+foreign_net_5d_bn: 5.18
+foreign_net_20d_bn: 33.84
 prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 73
 fundamental_score: 62.7
-inst_flow_score: 64.6
-composite_score: 68
+inst_flow_score: 66.7
+composite_score: 69
 composite_badge: "Tích cực"
 patterns: "MACD cắt xuống"
 tags: [chung-khoan, quantpulse, pcb]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, pcb]
 
 # PCB — Ngân hàng Thương mại Cổ phần Đại Chúng Việt Nam
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **UPCOM** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **UPCOM** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-PCB (UPCOM · Khác) — Tích cực (Tổng hợp 68.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20. RSI 50.6 (trung tính), ADX 39.4 (xu hướng tăng), CMF +0.176. Định giá: P/E 5.5x, P/B 0.73x, ROE 14.0% (điểm CB 63). Tổ chức: Ngoại phiên +2.2 tỷ, 5P +4.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.80 | KC 12.70 | SL 9.16. Mẫu hình: MACD cắt xuống.
+PCB (UPCOM · Khác) — Tích cực (Tổng hợp 69.0/100 | KT 73.0). Giữ trên MA50, đang tích lũy quanh MA20. RSI 50.6 (trung tính), ADX 38.3 (xu hướng tăng), CMF +0.159. Định giá: P/E 5.5x, P/B 0.73x, ROE 14.0% (điểm CB 63). Tổ chức: Ngoại phiên +1.6 tỷ, 5P +5.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.80 | KC 12.70 | SL 9.21. Mẫu hình: MACD cắt xuống.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 10.7 (-7.76% 1P · 18.89% 20P) | **GTGD TB 20P:** 11.54 tỷ
-- **Điểm số:** Composite **68** (Tích cực) — KT 73 · CB 62.7 · Tổ chức 64.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.8 · Kháng cự 20P 12.7 · Cắt lỗ 9.16 · Mục tiêu 13.01 (R:R 1.3)
+- **Giá đóng cửa:** 10.7 (0.0% 1P · 18.89% 20P) | **GTGD TB 20P:** 11.67 tỷ
+- **Điểm số:** Composite **69** (Tích cực) — KT 73 · CB 62.7 · Tổ chức 66.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.8 · Kháng cự 20P 12.7 · Cắt lỗ 9.21 · Mục tiêu 12.93 (R:R 1.35)
 - **Cơ bản:** P/E 5.52 · P/B 0.73 · ROE 13.98% · EPS 2009.4 · Vốn hóa 9977.4 tỷ
-- **Tổ chức:** Ngoại 1P 2.18 tỷ · 5P 4.0 tỷ · 20P 32.23 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 1.6 tỷ · 5P 5.18 tỷ · 20P 33.84 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống
 
 ## Ghi chú cá nhân

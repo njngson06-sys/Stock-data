@@ -1,21 +1,21 @@
 ---
 ticker: "TCM"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Thủy sản & Dệt may"
 company_name: "Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công"
-close: 13.25
-pct_1d: -2.21
-pct_5d: -2.57
-pct_20d: -10.47
-avg_val_20d: 11.32
-vol_ratio: 0.74
-rsi_14: 37.2
-mfi_14: 44.2
-cmf_20: 0.214
-adx_14: 37.6
-rs_20d: -6.32
+close: 12.8
+pct_1d: -3.4
+pct_5d: -10.49
+pct_20d: -13.51
+avg_val_20d: 10.95
+vol_ratio: 0.4
+rsi_14: 32.6
+mfi_14: 45.1
+cmf_20: 0.171
+adx_14: 38.1
+rs_20d: -8.23
 pe: 7.61
 pb: 0.64
 eps: 1741.0
@@ -23,36 +23,36 @@ roe: 8.4
 roa: 4.93
 market_cap: 1558.7
 dividend_yield: 7.19
-foreign_net_bn: -0.65
-foreign_net_5d_bn: -1.65
-foreign_net_20d_bn: -5.17
+foreign_net_bn: 0.05
+foreign_net_5d_bn: -1.37
+foreign_net_20d_bn: -5.12
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 34
+quant_score: 24
 fundamental_score: 71.6
-inst_flow_score: 46.0
-composite_score: 48
-composite_badge: "Trung tính"
-patterns: "Phân kỳ dương RSI"
+inst_flow_score: 46.3
+composite_score: 43
+composite_badge: "Thận trọng"
+patterns: "MACD cắt xuống, Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, tcm]
 ---
 
 # TCM — Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Thủy sản & Dệt may**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Thủy sản & Dệt may**
 
 ## Nhận định tự động
 
-TCM (HOSE · Thủy sản & Dệt may) — Trung tính (Tổng hợp 48.0/100 | KT 34.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.2 (trung tính), ADX 37.6 (xu hướng giảm), CMF +0.214. Định giá: P/E 7.6x, P/B 0.64x, ROE 8.4% (điểm CB 72). Tổ chức: Ngoại phiên -0.7 tỷ, 5P -1.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.65 | KC 14.85 | SL 12.24. Mẫu hình: Phân kỳ dương RSI.
+TCM (HOSE · Thủy sản & Dệt may) — Thận trọng (Tổng hợp 43.0/100 | KT 24.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 32.6 (trung tính), ADX 38.1 (xu hướng giảm), CMF +0.171. Định giá: P/E 7.6x, P/B 0.64x, ROE 8.4% (điểm CB 72). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -1.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.65 | KC 14.80 | SL 11.79. Mẫu hình: MACD cắt xuống, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 13.25 (-2.21% 1P · -10.47% 20P) | **GTGD TB 20P:** 11.32 tỷ
-- **Điểm số:** Composite **48** (Trung tính) — KT 34 · CB 71.6 · Tổ chức 46.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 12.65 · Kháng cự 20P 14.85 · Cắt lỗ 12.24 · Mục tiêu 14.77 (R:R 1.58)
+- **Giá đóng cửa:** 12.8 (-3.4% 1P · -13.51% 20P) | **GTGD TB 20P:** 10.95 tỷ
+- **Điểm số:** Composite **43** (Thận trọng) — KT 24 · CB 71.6 · Tổ chức 46.3
+- **Kế hoạch ATR:** Hỗ trợ 20P 12.65 · Kháng cự 20P 14.8 · Cắt lỗ 11.79 · Mục tiêu 14.31 (R:R 1.99)
 - **Cơ bản:** P/E 7.61 · P/B 0.64 · ROE 8.4% · EPS 1741.0 · Vốn hóa 1558.7 tỷ
-- **Tổ chức:** Ngoại 1P -0.65 tỷ · 5P -1.65 tỷ · 20P -5.17 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Phân kỳ dương RSI
+- **Tổ chức:** Ngoại 1P 0.05 tỷ · 5P -1.37 tỷ · 20P -5.12 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** MACD cắt xuống, Phân kỳ dương RSI
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

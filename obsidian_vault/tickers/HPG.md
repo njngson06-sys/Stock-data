@@ -1,21 +1,21 @@
 ---
 ticker: "HPG"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Thép & Kim loại"
 company_name: "Công ty Cổ phần Tập đoàn Hòa Phát"
-close: 19.35
-pct_1d: -2.27
-pct_5d: -2.27
-pct_20d: -5.38
-avg_val_20d: 297.88
-vol_ratio: 1.26
-rsi_14: 35.8
-mfi_14: 29.8
-cmf_20: -0.265
-adx_14: 24.8
-rs_20d: -1.23
+close: 19.3
+pct_1d: -0.26
+pct_5d: -3.74
+pct_20d: -5.39
+avg_val_20d: 291.85
+vol_ratio: 0.44
+rsi_14: 35.2
+mfi_14: 30.1
+cmf_20: -0.283
+adx_14: 26.5
+rs_20d: -0.11
 pe: 5.95
 pb: 1.1
 eps: 3250.8
@@ -23,14 +23,14 @@ roe: 19.9
 roa: 10.35
 market_cap: 163371.4
 dividend_yield: 2.35
-foreign_net_bn: 6.8
-foreign_net_5d_bn: 124.1
-foreign_net_20d_bn: 323.72
+foreign_net_bn: 6.08
+foreign_net_5d_bn: 56.65
+foreign_net_20d_bn: 329.79
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 16
+quant_score: 17
 fundamental_score: 86.6
-inst_flow_score: 60.8
+inst_flow_score: 56.9
 composite_score: 46
 composite_badge: "Trung tính"
 patterns: "MACD cắt xuống, Nén BB"
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, hpg]
 
 # HPG — Công ty Cổ phần Tập đoàn Hòa Phát
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Thép & Kim loại**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Thép & Kim loại**
 
 ## Nhận định tự động
 
-HPG (HOSE · Thép & Kim loại) — Trung tính (Tổng hợp 46.0/100 | KT 16.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 35.8 (trung tính), ADX 24.8 (xu hướng yếu), CMF -0.265. Định giá: P/E 6.0x, P/B 1.10x, ROE 19.9% (điểm CB 87). Tổ chức: Ngoại phiên +6.8 tỷ, 5P +124.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 19.35 | KC 20.65 | SL 18.58. Mẫu hình: MACD cắt xuống, Nén BB.
+HPG (HOSE · Thép & Kim loại) — Trung tính (Tổng hợp 46.0/100 | KT 17.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 35.2 (trung tính), ADX 26.5 (xu hướng giảm), CMF -0.283. Định giá: P/E 6.0x, P/B 1.10x, ROE 19.9% (điểm CB 87). Tổ chức: Ngoại phiên +6.1 tỷ, 5P +56.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 19.20 | KC 20.65 | SL 18.55. Mẫu hình: MACD cắt xuống, Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 19.35 (-2.27% 1P · -5.38% 20P) | **GTGD TB 20P:** 297.88 tỷ
-- **Điểm số:** Composite **46** (Trung tính) — KT 16 · CB 86.6 · Tổ chức 60.8
-- **Kế hoạch ATR:** Hỗ trợ 20P 19.35 · Kháng cự 20P 20.65 · Cắt lỗ 18.58 · Mục tiêu 20.51 (R:R 1.69)
+- **Giá đóng cửa:** 19.3 (-0.26% 1P · -5.39% 20P) | **GTGD TB 20P:** 291.85 tỷ
+- **Điểm số:** Composite **46** (Trung tính) — KT 17 · CB 86.6 · Tổ chức 56.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 19.2 · Kháng cự 20P 20.65 · Cắt lỗ 18.55 · Mục tiêu 20.43 (R:R 1.8)
 - **Cơ bản:** P/E 5.95 · P/B 1.1 · ROE 19.9% · EPS 3250.8 · Vốn hóa 163371.4 tỷ
-- **Tổ chức:** Ngoại 1P 6.8 tỷ · 5P 124.1 tỷ · 20P 323.72 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 6.08 tỷ · 5P 56.65 tỷ · 20P 329.79 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống, Nén BB
 
 ## Ghi chú cá nhân

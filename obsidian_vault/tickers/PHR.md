@@ -1,21 +1,21 @@
 ---
 ticker: "PHR"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "KCN & Cao su"
 company_name: "Công ty Cổ phần Cao su Phước Hòa"
-close: 27.35
-pct_1d: -2.84
-pct_5d: -1.62
-pct_20d: -0.55
-avg_val_20d: 11.0
-vol_ratio: 0.53
-rsi_14: 37.5
-mfi_14: 67.4
-cmf_20: 0.086
-adx_14: 27.4
-rs_20d: 3.61
+close: 27.15
+pct_1d: -0.73
+pct_5d: -1.99
+pct_20d: -2.69
+avg_val_20d: 10.55
+vol_ratio: 0.24
+rsi_14: 35.6
+mfi_14: 64.8
+cmf_20: 0.022
+adx_14: 27.1
+rs_20d: 2.6
 pe: 6.05
 pb: 1.37
 eps: 4519.0
@@ -23,36 +23,36 @@ roe: 24.06
 roa: 16.62
 market_cap: 6670.6
 dividend_yield: 0.03
-foreign_net_bn: -1.48
-foreign_net_5d_bn: 0.3
-foreign_net_20d_bn: -3.57
+foreign_net_bn: -0.56
+foreign_net_5d_bn: -0.07
+foreign_net_20d_bn: -4.13
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 43
+quant_score: 38
 fundamental_score: 86.6
-inst_flow_score: 49.5
-composite_score: 57
+inst_flow_score: 48.7
+composite_score: 55
 composite_badge: "Trung tính"
-patterns: "Nén BB"
+patterns: "Nén BB, Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, phr]
 ---
 
 # PHR — Công ty Cổ phần Cao su Phước Hòa
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **KCN & Cao su**
 
 ## Nhận định tự động
 
-PHR (HOSE · KCN & Cao su) — Trung tính (Tổng hợp 57.0/100 | KT 43.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 37.5 (trung tính), ADX 27.4 (xu hướng giảm), CMF +0.086. Định giá: P/E 6.1x, P/B 1.37x, ROE 24.1% (điểm CB 87). Tổ chức: Ngoại phiên -1.5 tỷ, 5P +0.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.50 | KC 28.70 | SL 26.11. Mẫu hình: Nén BB.
+PHR (HOSE · KCN & Cao su) — Trung tính (Tổng hợp 55.0/100 | KT 38.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 35.6 (trung tính), ADX 27.1 (xu hướng giảm), CMF +0.022. Định giá: P/E 6.1x, P/B 1.37x, ROE 24.1% (điểm CB 87). Tổ chức: Ngoại phiên -0.6 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.50 | KC 28.70 | SL 25.97. Mẫu hình: Nén BB, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 27.35 (-2.84% 1P · -0.55% 20P) | **GTGD TB 20P:** 11.0 tỷ
-- **Điểm số:** Composite **57** (Trung tính) — KT 43 · CB 86.6 · Tổ chức 49.5
-- **Kế hoạch ATR:** Hỗ trợ 20P 26.5 · Kháng cự 20P 28.7 · Cắt lỗ 26.11 · Mục tiêu 29.21 (R:R 1.09)
+- **Giá đóng cửa:** 27.15 (-0.73% 1P · -2.69% 20P) | **GTGD TB 20P:** 10.55 tỷ
+- **Điểm số:** Composite **55** (Trung tính) — KT 38 · CB 86.6 · Tổ chức 48.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 26.5 · Kháng cự 20P 28.7 · Cắt lỗ 25.97 · Mục tiêu 28.92 (R:R 1.31)
 - **Cơ bản:** P/E 6.05 · P/B 1.37 · ROE 24.06% · EPS 4519.0 · Vốn hóa 6670.6 tỷ
-- **Tổ chức:** Ngoại 1P -1.48 tỷ · 5P 0.3 tỷ · 20P -3.57 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Nén BB
+- **Tổ chức:** Ngoại 1P -0.56 tỷ · 5P -0.07 tỷ · 20P -4.13 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Nén BB, Phân kỳ dương RSI
 
 ## Tin tức gần đây
 

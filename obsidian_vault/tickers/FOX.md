@@ -1,21 +1,21 @@
 ---
 ticker: "FOX"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần Viễn thông FPT"
-close: 45.7
-pct_1d: -1.51
-pct_5d: -1.93
-pct_20d: 2.43
-avg_val_20d: 2.81
-vol_ratio: 0.99
-rsi_14: 45.4
-mfi_14: 44.0
-cmf_20: -0.194
-adx_14: 26.9
-rs_20d: 6.59
+close: 45.8
+pct_1d: 0.22
+pct_5d: -1.72
+pct_20d: 0.58
+avg_val_20d: 2.7
+vol_ratio: 0.1
+rsi_14: 46.0
+mfi_14: 40.0
+cmf_20: -0.227
+adx_14: 26.4
+rs_20d: 5.86
 pe: 10.44
 pb: 3.2
 eps: 5101.0
@@ -39,17 +39,17 @@ tags: [chung-khoan, quantpulse, fox]
 
 # FOX — Công ty Cổ phần Viễn thông FPT
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **UPCOM** | Ngành: **Khác**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **UPCOM** | Ngành: **Khác**
 
 ## Nhận định tự động
 
-FOX (UPCOM · Khác) — Trung tính (Tổng hợp 49.0/100 | KT 33.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 45.4 (trung tính), ADX 26.9 (xu hướng tăng), CMF -0.194. Định giá: P/E 10.4x, P/B 3.20x, ROE 30.8% (điểm CB 75). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 44.11 | KC 53.00 | SL 42.55. Mẫu hình: Golden Cross, MACD cắt xuống.
+FOX (UPCOM · Khác) — Trung tính (Tổng hợp 49.0/100 | KT 33.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 46.0 (trung tính), ADX 26.4 (xu hướng tăng), CMF -0.227. Định giá: P/E 10.4x, P/B 3.20x, ROE 30.8% (điểm CB 75). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 44.36 | KC 53.00 | SL 42.80. Mẫu hình: Golden Cross, MACD cắt xuống.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 45.7 (-1.51% 1P · 2.43% 20P) | **GTGD TB 20P:** 2.81 tỷ
+- **Giá đóng cửa:** 45.8 (0.22% 1P · 0.58% 20P) | **GTGD TB 20P:** 2.7 tỷ
 - **Điểm số:** Composite **49** (Trung tính) — KT 33 · CB 74.6 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 44.11 · Kháng cự 20P 53.0 · Cắt lỗ 42.55 · Mục tiêu 50.43 (R:R 2.32)
+- **Kế hoạch ATR:** Hỗ trợ 20P 44.36 · Kháng cự 20P 53.0 · Cắt lỗ 42.8 · Mục tiêu 50.3 (R:R 2.4)
 - **Cơ bản:** P/E 10.44 · P/B 3.2 · ROE 30.75% · EPS 5101.0 · Vốn hóa 39333.8 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Golden Cross, MACD cắt xuống

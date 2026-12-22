@@ -1,21 +1,21 @@
 ---
 ticker: "REE"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Điện & Tiện ích"
 company_name: "Công ty Cổ phần Cơ điện lạnh"
-close: 43.85
-pct_1d: -1.68
-pct_5d: -1.57
-pct_20d: -5.8
-avg_val_20d: 25.66
-vol_ratio: 0.64
-rsi_14: 40.6
-mfi_14: 52.6
-cmf_20: -0.213
-adx_14: 18.7
-rs_20d: -1.65
+close: 43.95
+pct_1d: 0.23
+pct_5d: -1.46
+pct_20d: -5.48
+avg_val_20d: 23.33
+vol_ratio: 0.1
+rsi_14: 41.5
+mfi_14: 60.9
+cmf_20: -0.225
+adx_14: 18.9
+rs_20d: -0.2
 pe: 9.93
 pb: 1.21
 eps: 4417.0
@@ -23,36 +23,36 @@ roe: 10.93
 roa: 6.73
 market_cap: 27336.0
 dividend_yield: 1.96
-foreign_net_bn: 0.26
-foreign_net_5d_bn: 0.41
-foreign_net_20d_bn: -0.12
+foreign_net_bn: 0.13
+foreign_net_5d_bn: 0.44
+foreign_net_20d_bn: 0.01
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 33
+quant_score: 34
 fundamental_score: 68.7
 inst_flow_score: 50.3
-composite_score: 47
+composite_score: 48
 composite_badge: "Trung tính"
-patterns: "Phân kỳ dương RSI"
+patterns: ""
 tags: [chung-khoan, quantpulse, ree]
 ---
 
 # REE — Công ty Cổ phần Cơ điện lạnh
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
 
 ## Nhận định tự động
 
-REE (HOSE · Điện & Tiện ích) — Trung tính (Tổng hợp 47.0/100 | KT 33.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.6 (trung tính), ADX 18.7 (đi ngang), CMF -0.213. Định giá: P/E 9.9x, P/B 1.21x, ROE 10.9% (điểm CB 69). Tổ chức: Ngoại phiên +0.3 tỷ, 5P +0.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 42.70 | KC 48.10 | SL 41.98. Mẫu hình: Phân kỳ dương RSI.
+REE (HOSE · Điện & Tiện ích) — Trung tính (Tổng hợp 48.0/100 | KT 34.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 41.5 (trung tính), ADX 18.9 (đi ngang), CMF -0.225. Định giá: P/E 9.9x, P/B 1.21x, ROE 10.9% (điểm CB 69). Tổ chức: Ngoại phiên +0.1 tỷ, 5P +0.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 42.70 | KC 48.10 | SL 42.16.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 43.85 (-1.68% 1P · -5.8% 20P) | **GTGD TB 20P:** 25.66 tỷ
-- **Điểm số:** Composite **47** (Trung tính) — KT 33 · CB 68.7 · Tổ chức 50.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 42.7 · Kháng cự 20P 48.1 · Cắt lỗ 41.98 · Mục tiêu 46.66 (R:R 2.27)
+- **Giá đóng cửa:** 43.95 (0.23% 1P · -5.48% 20P) | **GTGD TB 20P:** 23.33 tỷ
+- **Điểm số:** Composite **48** (Trung tính) — KT 34 · CB 68.7 · Tổ chức 50.3
+- **Kế hoạch ATR:** Hỗ trợ 20P 42.7 · Kháng cự 20P 48.1 · Cắt lỗ 42.16 · Mục tiêu 46.64 (R:R 2.31)
 - **Cơ bản:** P/E 9.93 · P/B 1.21 · ROE 10.93% · EPS 4417.0 · Vốn hóa 27336.0 tỷ
-- **Tổ chức:** Ngoại 1P 0.26 tỷ · 5P 0.41 tỷ · 20P -0.12 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Phân kỳ dương RSI
+- **Tổ chức:** Ngoại 1P 0.13 tỷ · 5P 0.44 tỷ · 20P 0.01 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

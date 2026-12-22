@@ -1,21 +1,21 @@
 ---
 ticker: "VIB"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Ngân hàng"
 company_name: "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam"
-close: 13.1
-pct_1d: -0.76
+close: 13.05
+pct_1d: -0.38
 pct_5d: 1.95
-pct_20d: -1.87
-avg_val_20d: 49.67
-vol_ratio: 2.08
-rsi_14: 46.0
-mfi_14: 39.6
-cmf_20: -0.2
-adx_14: 27.4
-rs_20d: 2.28
+pct_20d: -2.61
+avg_val_20d: 49.34
+vol_ratio: 0.74
+rsi_14: 44.5
+mfi_14: 32.2
+cmf_20: -0.22
+adx_14: 25.9
+rs_20d: 2.67
 pe: 6.34
 pb: 0.98
 eps: 2071.0
@@ -23,36 +23,36 @@ roe: 16.16
 roa: 1.36
 market_cap: 48933.6
 dividend_yield: 6.26
-foreign_net_bn: 9.41
-foreign_net_5d_bn: 16.25
-foreign_net_20d_bn: -5.6
+foreign_net_bn: 7.92
+foreign_net_5d_bn: 24.72
+foreign_net_20d_bn: 2.32
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 46
+quant_score: 36
 fundamental_score: 83.6
-inst_flow_score: 55.6
-composite_score: 59
+inst_flow_score: 59.2
+composite_score: 55
 composite_badge: "Trung tính"
-patterns: ""
+patterns: "Nén BB, Ngoại gom mạnh"
 tags: [chung-khoan, quantpulse, vib]
 ---
 
 # VIB — Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 
 ## Nhận định tự động
 
-VIB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 59.0/100 | KT 46.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 46.0 (trung tính), ADX 27.4 (xu hướng tăng), CMF -0.200. Định giá: P/E 6.3x, P/B 0.98x, ROE 16.2% (điểm CB 84). Tổ chức: Ngoại phiên +9.4 tỷ, 5P +16.3 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.75 | KC 13.50 | SL 12.64.
+VIB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 55.0/100 | KT 36.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 44.5 (trung tính), ADX 25.9 (xu hướng giảm), CMF -0.220. Định giá: P/E 6.3x, P/B 0.98x, ROE 16.2% (điểm CB 84). Tổ chức: Ngoại phiên +7.9 tỷ, 5P +24.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.75 | KC 13.50 | SL 12.60. Mẫu hình: Nén BB, Ngoại gom mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 13.1 (-0.76% 1P · -1.87% 20P) | **GTGD TB 20P:** 49.67 tỷ
-- **Điểm số:** Composite **59** (Trung tính) — KT 46 · CB 83.6 · Tổ chức 55.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 12.75 · Kháng cự 20P 13.5 · Cắt lỗ 12.64 · Mục tiêu 13.79 (R:R 0.87)
+- **Giá đóng cửa:** 13.05 (-0.38% 1P · -2.61% 20P) | **GTGD TB 20P:** 49.34 tỷ
+- **Điểm số:** Composite **55** (Trung tính) — KT 36 · CB 83.6 · Tổ chức 59.2
+- **Kế hoạch ATR:** Hỗ trợ 20P 12.75 · Kháng cự 20P 13.5 · Cắt lỗ 12.6 · Mục tiêu 13.73 (R:R 0.99)
 - **Cơ bản:** P/E 6.34 · P/B 0.98 · ROE 16.16% · EPS 2071.0 · Vốn hóa 48933.6 tỷ
-- **Tổ chức:** Ngoại 1P 9.41 tỷ · 5P 16.25 tỷ · 20P -5.6 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Không có
+- **Tổ chức:** Ngoại 1P 7.92 tỷ · 5P 24.72 tỷ · 20P 2.32 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** Nén BB, Ngoại gom mạnh
 
 ## Tin tức gần đây
 

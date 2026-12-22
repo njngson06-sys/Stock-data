@@ -1,21 +1,21 @@
 ---
 ticker: "GEX"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Xây dựng & Hạ tầng"
 company_name: "Công ty Cổ phần Tập đoàn Gelex"
-close: 18.0
-pct_1d: -2.96
-pct_5d: -3.49
-pct_20d: -10.0
-avg_val_20d: 184.97
-vol_ratio: 0.92
-rsi_14: 33.8
-mfi_14: 52.7
-cmf_20: -0.256
-adx_14: 29.4
-rs_20d: -5.85
+close: 17.75
+pct_1d: -1.39
+pct_5d: -4.57
+pct_20d: -10.58
+avg_val_20d: 180.27
+vol_ratio: 0.34
+rsi_14: 31.9
+mfi_14: 48.2
+cmf_20: -0.292
+adx_14: 29.8
+rs_20d: -5.3
 pe: 23.62
 pb: 1.18
 eps: 761.9
@@ -23,35 +23,35 @@ roe: 3.09
 roa: 1.26
 market_cap: 23552.5
 dividend_yield: 3.07
-foreign_net_bn: 35.24
-foreign_net_5d_bn: 16.82
-foreign_net_20d_bn: -56.93
+foreign_net_bn: -1.45
+foreign_net_5d_bn: 20.66
+foreign_net_20d_bn: -58.38
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 21
+quant_score: 18
 fundamental_score: 29.9
-inst_flow_score: 50.7
-composite_score: 30
-composite_badge: "Thận trọng"
+inst_flow_score: 51.1
+composite_score: 28
+composite_badge: "Tiêu cực"
 patterns: "Nén BB, Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, gex]
 ---
 
 # GEX — Công ty Cổ phần Tập đoàn Gelex
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Xây dựng & Hạ tầng**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Xây dựng & Hạ tầng**
 
 ## Nhận định tự động
 
-GEX (HOSE · Xây dựng & Hạ tầng) — Thận trọng (Tổng hợp 30.0/100 | KT 21.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.8 (trung tính), ADX 29.4 (xu hướng giảm), CMF -0.256. Định giá: P/E 23.6x, P/B 1.18x, ROE 3.1% (điểm CB 30). Tổ chức: Ngoại phiên +35.2 tỷ, 5P +16.8 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.70 | KC 20.40 | SL 16.58. Mẫu hình: Nén BB, Phân kỳ dương RSI.
+GEX (HOSE · Xây dựng & Hạ tầng) — Tiêu cực (Tổng hợp 28.0/100 | KT 18.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 31.9 (trung tính), ADX 29.8 (xu hướng giảm), CMF -0.292. Định giá: P/E 23.6x, P/B 1.18x, ROE 3.1% (điểm CB 30). Tổ chức: Ngoại phiên -1.5 tỷ, 5P +20.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.70 | KC 20.40 | SL 16.37. Mẫu hình: Nén BB, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 18.0 (-2.96% 1P · -10.0% 20P) | **GTGD TB 20P:** 184.97 tỷ
-- **Điểm số:** Composite **30** (Thận trọng) — KT 21 · CB 29.9 · Tổ chức 50.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.7 · Kháng cự 20P 20.4 · Cắt lỗ 16.58 · Mục tiêu 20.13 (R:R 1.69)
+- **Giá đóng cửa:** 17.75 (-1.39% 1P · -10.58% 20P) | **GTGD TB 20P:** 180.27 tỷ
+- **Điểm số:** Composite **28** (Tiêu cực) — KT 18 · CB 29.9 · Tổ chức 51.1
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.7 · Kháng cự 20P 20.4 · Cắt lỗ 16.37 · Mục tiêu 19.82 (R:R 1.92)
 - **Cơ bản:** P/E 23.62 · P/B 1.18 · ROE 3.09% · EPS 761.9 · Vốn hóa 23552.5 tỷ
-- **Tổ chức:** Ngoại 1P 35.24 tỷ · 5P 16.82 tỷ · 20P -56.93 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -1.45 tỷ · 5P 20.66 tỷ · 20P -58.38 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB, Phân kỳ dương RSI
 
 ## Tin tức gần đây

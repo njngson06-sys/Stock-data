@@ -1,21 +1,21 @@
 ---
 ticker: "VPB"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Ngân hàng"
 company_name: "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng"
-close: 18.9
-pct_1d: -4.3
-pct_5d: -5.26
-pct_20d: -7.8
-avg_val_20d: 223.51
-vol_ratio: 1.13
-rsi_14: 30.5
-mfi_14: 35.4
-cmf_20: -0.2
-adx_14: 35.5
-rs_20d: -3.65
+close: 19.05
+pct_1d: 0.79
+pct_5d: -5.69
+pct_20d: -6.85
+avg_val_20d: 219.04
+vol_ratio: 0.74
+rsi_14: 33.0
+mfi_14: 35.6
+cmf_20: -0.203
+adx_14: 37.0
+rs_20d: -1.56
 pe: 6.06
 pb: 1.01
 eps: 3118.4
@@ -23,36 +23,36 @@ roe: 16.99
 roa: 2.25
 market_cap: 189000.0
 dividend_yield: 2.1
-foreign_net_bn: -7.21
-foreign_net_5d_bn: -3.93
-foreign_net_20d_bn: 0.49
+foreign_net_bn: 48.33
+foreign_net_5d_bn: 13.99
+foreign_net_20d_bn: 48.83
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 23
+quant_score: 16
 fundamental_score: 77.6
-inst_flow_score: 49.7
-composite_score: 45
-composite_badge: "Trung tính"
-patterns: "Nén BB, Phân kỳ dương RSI"
+inst_flow_score: 51.8
+composite_score: 42
+composite_badge: "Thận trọng"
+patterns: "MACD cắt xuống, Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, vpb]
 ---
 
 # VPB — Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Ngân hàng**
 
 ## Nhận định tự động
 
-VPB (HOSE · Ngân hàng) — Trung tính (Tổng hợp 45.0/100 | KT 23.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 30.5 (trung tính), ADX 35.5 (xu hướng giảm), CMF -0.200. Định giá: P/E 6.1x, P/B 1.01x, ROE 17.0% (điểm CB 78). Tổ chức: Ngoại phiên -7.2 tỷ, 5P -3.9 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 18.90 | KC 21.10 | SL 17.88. Mẫu hình: Nén BB, Phân kỳ dương RSI.
+VPB (HOSE · Ngân hàng) — Thận trọng (Tổng hợp 42.0/100 | KT 16.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.0 (trung tính), ADX 37.0 (xu hướng giảm), CMF -0.203. Định giá: P/E 6.1x, P/B 1.01x, ROE 17.0% (điểm CB 78). Tổ chức: Ngoại phiên +48.3 tỷ, 5P +14.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 18.80 | KC 21.10 | SL 18.02. Mẫu hình: MACD cắt xuống, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 18.9 (-4.3% 1P · -7.8% 20P) | **GTGD TB 20P:** 223.51 tỷ
-- **Điểm số:** Composite **45** (Trung tính) — KT 23 · CB 77.6 · Tổ chức 49.7
-- **Kế hoạch ATR:** Hỗ trợ 20P 18.9 · Kháng cự 20P 21.1 · Cắt lỗ 17.88 · Mục tiêu 20.44 (R:R 2.15)
+- **Giá đóng cửa:** 19.05 (0.79% 1P · -6.85% 20P) | **GTGD TB 20P:** 219.04 tỷ
+- **Điểm số:** Composite **42** (Thận trọng) — KT 16 · CB 77.6 · Tổ chức 51.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 18.8 · Kháng cự 20P 21.1 · Cắt lỗ 18.02 · Mục tiêu 20.59 (R:R 1.99)
 - **Cơ bản:** P/E 6.06 · P/B 1.01 · ROE 16.99% · EPS 3118.4 · Vốn hóa 189000.0 tỷ
-- **Tổ chức:** Ngoại 1P -7.21 tỷ · 5P -3.93 tỷ · 20P 0.49 tỷ | Tự doanh 5P 0.0 tỷ
-- **Mẫu hình:** Nén BB, Phân kỳ dương RSI
+- **Tổ chức:** Ngoại 1P 48.33 tỷ · 5P 13.99 tỷ · 20P 48.83 tỷ | Tự doanh 5P 0.0 tỷ
+- **Mẫu hình:** MACD cắt xuống, Phân kỳ dương RSI
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->

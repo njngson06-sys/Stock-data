@@ -1,21 +1,21 @@
 ---
 ticker: "POW"
 type: stock-note
-date: "2026-12-21"
+date: "2026-12-22"
 exchange: "HOSE"
 sector: "Điện & Tiện ích"
 company_name: "Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần"
-close: 12.55
-pct_1d: -3.09
+close: 12.6
+pct_1d: 0.4
 pct_5d: -1.18
-pct_20d: -5.64
-avg_val_20d: 67.68
-vol_ratio: 0.93
-rsi_14: 42.6
-mfi_14: 27.5
-cmf_20: -0.024
-adx_14: 14.6
-rs_20d: -1.49
+pct_20d: -8.03
+avg_val_20d: 60.2
+vol_ratio: 0.27
+rsi_14: 43.9
+mfi_14: 29.3
+cmf_20: -0.095
+adx_14: 14.3
+rs_20d: -2.75
 pe: 5.5
 pb: 0.89
 eps: 2283.1
@@ -23,15 +23,15 @@ roe: 17.03
 roa: 7.22
 market_cap: 38501.5
 dividend_yield: 0.0
-foreign_net_bn: 2.49
-foreign_net_5d_bn: 4.72
-foreign_net_20d_bn: -24.89
+foreign_net_bn: -1.39
+foreign_net_5d_bn: 7.11
+foreign_net_20d_bn: -26.29
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 37
+quant_score: 31
 fundamental_score: 79.1
-inst_flow_score: 50.2
-composite_score: 52
+inst_flow_score: 50.8
+composite_score: 49
 composite_badge: "Trung tính"
 patterns: ""
 tags: [chung-khoan, quantpulse, pow]
@@ -39,19 +39,19 @@ tags: [chung-khoan, quantpulse, pow]
 
 # POW — Tổng Công ty Điện lực Dầu khí Việt Nam – Công ty cổ phần
 
-> Liên kết báo cáo ngày: [[2026-12-21]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
+> Liên kết báo cáo ngày: [[2026-12-22]] | Sàn: **HOSE** | Ngành: **Điện & Tiện ích**
 
 ## Nhận định tự động
 
-POW (HOSE · Điện & Tiện ích) — Trung tính (Tổng hợp 52.0/100 | KT 37.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 42.6 (trung tính), ADX 14.6 (đi ngang), CMF -0.024. Định giá: P/E 5.5x, P/B 0.89x, ROE 17.0% (điểm CB 79). Tổ chức: Ngoại phiên +2.5 tỷ, 5P +4.7 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.55 | KC 13.85 | SL 11.91.
+POW (HOSE · Điện & Tiện ích) — Trung tính (Tổng hợp 49.0/100 | KT 31.0). Cần theo dõi lấy lại MA20/MA50; dưới MA200. RSI 43.9 (trung tính), ADX 14.3 (đi ngang), CMF -0.095. Định giá: P/E 5.5x, P/B 0.89x, ROE 17.0% (điểm CB 79). Tổ chức: Ngoại phiên -1.4 tỷ, 5P +7.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 12.45 | KC 13.80 | SL 11.97.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 12.55 (-3.09% 1P · -5.64% 20P) | **GTGD TB 20P:** 67.68 tỷ
-- **Điểm số:** Composite **52** (Trung tính) — KT 37 · CB 79.1 · Tổ chức 50.2
-- **Kế hoạch ATR:** Hỗ trợ 20P 12.55 · Kháng cự 20P 13.85 · Cắt lỗ 11.91 · Mục tiêu 13.5 (R:R 2.04)
+- **Giá đóng cửa:** 12.6 (0.4% 1P · -8.03% 20P) | **GTGD TB 20P:** 60.2 tỷ
+- **Điểm số:** Composite **49** (Trung tính) — KT 31 · CB 79.1 · Tổ chức 50.8
+- **Kế hoạch ATR:** Hỗ trợ 20P 12.45 · Kháng cự 20P 13.8 · Cắt lỗ 11.97 · Mục tiêu 13.54 (R:R 1.92)
 - **Cơ bản:** P/E 5.5 · P/B 0.89 · ROE 17.03% · EPS 2283.1 · Vốn hóa 38501.5 tỷ
-- **Tổ chức:** Ngoại 1P 2.49 tỷ · 5P 4.72 tỷ · 20P -24.89 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -1.39 tỷ · 5P 7.11 tỷ · 20P -26.29 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có
 
 ## Ghi chú cá nhân
