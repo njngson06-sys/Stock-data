@@ -54,6 +54,10 @@ KLB (HOSE · Khác) — Tích cực (Tổng hợp 70.0/100 | KT 81.0). Cấu tr�
 - **Tổ chức:** Ngoại 1P -5.97 tỷ · 5P -20.25 tỷ · 20P -83.56 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Gần đỉnh 52T, Ngoại xả mạnh
 
+## Tin tức gần đây
+
+- [Không được cấp margin, khối ngoại bán ròng 19/20 phiên, một cổ phiếu ngân hàng vẫn tăng 154% trong chưa đầy một tháng](https://cafef.vn/khong-duoc-cap-margin-khoi-ngoai-ban-rong-19-20-phien-mot-co-phieu-ngan-hang-van-tang-154-trong-chua-day-mot-thang-188261222232759076.chn) *(CafeF DN · 2026-12-23 00:07 · Tiêu cực)*
+
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->
 _Viết luận điểm đầu tư, vùng giải ngân và cảnh báo cá nhân của bạn tại đây._

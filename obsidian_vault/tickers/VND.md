@@ -59,7 +59,7 @@ VND (HOSE · Chứng khoán) — Thận trọng (Tổng hợp 40.0/100 | KT 19.0
 - [IPA đem 60 triệu cổ phiếu VND góp vốn vào một công ty con](https://cafef.vn/ipa-dem-60-trieu-co-phieu-vnd-gop-von-vao-mot-cong-ty-con-188261222112313853.chn) *(CafeF · 2026-12-22 12:23 · Trung tính)*
 - [Không phải vàng, đây mới là kênh đầu tư biến 100 triệu đồng thành gần 700 triệu đồng sau 15 năm](https://cafef.vn/khong-phai-vang-day-moi-la-kenh-dau-tu-bien-100-trieu-dong-thanh-gan-700-trieu-dong-sau-15-nam-188261222105709195.chn) *(CafeF · 2026-12-22 11:04 · Trung tính)*
 - [Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán](https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn) *(CafeF · 2026-12-21 00:03 · Trung tính)*
-- [Chủ tịch VNDirect Phạm Minh Hương: Không phải ai cũng có điều kiện theo dõi bảng giá chứng khoán thường xuyên](https://cafef.vn/chu-tich-vndirect-pham-minh-huong-hau-nhu-nhung-nguoi-bam-bang-gia-va-nhin-bang-gia-la-nhung-nguoi-mat-tien-nhieu-nhat-188261219223439726.chn) *(CafeF · 2026-12-20 00:02 · Trung tính)*
+- [Chủ tịch VNDirect Phạm Minh Hương: Nếu đầu tư mà chỉ theo dõi bảng giá thì bạn sẽ bị cuốn đi theo thị trường và mất tiền là xác suất cao](https://cafef.vn/chu-tich-vndirect-pham-minh-huong-hau-nhu-nhung-nguoi-bam-bang-gia-va-nhin-bang-gia-la-nhung-nguoi-mat-tien-nhieu-nhat-188261219223439726.chn) *(CafeF · 2026-12-20 00:02 · Trung tính)*
 
 ## Ghi chú cá nhân
 <!-- USER_NOTES_START -->
