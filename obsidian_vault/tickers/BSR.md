@@ -5,17 +5,17 @@ date: "2026-12-22"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần - Tổng Công ty Lọc hóa dầu Việt Nam"
-close: 20.95
-pct_1d: -1.64
-pct_5d: -0.71
-pct_20d: -10.85
-avg_val_20d: 169.39
-vol_ratio: 0.19
-rsi_14: 33.4
-mfi_14: 36.2
-cmf_20: -0.303
-adx_14: 45.4
-rs_20d: -5.57
+close: 20.45
+pct_1d: -3.99
+pct_5d: -3.08
+pct_20d: -12.98
+avg_val_20d: 177.33
+vol_ratio: 1.16
+rsi_14: 31.0
+mfi_14: 33.8
+cmf_20: -0.314
+adx_14: 46.0
+rs_20d: -8.41
 pe: 3.81
 pb: 1.28
 eps: 5583.9
@@ -23,16 +23,16 @@ roe: 40.54
 roa: 27.88
 market_cap: 106655.5
 dividend_yield: 1.41
-foreign_net_bn: -6.74
-foreign_net_5d_bn: -6.05
-foreign_net_20d_bn: -340.85
+foreign_net_bn: -21.12
+foreign_net_5d_bn: -20.43
+foreign_net_20d_bn: -355.24
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 22
+quant_score: 14
 fundamental_score: 89.6
-inst_flow_score: 43.3
-composite_score: 47
-composite_badge: "Trung tính"
+inst_flow_score: 41.9
+composite_score: 42
+composite_badge: "Thận trọng"
 patterns: "Phân kỳ dương RSI"
 tags: [chung-khoan, quantpulse, bsr]
 ---
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, bsr]
 
 ## Nhận định tự động
 
-BSR (HOSE · Khác) — Trung tính (Tổng hợp 47.0/100 | KT 22.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 33.4 (trung tính), ADX 45.4 (xu hướng giảm), CMF -0.303. Định giá: P/E 3.8x, P/B 1.28x, ROE 40.5% (điểm CB 90). Tổ chức: Ngoại phiên -6.7 tỷ, 5P -6.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.45 | KC 24.70 | SL 19.27. Mẫu hình: Phân kỳ dương RSI.
+BSR (HOSE · Khác) — Thận trọng (Tổng hợp 42.0/100 | KT 14.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 31.0 (trung tính), ADX 46.0 (xu hướng giảm), CMF -0.314. Định giá: P/E 3.8x, P/B 1.28x, ROE 40.5% (điểm CB 90). Tổ chức: Ngoại phiên -21.1 tỷ, 5P -20.4 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 20.20 | KC 24.70 | SL 18.66. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 20.95 (-1.64% 1P · -10.85% 20P) | **GTGD TB 20P:** 169.39 tỷ
-- **Điểm số:** Composite **47** (Trung tính) — KT 22 · CB 89.6 · Tổ chức 43.3
-- **Kế hoạch ATR:** Hỗ trợ 20P 20.45 · Kháng cự 20P 24.7 · Cắt lỗ 19.27 · Mục tiêu 23.47 (R:R 2.23)
+- **Giá đóng cửa:** 20.45 (-3.99% 1P · -12.98% 20P) | **GTGD TB 20P:** 177.33 tỷ
+- **Điểm số:** Composite **42** (Thận trọng) — KT 14 · CB 89.6 · Tổ chức 41.9
+- **Kế hoạch ATR:** Hỗ trợ 20P 20.2 · Kháng cự 20P 24.7 · Cắt lỗ 18.66 · Mục tiêu 23.13 (R:R 2.38)
 - **Cơ bản:** P/E 3.81 · P/B 1.28 · ROE 40.54% · EPS 5583.9 · Vốn hóa 106655.5 tỷ
-- **Tổ chức:** Ngoại 1P -6.74 tỷ · 5P -6.05 tỷ · 20P -340.85 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P -21.12 tỷ · 5P -20.43 tỷ · 20P -355.24 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Phân kỳ dương RSI
 
 ## Tin tức gần đây

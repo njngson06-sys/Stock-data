@@ -9,13 +9,13 @@ close: 30.8
 pct_1d: -0.32
 pct_5d: -1.28
 pct_20d: 0.65
-avg_val_20d: 6.98
-vol_ratio: 0.6
+avg_val_20d: 7.06
+vol_ratio: 0.84
 rsi_14: 42.9
-mfi_14: 21.7
-cmf_20: 0.113
-adx_14: 16.6
-rs_20d: 5.94
+mfi_14: 21.2
+cmf_20: 0.122
+adx_14: 16.3
+rs_20d: 5.22
 pe: 5.25
 pb: 1.6
 eps: 5888.6
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, vea]
 
 ## Nhận định tự động
 
-VEA (UPCOM · Khác) — Tích cực (Tổng hợp 64.0/100 | KT 51.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 42.9 (trung tính), ADX 16.6 (đi ngang), CMF +0.113. Định giá: P/E 5.3x, P/B 1.60x, ROE 28.6% (điểm CB 96). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 30.20 | KC 31.70 | SL 29.94. Mẫu hình: Nén BB.
+VEA (UPCOM · Khác) — Tích cực (Tổng hợp 64.0/100 | KT 51.0). Cấu trúc giảm (giá < MA20 < MA50); trên MA200. RSI 42.9 (trung tính), ADX 16.3 (đi ngang), CMF +0.122. Định giá: P/E 5.3x, P/B 1.60x, ROE 28.6% (điểm CB 96). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.1 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 30.20 | KC 31.70 | SL 29.93. Mẫu hình: Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 30.8 (-0.32% 1P · 0.65% 20P) | **GTGD TB 20P:** 6.98 tỷ
+- **Giá đóng cửa:** 30.8 (-0.32% 1P · 0.65% 20P) | **GTGD TB 20P:** 7.06 tỷ
 - **Điểm số:** Composite **64** (Tích cực) — KT 51 · CB 95.5 · Tổ chức 49.6
-- **Kế hoạch ATR:** Hỗ trợ 20P 30.2 · Kháng cự 20P 31.7 · Cắt lỗ 29.94 · Mục tiêu 32.08 (R:R 1.05)
+- **Kế hoạch ATR:** Hỗ trợ 20P 30.2 · Kháng cự 20P 31.7 · Cắt lỗ 29.93 · Mục tiêu 32.11 (R:R 1.03)
 - **Cơ bản:** P/E 5.25 · P/B 1.6 · ROE 28.56% · EPS 5888.6 · Vốn hóa 41099.8 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.06 tỷ · 20P -0.47 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Nén BB

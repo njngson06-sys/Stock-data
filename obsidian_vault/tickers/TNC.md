@@ -10,12 +10,12 @@ pct_1d: -6.87
 pct_5d: -0.39
 pct_20d: 68.85
 avg_val_20d: 4.45
-vol_ratio: 0.0
+vol_ratio: 0.01
 rsi_14: 70.3
 mfi_14: 100.0
 cmf_20: 0.998
 adx_14: 52.9
-rs_20d: 74.14
+rs_20d: 73.42
 pe: 17.92
 pb: 3.01
 eps: 3085.9

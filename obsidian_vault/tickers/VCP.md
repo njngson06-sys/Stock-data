@@ -5,17 +5,17 @@ date: "2026-12-22"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty Cổ phần Đầu tư Xây dựng và Phát triển Năng lượng Vinaconex"
-close: 33.1
-pct_1d: 0.61
-pct_5d: -7.54
-pct_20d: -17.25
-avg_val_20d: 9.78
-vol_ratio: 0.05
-rsi_14: 50.5
-mfi_14: 66.8
-cmf_20: -0.222
-adx_14: 27.5
-rs_20d: -11.97
+close: 33.3
+pct_1d: 1.22
+pct_5d: -6.98
+pct_20d: -16.75
+avg_val_20d: 9.99
+vol_ratio: 0.44
+rsi_14: 51.1
+mfi_14: 64.0
+cmf_20: -0.201
+adx_14: 27.0
+rs_20d: -12.18
 pe: 4.02
 pb: 1.09
 eps: 8363.9
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, vcp]
 
 ## Nhận định tự động
 
-VCP (UPCOM · Khác) — Tích cực (Tổng hợp 67.0/100 | KT 57.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 50.5 (trung tính), ADX 27.5 (xu hướng tăng), CMF -0.222. Định giá: P/E 4.0x, P/B 1.09x, ROE 25.3% (điểm CB 94). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.60 | KC 41.00 | SL 27.94. Mẫu hình: MACD cắt xuống.
+VCP (UPCOM · Khác) — Tích cực (Tổng hợp 67.0/100 | KT 57.0). Cấu trúc tăng ngắn hạn (giá > MA20 > MA50); trên MA200. RSI 51.1 (trung tính), ADX 27.0 (xu hướng tăng), CMF -0.201. Định giá: P/E 4.0x, P/B 1.09x, ROE 25.3% (điểm CB 94). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 26.60 | KC 41.00 | SL 27.89. Mẫu hình: MACD cắt xuống.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 33.1 (0.61% 1P · -17.25% 20P) | **GTGD TB 20P:** 9.78 tỷ
+- **Giá đóng cửa:** 33.3 (1.22% 1P · -16.75% 20P) | **GTGD TB 20P:** 9.99 tỷ
 - **Điểm số:** Composite **67** (Tích cực) — KT 57 · CB 94.0 · Tổ chức 50.2
-- **Kế hoạch ATR:** Hỗ trợ 20P 26.6 · Kháng cự 20P 41.0 · Cắt lỗ 27.94 · Mục tiêu 40.83 (R:R 1.53)
+- **Kế hoạch ATR:** Hỗ trợ 20P 26.6 · Kháng cự 20P 41.0 · Cắt lỗ 27.89 · Mục tiêu 41.42 (R:R 1.42)
 - **Cơ bản:** P/E 4.02 · P/B 1.09 · ROE 25.3% · EPS 8363.9 · Vốn hóa 2814.2 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.05 tỷ · 20P 0.32 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống

@@ -5,17 +5,17 @@ date: "2026-12-22"
 exchange: "UPCOM"
 sector: "Khác"
 company_name: "Công ty cổ phần Tập đoàn CNCTech"
-close: 28.1
-pct_1d: 0.0
-pct_5d: -2.43
-pct_20d: -4.1
-avg_val_20d: 2.53
-vol_ratio: 0.21
-rsi_14: 44.0
-mfi_14: 52.4
-cmf_20: 0.074
+close: 28.2
+pct_1d: 0.36
+pct_5d: -2.08
+pct_20d: -3.75
+avg_val_20d: 2.56
+vol_ratio: 0.46
+rsi_14: 45.6
+mfi_14: 51.0
+cmf_20: 0.081
 adx_14: 10.3
-rs_20d: 1.19
+rs_20d: 0.82
 pe: 9.18
 pb: 1.55
 eps: 3070.5
@@ -28,7 +28,7 @@ foreign_net_5d_bn: 0.0
 foreign_net_20d_bn: 0.01
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 49
+quant_score: 48
 fundamental_score: 65.7
 inst_flow_score: 50.0
 composite_score: 54
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, cli]
 
 ## Nhận định tự động
 
-CLI (UPCOM · Khác) — Trung tính (Tổng hợp 54.0/100 | KT 49.0). Cấu trúc giảm (giá < MA20 < MA50). RSI 44.0 (trung tính), ADX 10.3 (đi ngang), CMF +0.074. Định giá: P/E 9.2x, P/B 1.55x, ROE 14.5% (điểm CB 66). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 27.60 | KC 29.70 | SL 26.94. Mẫu hình: MACD cắt xuống, Nén BB.
+CLI (UPCOM · Khác) — Trung tính (Tổng hợp 54.0/100 | KT 48.0). Cấu trúc giảm (giá < MA20 < MA50). RSI 45.6 (trung tính), ADX 10.3 (đi ngang), CMF +0.081. Định giá: P/E 9.2x, P/B 1.55x, ROE 14.5% (điểm CB 66). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 27.60 | KC 29.70 | SL 27.02. Mẫu hình: MACD cắt xuống, Nén BB.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 28.1 (0.0% 1P · -4.1% 20P) | **GTGD TB 20P:** 2.53 tỷ
-- **Điểm số:** Composite **54** (Trung tính) — KT 49 · CB 65.7 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 27.6 · Kháng cự 20P 29.7 · Cắt lỗ 26.94 · Mục tiêu 29.85 (R:R 1.37)
+- **Giá đóng cửa:** 28.2 (0.36% 1P · -3.75% 20P) | **GTGD TB 20P:** 2.56 tỷ
+- **Điểm số:** Composite **54** (Trung tính) — KT 48 · CB 65.7 · Tổ chức 50.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 27.6 · Kháng cự 20P 29.7 · Cắt lỗ 27.02 · Mục tiêu 29.97 (R:R 1.27)
 - **Cơ bản:** P/E 9.18 · P/B 1.55 · ROE 14.46% · EPS 3070.5 · Vốn hóa 3099.1 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.01 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** MACD cắt xuống, Nén BB

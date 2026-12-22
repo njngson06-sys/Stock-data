@@ -9,13 +9,13 @@ close: 6.28
 pct_1d: -0.79
 pct_5d: -3.09
 pct_20d: -10.67
-avg_val_20d: 2.38
-vol_ratio: 0.43
+avg_val_20d: 2.45
+vol_ratio: 0.98
 rsi_14: 32.5
-mfi_14: 33.6
-cmf_20: -0.343
+mfi_14: 32.2
+cmf_20: -0.335
 adx_14: 17.6
-rs_20d: -5.38
+rs_20d: -6.1
 pe: 33.74
 pb: 0.67
 eps: 203.2
@@ -30,7 +30,7 @@ prop_net_bn: null
 prop_net_5d_bn: 0.0
 quant_score: 19
 fundamental_score: 23.9
-inst_flow_score: 46.7
+inst_flow_score: 46.8
 composite_score: 26
 composite_badge: "Tiêu cực"
 patterns: "Phân kỳ dương RSI"
@@ -43,12 +43,12 @@ tags: [chung-khoan, quantpulse, yeg]
 
 ## Nhận định tự động
 
-YEG (HOSE · Khác) — Tiêu cực (Tổng hợp 26.0/100 | KT 19.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 32.5 (trung tính), ADX 17.6 (đi ngang), CMF -0.343. Định giá: P/E 33.7x, P/B 0.67x, ROE 1.9% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 6.20 | KC 7.09 | SL 5.87. Mẫu hình: Phân kỳ dương RSI.
+YEG (HOSE · Khác) — Tiêu cực (Tổng hợp 26.0/100 | KT 19.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 32.5 (trung tính), ADX 17.6 (đi ngang), CMF -0.335. Định giá: P/E 33.7x, P/B 0.67x, ROE 1.9% (điểm CB 24). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 6.20 | KC 7.09 | SL 5.87. Mẫu hình: Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 6.28 (-0.79% 1P · -10.67% 20P) | **GTGD TB 20P:** 2.38 tỷ
-- **Điểm số:** Composite **26** (Tiêu cực) — KT 19 · CB 23.9 · Tổ chức 46.7
+- **Giá đóng cửa:** 6.28 (-0.79% 1P · -10.67% 20P) | **GTGD TB 20P:** 2.45 tỷ
+- **Điểm số:** Composite **26** (Tiêu cực) — KT 19 · CB 23.9 · Tổ chức 46.8
 - **Kế hoạch ATR:** Hỗ trợ 20P 6.2 · Kháng cự 20P 7.09 · Cắt lỗ 5.87 · Mục tiêu 6.89 (R:R 1.98)
 - **Cơ bản:** P/E 33.74 · P/B 0.67 · ROE 1.94% · EPS 203.2 · Vốn hóa 1406.7 tỷ
 - **Tổ chức:** Ngoại 1P 0.01 tỷ · 5P -0.17 tỷ · 20P -1.6 tỷ | Tự doanh 5P 0.0 tỷ

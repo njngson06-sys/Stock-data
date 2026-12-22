@@ -9,13 +9,13 @@ close: 2.2
 pct_1d: 0.0
 pct_5d: -8.33
 pct_20d: -35.29
-avg_val_20d: 3.48
-vol_ratio: 0.04
+avg_val_20d: 3.49
+vol_ratio: 0.11
 rsi_14: 18.6
 mfi_14: 0.5
 cmf_20: 0.774
-adx_14: 74.4
-rs_20d: -30.01
+adx_14: 74.5
+rs_20d: -30.72
 pe: 16.37
 pb: 0.21
 eps: -1066.3
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, aav]
 
 ## Nhận định tự động
 
-AAV (UPCOM · Khác) — Thận trọng (Tổng hợp 39.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 18.6 (quá bán), ADX 74.4 (xu hướng giảm), CMF +0.774. Định giá: P/E 16.4x, P/B 0.21x, ROE -9.8% (điểm CB 30). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.10 | KC 3.90 | SL 1.61. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
+AAV (UPCOM · Khác) — Thận trọng (Tổng hợp 39.0/100 | KT 40.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 18.6 (quá bán), ADX 74.5 (xu hướng giảm), CMF +0.774. Định giá: P/E 16.4x, P/B 0.21x, ROE -9.8% (điểm CB 30). Tổ chức: Ngoại phiên +0.0 tỷ, 5P +0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 2.00 | KC 3.90 | SL 1.59. Mẫu hình: Quá bán RSI, Phân kỳ dương RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 2.2 (0.0% 1P · -35.29% 20P) | **GTGD TB 20P:** 3.48 tỷ
+- **Giá đóng cửa:** 2.2 (0.0% 1P · -35.29% 20P) | **GTGD TB 20P:** 3.49 tỷ
 - **Điểm số:** Composite **39** (Thận trọng) — KT 40 · CB 29.9 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 2.1 · Kháng cự 20P 3.9 · Cắt lỗ 1.61 · Mục tiêu 3.09 (R:R 2.87)
+- **Kế hoạch ATR:** Hỗ trợ 20P 2.0 · Kháng cự 20P 3.9 · Cắt lỗ 1.59 · Mục tiêu 3.11 (R:R 2.81)
 - **Cơ bản:** P/E 16.37 · P/B 0.21 · ROE -9.82% · EPS -1066.3 · Vốn hóa 146.0 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P 0.0 tỷ · 20P 0.01 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI, Phân kỳ dương RSI

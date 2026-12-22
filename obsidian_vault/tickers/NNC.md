@@ -5,17 +5,17 @@ date: "2026-12-22"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần Đá Núi Nhỏ"
-close: 43.35
-pct_1d: -1.48
-pct_5d: -1.81
-pct_20d: -8.06
-avg_val_20d: 2.6
-vol_ratio: 0.25
-rsi_14: 40.2
-mfi_14: 29.6
-cmf_20: 0.441
+close: 43.6
+pct_1d: -0.91
+pct_5d: -1.25
+pct_20d: -7.53
+avg_val_20d: 2.67
+vol_ratio: 0.83
+rsi_14: 41.5
+mfi_14: 28.4
+cmf_20: 0.453
 adx_14: 27.6
-rs_20d: -2.78
+rs_20d: -2.96
 pe: 4.51
 pb: 1.47
 eps: 9760.7
@@ -43,13 +43,13 @@ tags: [chung-khoan, quantpulse, nnc]
 
 ## Nhận định tự động
 
-NNC (HOSE · Khác) — Trung tính (Tổng hợp 52.0/100 | KT 31.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 40.2 (trung tính), ADX 27.6 (xu hướng giảm), CMF +0.441. Định giá: P/E 4.5x, P/B 1.47x, ROE 37.4% (điểm CB 90). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 41.20 | KC 47.15 | SL 40.01.
+NNC (HOSE · Khác) — Trung tính (Tổng hợp 52.0/100 | KT 31.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 41.5 (trung tính), ADX 27.6 (xu hướng giảm), CMF +0.453. Định giá: P/E 4.5x, P/B 1.47x, ROE 37.4% (điểm CB 90). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -0.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 41.20 | KC 47.15 | SL 40.26.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 43.35 (-1.48% 1P · -8.06% 20P) | **GTGD TB 20P:** 2.6 tỷ
+- **Giá đóng cửa:** 43.6 (-0.91% 1P · -7.53% 20P) | **GTGD TB 20P:** 2.67 tỷ
 - **Điểm số:** Composite **52** (Trung tính) — KT 31 · CB 89.6 · Tổ chức 50.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 41.2 · Kháng cự 20P 47.15 · Cắt lỗ 40.01 · Mục tiêu 48.36 (R:R 1.14)
+- **Kế hoạch ATR:** Hỗ trợ 20P 41.2 · Kháng cự 20P 47.15 · Cắt lỗ 40.26 · Mục tiêu 48.61 (R:R 1.06)
 - **Cơ bản:** P/E 4.51 · P/B 1.47 · ROE 37.41% · EPS 9760.7 · Vốn hóa 964.5 tỷ
 - **Tổ chức:** Ngoại 1P 0.0 tỷ · 5P -0.0 tỷ · 20P -0.0 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Không có

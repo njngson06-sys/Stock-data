@@ -5,17 +5,17 @@ date: "2026-12-22"
 exchange: "HOSE"
 sector: "Khác"
 company_name: "Công ty Cổ phần FECON"
-close: 9.01
-pct_1d: -3.01
-pct_5d: -9.26
-pct_20d: -15.0
-avg_val_20d: 5.88
-vol_ratio: 0.4
-rsi_14: 17.7
-mfi_14: 21.7
-cmf_20: 0.18
-adx_14: 34.2
-rs_20d: -9.72
+close: 9.25
+pct_1d: -0.43
+pct_5d: -6.85
+pct_20d: -12.74
+avg_val_20d: 6.04
+vol_ratio: 0.94
+rsi_14: 20.6
+mfi_14: 20.9
+cmf_20: 0.238
+adx_14: 34.3
+rs_20d: -8.17
 pe: 9.57
 pb: 0.55
 eps: 970.4
@@ -23,15 +23,15 @@ roe: 4.5
 roa: 1.4
 market_cap: 1462.6
 dividend_yield: 4.3
-foreign_net_bn: 0.01
-foreign_net_5d_bn: -2.04
-foreign_net_20d_bn: -9.26
+foreign_net_bn: 0.42
+foreign_net_5d_bn: -1.63
+foreign_net_20d_bn: -8.86
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 26
+quant_score: 27
 fundamental_score: 55.2
-inst_flow_score: 39.0
-composite_score: 37
+inst_flow_score: 40.7
+composite_score: 38
 composite_badge: "Thận trọng"
 patterns: "Quá bán RSI"
 tags: [chung-khoan, quantpulse, fcn]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, fcn]
 
 ## Nhận định tự động
 
-FCN (HOSE · Khác) — Thận trọng (Tổng hợp 37.0/100 | KT 26.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 17.7 (quá bán), ADX 34.2 (xu hướng giảm), CMF +0.180. Định giá: P/E 9.6x, P/B 0.55x, ROE 4.5% (điểm CB 55). Tổ chức: Ngoại phiên +0.0 tỷ, 5P -2.0 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.99 | KC 10.60 | SL 8.48. Mẫu hình: Quá bán RSI.
+FCN (HOSE · Khác) — Thận trọng (Tổng hợp 38.0/100 | KT 27.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 20.6 (quá bán), ADX 34.3 (xu hướng giảm), CMF +0.238. Định giá: P/E 9.6x, P/B 0.55x, ROE 4.5% (điểm CB 55). Tổ chức: Ngoại phiên +0.4 tỷ, 5P -1.6 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 8.98 | KC 10.60 | SL 8.71. Mẫu hình: Quá bán RSI.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 9.01 (-3.01% 1P · -15.0% 20P) | **GTGD TB 20P:** 5.88 tỷ
-- **Điểm số:** Composite **37** (Thận trọng) — KT 26 · CB 55.2 · Tổ chức 39.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 8.99 · Kháng cự 20P 10.6 · Cắt lỗ 8.48 · Mục tiêu 9.81 (R:R 2.98)
+- **Giá đóng cửa:** 9.25 (-0.43% 1P · -12.74% 20P) | **GTGD TB 20P:** 6.04 tỷ
+- **Điểm số:** Composite **38** (Thận trọng) — KT 27 · CB 55.2 · Tổ chức 40.7
+- **Kế hoạch ATR:** Hỗ trợ 20P 8.98 · Kháng cự 20P 10.6 · Cắt lỗ 8.71 · Mục tiêu 10.05 (R:R 2.52)
 - **Cơ bản:** P/E 9.57 · P/B 0.55 · ROE 4.5% · EPS 970.4 · Vốn hóa 1462.6 tỷ
-- **Tổ chức:** Ngoại 1P 0.01 tỷ · 5P -2.04 tỷ · 20P -9.26 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 0.42 tỷ · 5P -1.63 tỷ · 20P -8.86 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI
 
 ## Ghi chú cá nhân

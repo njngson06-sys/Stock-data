@@ -5,17 +5,17 @@ date: "2026-12-22"
 exchange: "HOSE"
 sector: "Bất động sản"
 company_name: "Công ty Cổ phần Đầu tư Nam Long"
-close: 17.7
-pct_1d: -1.67
-pct_5d: -5.85
-pct_20d: -24.16
-avg_val_20d: 36.9
-vol_ratio: 0.29
-rsi_14: 21.2
-mfi_14: 13.3
-cmf_20: -0.15
+close: 18.2
+pct_1d: 1.11
+pct_5d: -3.19
+pct_20d: -22.02
+avg_val_20d: 38.26
+vol_ratio: 1.05
+rsi_14: 25.8
+mfi_14: 12.5
+cmf_20: -0.093
 adx_14: 39.1
-rs_20d: -18.88
+rs_20d: -17.45
 pe: 18.35
 pb: 0.69
 eps: 981.1
@@ -23,15 +23,15 @@ roe: 3.21
 roa: 1.79
 market_cap: 8731.8
 dividend_yield: 2.75
-foreign_net_bn: -0.16
-foreign_net_5d_bn: -61.49
-foreign_net_20d_bn: -246.78
+foreign_net_bn: 4.14
+foreign_net_5d_bn: -57.2
+foreign_net_20d_bn: -242.49
 prop_net_bn: null
 prop_net_5d_bn: 0.0
-quant_score: 15
+quant_score: 23
 fundamental_score: 35.8
 inst_flow_score: 10.0
-composite_score: 20
+composite_score: 24
 composite_badge: "Tiêu cực"
 patterns: "Quá bán RSI, Ngoại xả mạnh"
 tags: [chung-khoan, quantpulse, nlg]
@@ -43,15 +43,15 @@ tags: [chung-khoan, quantpulse, nlg]
 
 ## Nhận định tự động
 
-NLG (HOSE · Bất động sản) — Tiêu cực (Tổng hợp 20.0/100 | KT 15.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 21.2 (quá bán), ADX 39.1 (xu hướng giảm), CMF -0.150. Định giá: P/E 18.3x, P/B 0.69x, ROE 3.2% (điểm CB 36). Tổ chức: Ngoại phiên -0.2 tỷ, 5P -61.5 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.50 | KC 23.44 | SL 16.30. Mẫu hình: Quá bán RSI, Ngoại xả mạnh.
+NLG (HOSE · Bất động sản) — Tiêu cực (Tổng hợp 24.0/100 | KT 23.0). Cấu trúc giảm (giá < MA20 < MA50); dưới MA200. RSI 25.8 (quá bán), ADX 39.1 (xu hướng giảm), CMF -0.093. Định giá: P/E 18.3x, P/B 0.69x, ROE 3.2% (điểm CB 36). Tổ chức: Ngoại phiên +4.1 tỷ, 5P -57.2 tỷ, Tự doanh 5P +0.0 tỷ. Vùng tham chiếu: HT 17.40 | KC 23.44 | SL 16.74. Mẫu hình: Quá bán RSI, Ngoại xả mạnh.
 
 ## Chỉ số nổi bật
 
-- **Giá đóng cửa:** 17.7 (-1.67% 1P · -24.16% 20P) | **GTGD TB 20P:** 36.9 tỷ
-- **Điểm số:** Composite **20** (Tiêu cực) — KT 15 · CB 35.8 · Tổ chức 10.0
-- **Kế hoạch ATR:** Hỗ trợ 20P 17.5 · Kháng cự 20P 23.44 · Cắt lỗ 16.3 · Mục tiêu 19.8 (R:R 4.1)
+- **Giá đóng cửa:** 18.2 (1.11% 1P · -22.02% 20P) | **GTGD TB 20P:** 38.26 tỷ
+- **Điểm số:** Composite **24** (Tiêu cực) — KT 23 · CB 35.8 · Tổ chức 10.0
+- **Kế hoạch ATR:** Hỗ trợ 20P 17.4 · Kháng cự 20P 23.44 · Cắt lỗ 16.74 · Mục tiêu 20.39 (R:R 3.6)
 - **Cơ bản:** P/E 18.35 · P/B 0.69 · ROE 3.21% · EPS 981.1 · Vốn hóa 8731.8 tỷ
-- **Tổ chức:** Ngoại 1P -0.16 tỷ · 5P -61.49 tỷ · 20P -246.78 tỷ | Tự doanh 5P 0.0 tỷ
+- **Tổ chức:** Ngoại 1P 4.14 tỷ · 5P -57.2 tỷ · 20P -242.49 tỷ | Tự doanh 5P 0.0 tỷ
 - **Mẫu hình:** Quá bán RSI, Ngoại xả mạnh
 
 ## Ghi chú cá nhân
